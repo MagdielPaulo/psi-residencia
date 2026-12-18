@@ -1,0 +1,526 @@
+{
+ "exam": {
+  "id": "eb22h",
+  "block": "eb",
+  "title": "Psicólogo – Psicologia Hospitalar (HU-UNIFAP)",
+  "year": 2022,
+  "banca": "IBFC",
+  "keysrc": "Gabarito oficial pós-recurso – Concurso 01/2022, Edital 3 (pasta do Drive)",
+  "short": "Hospitalar · HU‑UNIFAP",
+  "prelim": false
+ },
+ "questions": [
+  {
+   "id": "eb22h-025",
+   "exam": "eb22h",
+   "num": 25,
+   "area": "sus",
+   "stem": "Acerca da Lei nº 8.142/1990, que dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS) e sobre as transferências intergovernamentais de recursos financeiros na área da saúde, analise as afirmativas abaixo:\nI. O Sistema Único de Saúde (SUS), de que trata a Lei n° 8.080, de 19 de setembro de 1990, contará, em cada esfera de governo, sem prejuízo das funções do Poder Legislativo, com as seguintes instâncias colegiadas: a Conferência de Saúde e o Conselho de Saúde.\nII. A Conferência de Saúde reunir-se-á a cada quatro anos com a representação dos vários segmentos sociais, para avaliar a situação de saúde e propor as diretrizes para a formulação da política de saúde nos níveis correspondentes, convocada pelo Poder Executivo ou, extraordinariamente, por esta ou pelo Conselho de Saúde.\nIII. O Conselho de Saúde, em caráter permanente e deliberativo, órgão colegiado composto por representantes do governo, prestadores de serviço, profissionais de saúde e usuários, atua na formulação de estratégias e no controle da execução da política de saúde na instância correspondente, inclusive nos aspectos econômicos e financeiros, cujas decisões serão homologadas pelo chefe do poder legalmente constituído em cada esfera do governo.\nAssinale a alternativa correta.",
+   "options": [
+    "As afirmativas I, II e III estão corretas",
+    "Apenas as afirmativas I e II estão corretas",
+    "Apenas as afirmativas II e III estão corretas",
+    "Apenas as afirmativas I e III estão corretas",
+    "Apenas a afirmativa I está correta"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb22h-026",
+   "exam": "eb22h",
+   "num": 26,
+   "area": "sus",
+   "stem": "Acerca das disposições da Lei nº 8.080/1990 (Lei Orgânica da Saúde), analise as afirmativas abaixo e dê valores de Verdadeiro (V) ou Falso (F).\n( ) O conjunto de ações e serviços de saúde, prestados por órgãos e instituições públicas federais, estaduais e municipais, da Administração direta e indireta e das fundações mantidas pelo Poder Público, constitui o Sistema Único de Saúde (SUS).\n( ) O Sistema Único de Saúde (SUS) é mantido e executado pelo Poder Público, não havendo possibilidade da participação da iniciativa privada.\n( ) É objetivo do Sistema Único de Saúde (SUS), dentre outros, a identificação e divulgação dos fatores condicionantes e determinantes da saúde.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V - V - V",
+    "V - F - V",
+    "F - F - V",
+    "V - V - F",
+    "F - F - F"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb22h-031",
+   "exam": "eb22h",
+   "num": 31,
+   "area": "psi",
+   "stem": "Na área da saúde, a Humanização perpassa o campo das relações humanas, favorecendo interações mais saudáveis. Em relação à Humanização na saúde, assinale a alternativa incorreta.",
+   "options": [
+    "Refere-se à transformação dos modelos de atenção e de gestão nos serviços e sistemas de saúde, indicando a construção de novas e melhores interações",
+    "A ambiência é uma de suas diretrizes",
+    "É orientada pelo princípio da transversalidade",
+    "Projetos devem favorecer a criação de espaços saudáveis, acolhedores e confortáveis, que respeitem a privacidade, propiciem mudanças no processo de trabalho e sejam lugares de encontro entre as pessoas",
+    "Os debates relacionados ao tema da Humanização na saúde devem acontecer através da comunicação entre gestores e trabalhadores da saúde, sem que haja a inclusão dos usuários"
+   ],
+   "answer": "E",
+   "context": null
+  },
+  {
+   "id": "eb22h-032",
+   "exam": "eb22h",
+   "num": 32,
+   "area": "psi",
+   "stem": "A Psicologia da Saúde ganhou força a partir da década de 1970, impulsionada por uma série de transformações sociais e tendências na área da saúde. Assinale a alternativa que não corresponde a uma dessas tendências.",
+   "options": [
+    "Superação do modelo biomédico",
+    "Predomínio de conceitos como mecanicismo e positivismo",
+    "Surgimento de transtornos relacionados ao estilo de vida",
+    "Aumento da expectativa de vida",
+    "Aumento dos custos do atendimento em saúde"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb22h-033",
+   "exam": "eb22h",
+   "num": 33,
+   "area": "psi",
+   "stem": "Toda profissão define-se a partir de um corpo de práticas que busca atender demandas sociais, norteado por elevados padrões técnicos e pela existência de normas éticas que garantam a adequada relação de cada profissional com seus pares e com a sociedade, como um todo. A respeito do atual Código de Ética do Psicólogo no Brasil, assinale a alternativa correta.",
+   "options": [
+    "A missão primordial deste Código é a de normatizar a natureza técnica do trabalho do psicólogo",
+    "Tem como principal característica se tratar de um conjunto de normas a serem seguidas pelo psicólogo",
+    "Foi publicado pelo Conselho Federal de Psicologia no ano de 2010",
+    "Foi construído a partir de múltiplos espaços de discussão sobre a ética da profissão, suas responsabilidades e compromissos com a promoção da cidadania, contando com a participação direta dos psicólogos e aberto à sociedade",
+    "A formulação deste Código é o primeiro da categoria no Brasil, existindo desde o reconhecimento da psicologia enquanto profissão no país"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb22h-034",
+   "exam": "eb22h",
+   "num": 34,
+   "area": "psi",
+   "stem": "Ao psicólogo no exercício de sua função, é permitido, de acordo com as normas éticas que regem a profissão, _____________. Assinale a alternativa que preencha corretamente a lacuna.",
+   "options": [
+    "prestar serviços de atendimento psicológico cujos procedimentos, técnicas e meios ainda estejam em fase de aprovação de regulamentação pela profissão",
+    "interferir na validade e fidedignidade de instrumentos e técnicas psicológicas",
+    "induzir uma pessoa que necessite de suporte psicológico, a recorrer a seus serviços",
+    "induzir a convicções filosóficas, ideológicas ou de orientação sexual quando do exercício de suas funções profissionais",
+    "participar de greves ou paralisações, garantindo que as atividades de emergência não sejam interrompidas, havendo prévia comunicação da paralisação aos usuários dos serviços atingidos"
+   ],
+   "answer": "E",
+   "context": null
+  },
+  {
+   "id": "eb22h-035",
+   "exam": "eb22h",
+   "num": 35,
+   "area": "psi",
+   "stem": "Assinale a alternativa incorreta a respeito do sigilo no trabalho do psicólogo no exercício de suas funções, sejam em atividades institucionais ou particulares.",
+   "options": [
+    "É dever do psicólogo respeitar o sigilo profissional a fim de proteger, por meio da confidencialidade, a intimidade das pessoas, grupos ou organizações, a que tenha acesso no exercício profissional",
+    "Em situações específicas, o psicólogo poderá decidir pela quebra de sigilo, baseando sua decisão na busca do menor prejuízo",
+    "Em caso de quebra do sigilo profissional, o psicólogo deverá restringir-se a prestar as informações estritamente necessárias",
+    "Quando requisitado a depor em juízo, o psicólogo poderá prestar informações",
+    "No atendimento à criança ou ao adolescente, deve ser comunicado aos pais ou responsáveis todo o conteúdo a que se teve acesso durante esses atendimentos, a fim de que sejam promovidas medidas em seu benefício"
+   ],
+   "answer": "E",
+   "context": null
+  },
+  {
+   "id": "eb22h-036",
+   "exam": "eb22h",
+   "num": 36,
+   "area": "psi",
+   "stem": "A ética em saúde tem sido tema de constante diálogo entre as diversas categorias que compõe equipes assistenciais. Na psicologia hospitalar, assinale a alternativa correta em relação ao comportamento ético do psicólogo que compõe uma equipe multiprofissional.",
+   "options": [
+    "O psicólogo pode informar diagnóstico ou prognóstico de determinada doença ou acometimento físico ao paciente, a pedido da equipe médica",
+    "O psicólogo deve anotar em prontuários compartilhados com a equipe assistencial todas as informações relacionadas ao caso clínico que está acompanhando, inclusive as confidenciais, já que é a forma mais eficaz para dividir suas percepções sobre o paciente",
+    "O psicólogo poderá intervir na prestação de serviços psicológicos que estejam sendo efetuados por outro psicólogo, em caso de emergência, comunicando o profissional responsável pelo caso após a intervenção",
+    "O psicólogo poderá ensinar a outros profissionais que compõe uma equipe multiprofissional a aplicação de testes e técnicas de uso exclusivo da psicologia, se este fato contribuir para melhorar a assistência prestada ao paciente",
+    "O psicólogo nunca deve compartilhar suas percepções a respeito do paciente com os demais membros da equipe, a fim de garantir o sigilo"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb22h-037",
+   "exam": "eb22h",
+   "num": 37,
+   "area": "psi",
+   "stem": "Quanto à definição do papel do psicólogo hospitalar junto à equipe multiprofissional, não cabe ao psicólogo hospitalar:",
+   "options": [
+    "participar das visitas multidisciplinares ao leito",
+    "orientar a equipe sobre as melhores estratégias de interação com pacientes e familiares",
+    "propor e realizar o acompanhamento psicoterapêutico sistematizado e continuado junto aos profissionais da equipe de saúde",
+    "fornecer material didático, em discussão de equipe, que aborde temas relacionados ao caso atendido",
+    "registrar em prontuários compartilhados informações relevantes para a melhor condução do caso, respeitando o caráter confidencial"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb22h-038",
+   "exam": "eb22h",
+   "num": 38,
+   "area": "psi",
+   "stem": "Um paciente internado por uma doença aguda pode demonstrar sentimento de raiva direcionada à equipe assistencial, culpando-os por seu estado de saúde como forma de aplacar a angústia que não consegue conter. Tal situação trata-se de um mecanismo de defesa conhecido como ____________. Assinale a alternativa que preencha corretamente a lacuna.",
+   "options": [
+    "sublimação",
+    "deslocamento",
+    "negação",
+    "raiva",
+    "barganha"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb22h-039",
+   "exam": "eb22h",
+   "num": 39,
+   "area": "psi",
+   "stem": "Em psicologia hospitalar, uma demanda passível de intervenção pelo psicólogo é o hospitalismo. Assinale a alternativa que não corresponde a uma característica do hospitalismo.",
+   "options": [
+    "Frequente relato pelo paciente, de agravamento de seu quadro clínico, às vésperas da alta hospitalar",
+    "Expectativas irreais em relação aos benefícios do prolongamento da internação",
+    "Solicitação de alta hospitalar a pedido do paciente, mesmo não sendo indicada pela equipe assistencial naquele momento",
+    "Quadro de repetidas re-internações, com demandas de cuidados emocionais mediante agravamento e prolongamento de queixas físicas e psicopatológicas",
+    "Insegurança e exigências do paciente e/ou familiares, que passam a se opor à alta quando esta é comunicada"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb22h-040",
+   "exam": "eb22h",
+   "num": 40,
+   "area": "psi",
+   "stem": "No cotidiano do profissional de saúde, a necessidade de comunicar más notícias é constante. Pelos dilemas pessoais e profissionais que origina, a comunicação de más notícias é desafiadora e é considerada uma das áreas mais difíceis e complexas no contexto das relações interpessoais. Em relação à comunicação de más notícias, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) A comunicação se baseia apenas na troca ou na transmissão de informações.\n( ) Muitos estudos comprovaram que a conduta adotada pelo profissional no momento de se comunicar assume, por vezes, maior importância que o próprio conteúdo da mensagem.\n( ) O processo de comunicação deve ser iniciado desde os primeiros contatos com o paciente, e não apenas no momento de expor más notícias.\n( ) A comunicação eficiente produz no doente um sentimento de insegurança em relação à doença e ao prognóstico, assim como insegurança em relação ao próprio profissional de saúde.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V - F - F - V",
+    "V - V - V - F",
+    "F - F - F - V",
+    "F - V - V - F",
+    "V - V - F - F"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb22h-041",
+   "exam": "eb22h",
+   "num": 41,
+   "area": "psi",
+   "stem": "Analise as afirmativas abaixo e assinale a alternativa correta. A presença de ansiedade em um paciente internado em um hospital pode representar:\nI. Reação psicológica à doença, à internação e ao ambiente hospitalar.\nII. Uma manifestação da doença orgânica.\nIII. Um transtorno psiquiátrico preexistente, e que predomina a ansiedade como sintoma.\nEstão corretas as afirmativas.",
+   "options": [
+    "I, II e III, apenas",
+    "I e III, apenas",
+    "I e II, apenas",
+    "II e III, apenas",
+    "I, apenas"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb22h-042",
+   "exam": "eb22h",
+   "num": 42,
+   "area": "psi",
+   "stem": "A bioética estuda as implicações éticas em relação à utilização e manipulação da vida. O conceito bioético de \"ortotanásia\", relativo ao morrer em fase terminal de doença caracteriza-se por ____________. Assinale a alternativa que preencha corretamente a lacuna.",
+   "options": [
+    "prática pela qual se busca abreviar, sem dor ou sofrimento, a vida de um doente reconhecidamente incurável",
+    "não investimento de ações obstinadas e fúteis, que visam postergar a morte de um indivíduo cuja doença de base avança e acarreta a falência progressiva das funções vitais",
+    "práticas que buscam o prolongamento artificial da vida por obstinação terapêutica",
+    "prática de auxílio a uma pessoa que não consegue concretizar sozinha sua intenção de morrer, geralmente com prescrição de doses altas de medicação e /ou indicação de uso",
+    "ação também conhecida como suicídio assistido"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb22h-043",
+   "exam": "eb22h",
+   "num": 43,
+   "area": "psi",
+   "stem": "A dificuldade dos pacientes para aderir a alguns tratamentos de saúde é um dos desafios importantes a ser enfrentado pelos profissionais, além de acarretar custos financeiros, sociais, e principalmente para a própria saúde do paciente. Diversos fatores afetam a adesão ao tratamento. Nesse sentido, analise as afirmativas baixo e dê valores verdadeiro (V) ou falso (F).\n( ) Características dos indivíduos, tais como expectativas otimistas, atrapalham a adesão ao tratamento.\n( ) A percepção que o paciente tem de estar no controle do tratamento aumenta a adesão, quer o tratamento ocorra em casa ou no hospital.\n( ) A habilidade do profissional para informar o paciente sobre o tratamento aumenta a chance de adesão.\n( ) O nível de complexidade do tratamento não interfere na adesão, pois esta depende somente do indivíduo.\n( ) A confiança do paciente no profissional é uma variável que não interfere na adesão ao tratamento.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "F - F - F - V - V",
+    "V - V - F - F - F",
+    "V - F - V - F - V",
+    "F - V - V - F - F",
+    "V - F - V - V - F"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb22h-044",
+   "exam": "eb22h",
+   "num": 44,
+   "area": "psi",
+   "stem": "O Brasil está entre os dez países que registram maiores números de suicídio. Sobre o comportamento suicida, analise as afirmativas abaixo e assinale a alternativa correta.\nI. A existência de um transtorno mental não é considerada como fator de risco para suicídio.\nII. Dentre os pacientes internados em um hospital geral, os grupos que tem maior risco de suicídio são os daqueles que se recuperam de uma tentativa de suicídio, os que estão sob pressão de uma doença crônica reagudizada ou sob impacto de um diagnóstico recente, e o dos pacientes em delirium.\nIII. Todas as teorias de psicoterapia concordam que a atenção ao paciente suicida deve ser reflexiva e não diretiva.\nIV. A intervenção terapêutica tem por objetivo dar apoio emocional e ativar a capacidade psíquica do indivíduo, bem como seus recursos sociais.\nEstão corretas as afirmativas.",
+   "options": [
+    "I e II, apenas",
+    "III e IV, apenas",
+    "I e III, apenas",
+    "II e IV, apenas",
+    "II e III, apenas"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb22h-045",
+   "exam": "eb22h",
+   "num": 45,
+   "area": "psi",
+   "stem": "Sendo o suicídio um evento frequente na área da saúde mental, muitas pessoas que buscam atendimento nos serviços de saúde podem estar em situação de risco. Assinale a alternativa que apresenta intervenção inadequada quanto ao manejo do paciente com ideação suicida.",
+   "options": [
+    "Não se deve abordar diretamente se o paciente possui ideação suicida, pois isso deve levá-lo a cometer o ato",
+    "Deve-se tentar manter o paciente estável, sendo que para isso é importante diagnosticar e tratar transtornos mentais, identificar estressores crônicos, estimular e encaminhar para a psicoterapia, e cuidar da adesão ao tratamento",
+    "Pode-se elaborar um plano de segurança viabilizando consultas frequentes e telefonemas periódicos, diminuindo estressores e aumentando o apoio social",
+    "Os familiares devem ser orientados a afastar os meios letais, oferecer apoio emocional e vigilância",
+    "Deve-se esquematizar um plano terapêutico geral para alcançar o objetivo de manter o paciente seguro, com estratégias e ações de prevenções que devem ser desencadeadas de forma sequencial"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb22h-046",
+   "exam": "eb22h",
+   "num": 46,
+   "area": "psi",
+   "stem": "A respeito da avaliação psicológica, analise as afirmativas a seguir e assinale a alternativa correta.\nI. O processo de avaliação psicológica se caracteriza por uma ação sistemática e delimitada no tempo.\nII. A avaliação psicológica obrigatoriamente tem finalidade de diagnóstico.\nIII. Utiliza fontes de informações fundamentais e complementares com o propósito de uma investigação realizada a partir de uma coleta de dados, estudo e interpretação de fenômenos e processos psicológicos.\nEstão corretas as afirmativas.",
+   "options": [
+    "I, apenas",
+    "II, apenas",
+    "III, apenas",
+    "I e III, apenas",
+    "I, II e III"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb22h-047",
+   "exam": "eb22h",
+   "num": 47,
+   "area": "psi",
+   "stem": "O psicodiagnóstico caracteriza-se por ser um tipo de avaliação psicológica. Em relação a esta avaliação, assinale a alternativa incorreta.",
+   "options": [
+    "Considera que nenhum teste, isoladamente, pode proporcionar uma avaliação abrangente da pessoa como um todo",
+    "O psicólogo só deve utilizar instrumentos que esteja suficientemente familiarizado e treinado o suficiente para estar seguro no seu manejo",
+    "Na operacionalização do processo, a comunicação dos resultados deve ser realizada como último passo, seguida apenas pelas recomendações pertinentes e pelo encerramento",
+    "É um processo limitado no tempo, com duração estimada previamente",
+    "As baterias de testes devem ser compostas estritamente por testes psicométricos"
+   ],
+   "answer": "E",
+   "context": null
+  },
+  {
+   "id": "eb22h-048",
+   "exam": "eb22h",
+   "num": 48,
+   "area": "psi",
+   "stem": "Diante do aumento da expectativa de vida, a população idosa está exposta a perdas funcionais que se originam do processo de envelhecimento em si, ou do acometimento de enfermidades, tendo a avaliação cognitiva de idosos um importante papel na assistência em saúde dessa população. Quanto ao processo de avaliação cognitiva de idosos, assinale a alternativa correta.",
+   "options": [
+    "A presença de um familiar ou cuidador na entrevista inicial é importante para auxiliar o profissional a dimensionar as perdas, bem como verificar se as queixas apresentadas por cuidador e paciente se assemelham",
+    "Fatores clínicos como depressão ou delirium não necessitam ser investigados, já que não se relacionam com aspectos cognitivos",
+    "A escolha dos instrumentos a serem utilizados deve seguir um protocolo padrão para todos os pacientes",
+    "É proibido a presença de familiares e cuidadores durante todo o processo de avaliação cognitiva dos idosos para não enviesar os resultados",
+    "A avaliação cognitiva não é necessária para os casos que irão para reabilitação de funções cognitivas"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb22h-049",
+   "exam": "eb22h",
+   "num": 49,
+   "area": "psi",
+   "stem": "Assinale a alternativa em que os documentos apresentados obrigatoriamente resultem de um processo de avaliação psicológica.",
+   "options": [
+    "Atestado / Laudo",
+    "Declaração / Parecer",
+    "Relatório / Declaração",
+    "Laudo / Declaração",
+    "Relatório / Parecer"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb22h-050",
+   "exam": "eb22h",
+   "num": 50,
+   "area": "psi",
+   "stem": "A respeito do documento escrito elaborado pelo psicólogo conhecido como Parecer Psicológico, assinale a alternativa incorreta.",
+   "options": [
+    "Tem como finalidade apresentar uma análise técnica, respondendo a uma questão-problema do campo psicológico ou a documentos psicológicos questionados",
+    "Visa a dirimir dúvidas de uma questão-problema, sendo considerado uma resposta a uma consulta",
+    "Sua elaboração não exige do psicólogo conhecimento específico e competência no assunto",
+    "Seu resultado pode ser indicativo ou conclusivo",
+    "O parecer psicológico não é um documento resultante do processo de avaliação psicológica ou de intervenção psicológica"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb22h-051",
+   "exam": "eb22h",
+   "num": 51,
+   "area": "psi",
+   "stem": "De acordo com as recomendações para elaboração de documentos escritos produzidos pelo psicólogo no exercício profissional, a respeito do Relatório Multiprofissional, assinale a alternativa incorreta.",
+   "options": [
+    "Orienta-se que cada profissional faça sua análise separadamente, identificando com subtítulo, o nome e a categoria profissional",
+    "A conclusão do Relatório Multiprofissional nunca pode ser realizada em conjunto, mesmo nos casos em que se trate de um processo de trabalho interdisciplinar",
+    "O Relatório Multiprofissional é resultante da atuação do psicólogo em contexto multiprofissional, podendo ser produzido em conjunto com profissionais de outras áreas",
+    "A descrição dos procedimentos ou técnicas privativas da Psicologia deve vir separada das descritas pelos demais profissionais",
+    "O Relatório Multiprofissional deve ser composto dos itens: Identificação, Descrição da demanda, Procedimento, Análise e Conclusão"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb22h-052",
+   "exam": "eb22h",
+   "num": 52,
+   "area": "psi",
+   "stem": "Os documentos escritos produzidos pelo psicólogo, bem como os dados que fundamentaram o documento deverão ser guardados, segundo recomendações dos órgãos competentes, pelo prazo mínimo de ___. Assinale a alternativa que preencha corretamente a lacuna.",
+   "options": [
+    "1 ano",
+    "3 anos",
+    "5 anos",
+    "10 anos",
+    "15 anos"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb22h-053",
+   "exam": "eb22h",
+   "num": 53,
+   "area": "psi",
+   "stem": "No trabalho com dependentes químicos uma das considerações importantes para realizar as propostas terapêuticas é avaliar o estágio de motivação para mudança que o sujeito ou o grupo se encontra.\nAssinale a alternativa que descreva corretamente o estágio conhecido na literatura como “Ação”.",
+   "options": [
+    "Neste estágio não há intenção de mudança, nem mesmo uma crítica a respeito do conflito envolvendo a situação de dependência",
+    "Se caracteriza pela conscientização de que existe um problema envolvendo o uso de substâncias, no entanto há uma ambivalência quanto à perspectiva de mudança",
+    "Essa fase é marcada pelo planejamento, havendo uma melhor conscientização do problema e o indivíduo constrói um plano cuidadoso de ações orientadas para a mudança, por vezes tornando pública a intenção de mudar",
+    "Acontece quando o sujeito escolhe uma estratégia para a realização da mudança de comportamento e toma uma atitude neste sentido",
+    "É o estágio no qual se trabalha a prevenção à recaída e a consolidação dos ganhos obtidos até então"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb22h-054",
+   "exam": "eb22h",
+   "num": 54,
+   "area": "psi",
+   "stem": "De acordo com a Política Nacional de Saúde Mental estabelecida após a Reforma Psiquiátrica, o dispositivo preferencial para tratar um paciente que faz uso abusivo e prejudicial de álcool, caracterizado como uma situação de dependência, deve ser o/a _______. Assinale a alternativa que preencha corretamente a lacuna.",
+   "options": [
+    "Enfermaria de Hospital Dia",
+    "Centro de Atenção Psicossocial (CAPS)",
+    "Enfermaria de Hospital Geral",
+    "Unidade de Desintoxicação",
+    "Enfermaria de Hospital Psiquiátrico"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb22h-055",
+   "exam": "eb22h",
+   "num": 55,
+   "area": "psi",
+   "stem": "Trata-se de uma estratégia que compõe um dos eixos norteadores da política de saúde mental para o tratamento da dependência química na perspectiva da lógica ampliada, em que se busca o resgate do usuário em seu papel autorregulador, através da realização de um plano traçado com o usuário, de estratégias que estão voltadas para a defesa de sua vida, aumentando seu grau de liberdade e de corresponsabilidade no tratamento, sem que haja a exigência imediata e automática da abstinência. Tal estratégia é conhecida como __________. Assinale a alternativa que preencha corretamente a lacuna.",
+   "options": [
+    "referência",
+    "internação compulsória",
+    "redução de danos",
+    "matriciamento",
+    "contratransferência"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb22h-056",
+   "exam": "eb22h",
+   "num": 56,
+   "area": "psi",
+   "stem": "A entrevista que tem por objetivo primordial o levantamento detalhado da história de desenvolvimento da pessoa, principalmente na infância, sendo uma técnica de entrevista que pode ser facilmente estruturada cronologicamente é a ____________. Assinale a alternativa que preencha corretamente a lacuna.",
+   "options": [
+    "entrevista de anamnese",
+    "entrevista devolutiva",
+    "entrevista de encaminhamento",
+    "entrevista motivacional",
+    "entrevista lúdica"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb22h-057",
+   "exam": "eb22h",
+   "num": 57,
+   "area": "psi",
+   "stem": "Pichon Rivière foi o idealizador dos grupos _________________, que se caracterizam pela realização de atendimentos psicológicos em grupos, voltados para a realização de tarefas objetivas, num modo de intervenção, organização e resolução dos problemas grupais. Assinale a alternativa que preencha corretamente a lacuna.",
+   "options": [
+    "de convivência",
+    "de psicodrama",
+    "informativos",
+    "operativos",
+    "de sala de espera"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb22h-058",
+   "exam": "eb22h",
+   "num": 58,
+   "area": "psi",
+   "stem": "O atendimento de pacientes em grupo no Sistema Único de Saúde aumentou consideravelmente nas últimas décadas, por ter uma série de aspectos positivos. Em relação aos grupos informativos, assinale a alternativa incorreta.",
+   "options": [
+    "O profissional mediador deve ter uma postura neutra na condução do grupo, não cabendo a ele transmitir informações a respeito do problema vivenciado pelos integrantes do grupo",
+    "O fator terapêutico da catarse é um objetivo sempre presente",
+    "O falar da doença ou de alguma questão pouco conhecida para o grupo é sempre uma meta terapêutica, pois inclui as fantasias e as concepções sobre a doença que o paciente pode nunca ter questionado",
+    "O profissional esclarece dúvidas e realidades, contribuindo para dissipar fantasias e a redução das ansiedades do paciente",
+    "Nesses grupos, o foco explora o fator terapêutico representado pelo oferecimento de informações sobre o problema atual"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb22h-059",
+   "exam": "eb22h",
+   "num": 59,
+   "area": "psi",
+   "stem": "Assinale a alternativa que apresenta os autores que são reconhecidos por terem desenvolvido a proposta da Análise Institucional.",
+   "options": [
+    "Moreno e Lourau",
+    "Lapassade e Lewin",
+    "Lourau e Lapassade",
+    "Lewin e Moreno",
+    "Lewin e Lourau"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb22h-060",
+   "exam": "eb22h",
+   "num": 60,
+   "area": "psi",
+   "stem": "A Análise Institucional é uma das modalidades do Institucionalismo mais difundidas no Brasil. A respeito da Análise Institucional, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Trata-se de uma análise sustentada pelo individual.\n( ) Assume a tarefa de pesquisar, questionar e analisar a história, os objetivos, a estrutura e o funcionamento da organização, além dos dispositivos, práticas e agentes grupais.\n( ) Parte do pressuposto de que o sentido das organizações é sempre externo aos agentes, está na história, no modo de produção e na formação social em que esta organização está constituída.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "F - F - V",
+    "F - V - V",
+    "V - F - F",
+    "V - F - V",
+    "F - V - F"
+   ],
+   "answer": "B",
+   "context": null
+  }
+ ]
+}

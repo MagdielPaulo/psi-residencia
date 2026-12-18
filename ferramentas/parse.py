@@ -190,7 +190,7 @@ BLOCKS = {
     "pe": dict(name="SES-PE · UPE/IAUPE", region="Pernambuco", desc="Residências em Área Profissional de Saúde da Secretaria Estadual de Saúde de Pernambuco (banca UPENET/IAUPE) — o processo seletivo que ela vai prestar."),
     "df": dict(name="SES-DF · IADES", region="Distrito Federal", desc="Residência Multiprofissional RP-1/SES-DF/2024. As questões 1–80 são comuns a todos os programas; 81–100 são específicas de cada programa."),
     "go": dict(name="Goiás · UFG / SES-GO", region="Goiás", desc="Residências multiprofissionais do HC/UFG e da COREMU/SES-GO (banca Centro de Seleção/UFG)."),
-    "eb": dict(name="EBSERH", region="Nacional", desc="Concursos da Empresa Brasileira de Serviços Hospitalares para psicólogo (IBFC e FGV). Só entram as questões de SUS e de conhecimentos específicos."),
+    "eb": dict(name="EBSERH", region="Nacional", desc="Concursos da Empresa Brasileira de Serviços Hospitalares para psicólogo (FGV, IBFC e CEBRASPE), cada prova separada por ano e cargo. Só entram as questões de SUS e de conhecimentos específicos."),
     "rj": dict(name="Rio de Janeiro · SMS-Rio", region="Rio de Janeiro", desc="Residência Multiprofissional em Saúde Mental do Instituto Municipal Philippe Pinel."),
     "sc": dict(name="Santa Catarina · Barra Velha", region="Santa Catarina", desc="Concurso municipal para psicólogo de equipe multidisciplinar."),
 }

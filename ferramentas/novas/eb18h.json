@@ -1,0 +1,795 @@
+{
+ "exam": {
+  "id": "eb18h",
+  "block": "eb",
+  "title": "Psicólogo – Área Hospitalar",
+  "year": 2018,
+  "banca": "CEBRASPE",
+  "keysrc": "Gabarito oficial definitivo – Cargo 45 (pasta do Drive)",
+  "short": "Hospitalar",
+  "prelim": false,
+  "ce": true
+ },
+ "questions": [
+  {
+   "id": "eb18h-041",
+   "exam": "eb18h",
+   "num": 41,
+   "area": "psi",
+   "stem": "Um dos objetivos fundamentais do trabalho do psicólogo hospitalar consiste na minimização do sofrimento do paciente que decorra da hospitalização.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "No que se refere ao psicólogo hospitalar, à sua atuação e ao seu trabalho em equipe interprofissional, julgue os itens a seguir."
+  },
+  {
+   "id": "eb18h-042",
+   "exam": "eb18h",
+   "num": 42,
+   "area": "psi",
+   "stem": "A atuação do psicólogo hospitalar deve-se limitar ao motivo da hospitalização ante a particularidade do setting terapêutico.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "No que se refere ao psicólogo hospitalar, à sua atuação e ao seu trabalho em equipe interprofissional, julgue os itens a seguir."
+  },
+  {
+   "id": "eb18h-043",
+   "exam": "eb18h",
+   "num": 43,
+   "area": "psi",
+   "stem": "A inserção do psicólogo hospitalar na equipe de profissionais de saúde pode ser crucial para o êxito da abordagem e do tratamento do paciente.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "No que se refere ao psicólogo hospitalar, à sua atuação e ao seu trabalho em equipe interprofissional, julgue os itens a seguir."
+  },
+  {
+   "id": "eb18h-044",
+   "exam": "eb18h",
+   "num": 44,
+   "area": "psi",
+   "stem": "A atuação do psicólogo em contexto hospitalar deverá ser pautada nos princípios e limites institucionais.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "No que se refere ao psicólogo hospitalar, à sua atuação e ao seu trabalho em equipe interprofissional, julgue os itens a seguir."
+  },
+  {
+   "id": "eb18h-045",
+   "exam": "eb18h",
+   "num": 45,
+   "area": "psi",
+   "stem": "Dentro da instituição hospitalar, um paciente pode recusar atendimento psicológico apesar da indicação ou do encaminhamento médico.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "No que se refere ao psicólogo hospitalar, à sua atuação e ao seu trabalho em equipe interprofissional, julgue os itens a seguir."
+  },
+  {
+   "id": "eb18h-046",
+   "exam": "eb18h",
+   "num": 46,
+   "area": "psi",
+   "stem": "O trabalho no coletivo encontra alguns obstáculos, como a presença do individualismo e do protecionismo, fortes elementos de desagregação da equipe.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens seguintes, acerca das relações humanas e do trabalho do psicólogo no âmbito interdisciplinar."
+  },
+  {
+   "id": "eb18h-047",
+   "exam": "eb18h",
+   "num": 47,
+   "area": "psi",
+   "stem": "Visões compartilhadas são frutos de interações de visões individuais.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens seguintes, acerca das relações humanas e do trabalho do psicólogo no âmbito interdisciplinar."
+  },
+  {
+   "id": "eb18h-048",
+   "exam": "eb18h",
+   "num": 48,
+   "area": "psi",
+   "stem": "O corporativismo e a coesão são pontos necessários para a construção da visão compartilhada.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Julgue os itens seguintes, acerca das relações humanas e do trabalho do psicólogo no âmbito interdisciplinar."
+  },
+  {
+   "id": "eb18h-049",
+   "exam": "eb18h",
+   "num": 49,
+   "area": "psi",
+   "stem": "O relacionamento interpessoal está associado à capacidade do indivíduo de dar flexibilidade a seus modelos mentais e buscar novas maneiras de executar seus domínios pessoais.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens seguintes, acerca das relações humanas e do trabalho do psicólogo no âmbito interdisciplinar."
+  },
+  {
+   "id": "eb18h-050",
+   "exam": "eb18h",
+   "num": 50,
+   "area": "psi",
+   "stem": "Para alcançar um desempenho eficaz em equipe interdisciplinar, além do talento individual, o psicólogo deve ter aptidão para a troca de experiências, para o diálogo e para o emprego dessas habilidades na prática profissional.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens seguintes, acerca das relações humanas e do trabalho do psicólogo no âmbito interdisciplinar."
+  },
+  {
+   "id": "eb18h-051",
+   "exam": "eb18h",
+   "num": 51,
+   "area": "psi",
+   "stem": "A dependência química é um fenômeno complexo e sistêmico, resultante da interação de múltiplos fatores.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "A respeito da dependência química e da sua prevenção, julgue os próximos itens."
+  },
+  {
+   "id": "eb18h-052",
+   "exam": "eb18h",
+   "num": 52,
+   "area": "psi",
+   "stem": "A escola possui papel preponderante no tratamento do dependente químico, em especial do usuário que já tenha passado por internações e seja reincidente.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "A respeito da dependência química e da sua prevenção, julgue os próximos itens."
+  },
+  {
+   "id": "eb18h-053",
+   "exam": "eb18h",
+   "num": 53,
+   "area": "psi",
+   "stem": "Na configuração clínica da dependência do álcool, há que se avaliar a influência de fatores entre os quais se encontram a cultura e a personalidade do dependente.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "A respeito da dependência química e da sua prevenção, julgue os próximos itens."
+  },
+  {
+   "id": "eb18h-054",
+   "exam": "eb18h",
+   "num": 54,
+   "area": "psi",
+   "stem": "Na visão sistêmica da educação para a saúde e a prevenção, o jovem, em vez de ser visto como delinquente, deve ser percebido como protagonista e agente de mudanças.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "A respeito da dependência química e da sua prevenção, julgue os próximos itens."
+  },
+  {
+   "id": "eb18h-055",
+   "exam": "eb18h",
+   "num": 55,
+   "area": "psi",
+   "stem": "Sob a perspectiva sistêmica, a dependência restringe-se a três tipos: dependência de efeito, relacional-afetiva e de crenças.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "A respeito da dependência química e da sua prevenção, julgue os próximos itens."
+  },
+  {
+   "id": "eb18h-056",
+   "exam": "eb18h",
+   "num": 56,
+   "area": "psi",
+   "stem": "A síndrome de abstinência de álcool é caracterizada por sintomas físicos decorrentes da interrupção do uso dessa substância.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Ainda com relação à dependência química e à sua prevenção, bem como ao seu tratamento, julgue os itens que se seguem."
+  },
+  {
+   "id": "eb18h-057",
+   "exam": "eb18h",
+   "num": 57,
+   "area": "psi",
+   "stem": "Os efeitos psíquicos provocados pela diminuição do uso do álcool ou de outras drogas caracterizam a síndrome da saliência do comportamento de uso.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Ainda com relação à dependência química e à sua prevenção, bem como ao seu tratamento, julgue os itens que se seguem."
+  },
+  {
+   "id": "eb18h-058",
+   "exam": "eb18h",
+   "num": 58,
+   "area": "psi",
+   "stem": "O manejo de contingência é uma proposta de tratamento baseada na teoria do condicionamento respondente.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Ainda com relação à dependência química e à sua prevenção, bem como ao seu tratamento, julgue os itens que se seguem."
+  },
+  {
+   "id": "eb18h-059",
+   "exam": "eb18h",
+   "num": 59,
+   "area": "psi",
+   "stem": "O tratamento por reforçamento comunitário limita-se a intervenções destinadas à prevenção ao uso do álcool.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Ainda com relação à dependência química e à sua prevenção, bem como ao seu tratamento, julgue os itens que se seguem."
+  },
+  {
+   "id": "eb18h-060",
+   "exam": "eb18h",
+   "num": 60,
+   "area": "psi",
+   "stem": "Para os adeptos da terapia motivacional sistêmica, a dependência química afeta não apenas o indivíduo, mas toda a sua rede familiar, razão por que essa terapia propõe que o tratamento destinado ao paciente se estenda à família deste.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Ainda com relação à dependência química e à sua prevenção, bem como ao seu tratamento, julgue os itens que se seguem."
+  },
+  {
+   "id": "eb18h-061",
+   "exam": "eb18h",
+   "num": 61,
+   "area": "psi",
+   "stem": "Para atender à determinação judicial, o psicólogo poderá utilizar os mesmos métodos de investigação da esfera clínica.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Joana, de três anos de idade, acompanhada da mãe, foi submetida a uma avaliação médica. Durante o procedimento, o pediatra responsável, ao conversar com a mãe, desconfiou de maus-tratos e histórico de violência contra a criança. Por essa razão, o médico tomou as medidas cabíveis junto aos órgãos responsáveis, o que acarretou a instauração de processo judicial no qual o juiz buscou avaliar, essencialmente, a condição psicológica da criança, o regime de guarda, a existência de maus-tratos e seus possíveis efeitos. Assim, ele requereu que fosse realizada avaliação psicológica do caso, enfocando, entre outros aspectos, a condição psicológica da mãe e do pai nos cuidados com a criança, tendo em vista que a mãe, em depoimento, havia alegado suspeitar de prática de maus-tratos na criança pelo pai, que tem a guarda unilateral de Joana em razão de necessidades da mãe de internação e submissão a tratamento de depressão pós-parto. Com referência a essa situação hipotética, julgue os itens a seguir."
+  },
+  {
+   "id": "eb18h-062",
+   "exam": "eb18h",
+   "num": 62,
+   "area": "psi",
+   "stem": "Por se tratar de um trabalho na esfera jurídica, o psicólogo deverá deixar para segundo plano os aspectos clínicos e o diagnóstico de Joana.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Joana, de três anos de idade, acompanhada da mãe, foi submetida a uma avaliação médica. Durante o procedimento, o pediatra responsável, ao conversar com a mãe, desconfiou de maus-tratos e histórico de violência contra a criança. Por essa razão, o médico tomou as medidas cabíveis junto aos órgãos responsáveis, o que acarretou a instauração de processo judicial no qual o juiz buscou avaliar, essencialmente, a condição psicológica da criança, o regime de guarda, a existência de maus-tratos e seus possíveis efeitos. Assim, ele requereu que fosse realizada avaliação psicológica do caso, enfocando, entre outros aspectos, a condição psicológica da mãe e do pai nos cuidados com a criança, tendo em vista que a mãe, em depoimento, havia alegado suspeitar de prática de maus-tratos na criança pelo pai, que tem a guarda unilateral de Joana em razão de necessidades da mãe de internação e submissão a tratamento de depressão pós-parto. Com referência a essa situação hipotética, julgue os itens a seguir."
+  },
+  {
+   "id": "eb18h-063",
+   "exam": "eb18h",
+   "num": 63,
+   "area": "psi",
+   "stem": "Ao final da avaliação, o documento produzido deverá prezar pela exatidão das informações, levando em consideração não apenas Joana e seus pais, mas todas as fontes consideradas relevantes e significativas para o caso, tais como professores, pessoas próximas ou outras que sejam referência para a criança.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Joana, de três anos de idade, acompanhada da mãe, foi submetida a uma avaliação médica. Durante o procedimento, o pediatra responsável, ao conversar com a mãe, desconfiou de maus-tratos e histórico de violência contra a criança. Por essa razão, o médico tomou as medidas cabíveis junto aos órgãos responsáveis, o que acarretou a instauração de processo judicial no qual o juiz buscou avaliar, essencialmente, a condição psicológica da criança, o regime de guarda, a existência de maus-tratos e seus possíveis efeitos. Assim, ele requereu que fosse realizada avaliação psicológica do caso, enfocando, entre outros aspectos, a condição psicológica da mãe e do pai nos cuidados com a criança, tendo em vista que a mãe, em depoimento, havia alegado suspeitar de prática de maus-tratos na criança pelo pai, que tem a guarda unilateral de Joana em razão de necessidades da mãe de internação e submissão a tratamento de depressão pós-parto. Com referência a essa situação hipotética, julgue os itens a seguir."
+  },
+  {
+   "id": "eb18h-064",
+   "exam": "eb18h",
+   "num": 64,
+   "area": "psi",
+   "stem": "Ao longo do processo avaliativo, o psicólogo demandado poderá, a pedido do juiz, expedir declaração ou parecer psicológico, pois ambos são documentos decorrentes da avaliação psicológica.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Joana, de três anos de idade, acompanhada da mãe, foi submetida a uma avaliação médica. Durante o procedimento, o pediatra responsável, ao conversar com a mãe, desconfiou de maus-tratos e histórico de violência contra a criança. Por essa razão, o médico tomou as medidas cabíveis junto aos órgãos responsáveis, o que acarretou a instauração de processo judicial no qual o juiz buscou avaliar, essencialmente, a condição psicológica da criança, o regime de guarda, a existência de maus-tratos e seus possíveis efeitos. Assim, ele requereu que fosse realizada avaliação psicológica do caso, enfocando, entre outros aspectos, a condição psicológica da mãe e do pai nos cuidados com a criança, tendo em vista que a mãe, em depoimento, havia alegado suspeitar de prática de maus-tratos na criança pelo pai, que tem a guarda unilateral de Joana em razão de necessidades da mãe de internação e submissão a tratamento de depressão pós-parto. Com referência a essa situação hipotética, julgue os itens a seguir."
+  },
+  {
+   "id": "eb18h-065",
+   "exam": "eb18h",
+   "num": 65,
+   "area": "psi",
+   "stem": "O psicólogo responsável pela avaliação deverá responder aos quesitos de maneira convincente, esclarecendo qual decisão deverá ser tomada no caso de Joana.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Joana, de três anos de idade, acompanhada da mãe, foi submetida a uma avaliação médica. Durante o procedimento, o pediatra responsável, ao conversar com a mãe, desconfiou de maus-tratos e histórico de violência contra a criança. Por essa razão, o médico tomou as medidas cabíveis junto aos órgãos responsáveis, o que acarretou a instauração de processo judicial no qual o juiz buscou avaliar, essencialmente, a condição psicológica da criança, o regime de guarda, a existência de maus-tratos e seus possíveis efeitos. Assim, ele requereu que fosse realizada avaliação psicológica do caso, enfocando, entre outros aspectos, a condição psicológica da mãe e do pai nos cuidados com a criança, tendo em vista que a mãe, em depoimento, havia alegado suspeitar de prática de maus-tratos na criança pelo pai, que tem a guarda unilateral de Joana em razão de necessidades da mãe de internação e submissão a tratamento de depressão pós-parto. Com referência a essa situação hipotética, julgue os itens a seguir."
+  },
+  {
+   "id": "eb18h-066",
+   "exam": "eb18h",
+   "num": 66,
+   "area": "psi",
+   "stem": "A entrevista inicial é fundamental para o diagnóstico e o tratamento em saúde mental.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens subsecutivos, concernentes à entrevista psicológica."
+  },
+  {
+   "id": "eb18h-067",
+   "exam": "eb18h",
+   "num": 67,
+   "area": "psi",
+   "stem": "A duração e a quantidade de entrevistas iniciais podem variar de acordo com a situação institucional e com a complexidade do caso.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens subsecutivos, concernentes à entrevista psicológica."
+  },
+  {
+   "id": "eb18h-068",
+   "exam": "eb18h",
+   "num": 68,
+   "area": "psi",
+   "stem": "A transferência é um conceito psicanalítico freudiano que compreende as atitudes e os sentimentos inconscientes do paciente para com o médico e vice-versa.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Julgue os itens subsecutivos, concernentes à entrevista psicológica."
+  },
+  {
+   "id": "eb18h-069",
+   "exam": "eb18h",
+   "num": 69,
+   "area": "psi",
+   "stem": "O insight é um fenômeno categorial que pode estar comprometido em alguns quadros psicopatológicos.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Julgue os itens subsecutivos, concernentes à entrevista psicológica."
+  },
+  {
+   "id": "eb18h-070",
+   "exam": "eb18h",
+   "num": 70,
+   "area": "psi",
+   "stem": "A partir da entrevista inicial, o caso deverá ser registrado em relato, no qual deve ser apresentada, em linguagem técnica e fundamentada em bibliografia recente, uma compreensão objetiva do quadro, que possa ser útil na intervenção interdisciplinar e na construção do plano de tratamento.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Julgue os itens subsecutivos, concernentes à entrevista psicológica."
+  },
+  {
+   "id": "eb18h-071",
+   "exam": "eb18h",
+   "num": 71,
+   "area": "psi",
+   "stem": "Os conhecimentos que o psicólogo utiliza na sua atuação em hospitais incluem conteúdos da psicopatologia, fisiologia, neurociência, psicologia social e abordagens comportamentais e cognitivas.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens a seguir, acerca do trabalho do psicólogo na área de psicologia da saúde, no contexto hospitalar."
+  },
+  {
+   "id": "eb18h-072",
+   "exam": "eb18h",
+   "num": 72,
+   "area": "psi",
+   "stem": "A teoria sistêmica do comportamento não é mais utilizada no trabalho de psicologia da saúde porque é fundamentada no modelo biomédico.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Julgue os itens a seguir, acerca do trabalho do psicólogo na área de psicologia da saúde, no contexto hospitalar."
+  },
+  {
+   "id": "eb18h-073",
+   "exam": "eb18h",
+   "num": 73,
+   "area": "psi",
+   "stem": "O trabalho do psicólogo junto a portadores de doenças crônicas inclui cuidados preventivos nos níveis secundário e terciário de assistência.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens a seguir, acerca do trabalho do psicólogo na área de psicologia da saúde, no contexto hospitalar."
+  },
+  {
+   "id": "eb18h-074",
+   "exam": "eb18h",
+   "num": 74,
+   "area": "psi",
+   "stem": "A prevenção de doenças e a promoção da saúde em pediatria devem acontecer desde o nascimento da criança, usando-se as premissas da psicoeducação para treinar pais e cuidadores no manejo dos diferentes aspectos ambientais e comportamentais da criança, conforme a realidade de cada família.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens a seguir, acerca do trabalho do psicólogo na área de psicologia da saúde, no contexto hospitalar."
+  },
+  {
+   "id": "eb18h-075",
+   "exam": "eb18h",
+   "num": 75,
+   "area": "psi",
+   "stem": "De acordo com o modelo da diátese, a única condição para que um estímulo ambiental atue como estressor sobre um organismo favorecendo o seu adoecimento é que o indivíduo exposto faça uma avaliação de incapacidade de manejo desse fator de precipitação.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Julgue os itens a seguir, acerca do trabalho do psicólogo na área de psicologia da saúde, no contexto hospitalar."
+  },
+  {
+   "id": "eb18h-076",
+   "exam": "eb18h",
+   "num": 76,
+   "area": "psi",
+   "stem": "A história de vida atual do doente coronariano deve ser investigada em termos de situações vivenciadas e respostas emocionais, pois condições psicológicas como frustração e depressão podem aumentar significativamente o risco de isquemia.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Considerando o trabalho do psicólogo em programa hospitalar que assiste pessoas portadoras de doenças crônicas, julgue os itens seguintes."
+  },
+  {
+   "id": "eb18h-077",
+   "exam": "eb18h",
+   "num": 77,
+   "area": "psi",
+   "stem": "Participantes de um programa de psicocardiologia que apresentam perda de memória e fala confusa devem ser tratados como portadores de outras condições, como a doença de Alzheimer, pois os sintomas referidos são incompatíveis com as consequências comportamentais de doenças cardiovasculares.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Considerando o trabalho do psicólogo em programa hospitalar que assiste pessoas portadoras de doenças crônicas, julgue os itens seguintes."
+  },
+  {
+   "id": "eb18h-078",
+   "exam": "eb18h",
+   "num": 78,
+   "area": "psi",
+   "stem": "A intervenção junto ao portador de cardiopatias deve incluir informações acerca de fatores de risco controláveis para o adoecimento, como o tabagismo, que, embora não favoreça a ocorrência de ataques cardíacos ou acidente vascular cerebral, pode aumentar a chance de morte se essas condições acontecerem.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Considerando o trabalho do psicólogo em programa hospitalar que assiste pessoas portadoras de doenças crônicas, julgue os itens seguintes."
+  },
+  {
+   "id": "eb18h-079",
+   "exam": "eb18h",
+   "num": 79,
+   "area": "psi",
+   "stem": "Se o psicólogo, ao assistir um paciente internado, reconhecer características de personalidade tipo A, ou pelo menos hostilidade considerada alta, ele deve incluir avaliação e intervenção sobre essas condições, pois elas aumentam o risco de morte entre doentes crônicos.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Considerando o trabalho do psicólogo em programa hospitalar que assiste pessoas portadoras de doenças crônicas, julgue os itens seguintes."
+  },
+  {
+   "id": "eb18h-080",
+   "exam": "eb18h",
+   "num": 80,
+   "area": "psi",
+   "stem": "Fatores psicossociais devem ser considerados no tratamento interdisciplinar da dor de idosos e mulheres, mas não de crianças em idade escolar, para as quais esses fatores não influenciam na percepção da dor.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Considerando o trabalho do psicólogo em programa hospitalar que assiste pessoas portadoras de doenças crônicas, julgue os itens seguintes."
+  },
+  {
+   "id": "eb18h-081",
+   "exam": "eb18h",
+   "num": 81,
+   "area": "psi",
+   "stem": "Por questões éticas, o psicólogo que atua em programas ambulatoriais deve trabalhar de modo individual ou, se trabalhar em equipe, ela deve ser composta apenas por outros profissionais da psicologia.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Com relação aos programas psicológicos de prevenção e tratamento em saúde mental, julgue os itens que se seguem."
+  },
+  {
+   "id": "eb18h-082",
+   "exam": "eb18h",
+   "num": 82,
+   "area": "psi",
+   "stem": "Um aspecto negativo da assistência ambulatorial em saúde mental, nos modelos atuais, é que ela evita internações, as quais, de acordo com o modelo biopsicossocial, seriam mais abrangentes, eficazes e humanizadas para o paciente do que o serviço ambulatorial.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Com relação aos programas psicológicos de prevenção e tratamento em saúde mental, julgue os itens que se seguem."
+  },
+  {
+   "id": "eb18h-083",
+   "exam": "eb18h",
+   "num": 83,
+   "area": "psi",
+   "stem": "No serviço ambulatorial que atua conforme o modelo biopsicossocial de saúde, tanto o usuário quanto seus familiares são convidados a participar da elaboração do projeto terapêutico.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Com relação aos programas psicológicos de prevenção e tratamento em saúde mental, julgue os itens que se seguem."
+  },
+  {
+   "id": "eb18h-084",
+   "exam": "eb18h",
+   "num": 84,
+   "area": "psi",
+   "stem": "Os programas de saúde conduzidos de acordo com as normas atuais utilizam técnicas e recursos voltados aos aspectos psicossociais do indivíduo, valorizando e incentivando mais a sua autonomia no contexto de vida pessoal do que a redução de sintomas e administração medicamentosa de crises.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Com relação aos programas psicológicos de prevenção e tratamento em saúde mental, julgue os itens que se seguem."
+  },
+  {
+   "id": "eb18h-085",
+   "exam": "eb18h",
+   "num": 85,
+   "area": "psi",
+   "stem": "Com relação ao atendimento grupal, deve ser considerado que, sendo o grupo aberto ou fechado, ele é preferível se comparado ao atendimento individual porque viabiliza a assistência a um maior número de pessoas.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Com relação aos programas psicológicos de prevenção e tratamento em saúde mental, julgue os itens que se seguem."
+  },
+  {
+   "id": "eb18h-086",
+   "exam": "eb18h",
+   "num": 86,
+   "area": "psi",
+   "stem": "No grupo terapêutico, as experiências pessoais entre os presentes são compartilhadas e discutidas, a partir da percepção de cada um, o que em geral favorece a elaboração adequada de uma proposta terapêutica compatível com as demandas apresentadas.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Considerando a assistência em saúde mental, julgue os próximos itens."
+  },
+  {
+   "id": "eb18h-087",
+   "exam": "eb18h",
+   "num": 87,
+   "area": "psi",
+   "stem": "No trabalho em grupo, o projeto terapêutico a ser desenvolvido inclui o cuidado no seguimento de princípios básicos aplicados a todos os participantes, por isso a contemplação de singularidades individuais fica fora da proposta.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Considerando a assistência em saúde mental, julgue os próximos itens."
+  },
+  {
+   "id": "eb18h-088",
+   "exam": "eb18h",
+   "num": 88,
+   "area": "psi",
+   "stem": "A informação acerca do diagnóstico, da evolução típica e do prognóstico para a condição clínica do paciente costuma ser ansiogênica, devendo, por isso, ser restrita à equipe, e não informada nem discutida com o indivíduo, que deve apenas aderir às orientações e atividades propostas pelo grupo terapêutico.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Considerando a assistência em saúde mental, julgue os próximos itens."
+  },
+  {
+   "id": "eb18h-089",
+   "exam": "eb18h",
+   "num": 89,
+   "area": "psi",
+   "stem": "Nesse tipo de assistência, o vínculo entre o profissional e o paciente é considerado um processo relevante, mediado pela confiança mútua, que estreita a relação entre as pessoas envolvidas.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Considerando a assistência em saúde mental, julgue os próximos itens."
+  },
+  {
+   "id": "eb18h-090",
+   "exam": "eb18h",
+   "num": 90,
+   "area": "psi",
+   "stem": "O acolhimento, que deve acontecer sempre, consiste na aceitação do indivíduo, em seu sofrimento e com seus problemas, por parte do profissional ou da equipe do serviço, sendo possível a exceção quando existe discordância entre a demanda do sujeito e a proposta terapêutica oferecida pela equipe.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Considerando a assistência em saúde mental, julgue os próximos itens."
+  },
+  {
+   "id": "eb18h-091",
+   "exam": "eb18h",
+   "num": 91,
+   "area": "psi",
+   "stem": "Cada grupo deve ser prioritariamente focado em uma condição clínica específica como, por exemplo, grupos formados exclusivamente por portadores de esquizofrenia ou de depressão.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Julgue os itens subsequentes, com relação aos cuidados e procedimentos reconhecidos como necessários ao planejamento e programação de serviços grupais para assistência a portadores de transtornos mentais."
+  },
+  {
+   "id": "eb18h-092",
+   "exam": "eb18h",
+   "num": 92,
+   "area": "psi",
+   "stem": "Inicialmente, a proposta e objetivos de um novo grupo deve partir do interesse e formação dos profissionais envolvidos e, ao longo dos atendimentos, pequenos ajustes podem ser implementados de acordo com as necessidades e demanda dos participantes.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Julgue os itens subsequentes, com relação aos cuidados e procedimentos reconhecidos como necessários ao planejamento e programação de serviços grupais para assistência a portadores de transtornos mentais."
+  },
+  {
+   "id": "eb18h-093",
+   "exam": "eb18h",
+   "num": 93,
+   "area": "psi",
+   "stem": "O método adotado para o funcionamento de grupos com um mesmo objetivo pode variar conforme os recursos disponíveis e o referencial teórico do profissional coordenador.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens subsequentes, com relação aos cuidados e procedimentos reconhecidos como necessários ao planejamento e programação de serviços grupais para assistência a portadores de transtornos mentais."
+  },
+  {
+   "id": "eb18h-094",
+   "exam": "eb18h",
+   "num": 94,
+   "area": "psi",
+   "stem": "Cuidadores e familiares que participam dos grupos informativos recebem informações profissionais acerca dos sintomas, tratamento e modos de lidar com o paciente e podem, em alguns grupos, participar ativamente da atividade contribuindo com sua experiência na discussão em foco.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens subsequentes, com relação aos cuidados e procedimentos reconhecidos como necessários ao planejamento e programação de serviços grupais para assistência a portadores de transtornos mentais."
+  },
+  {
+   "id": "eb18h-095",
+   "exam": "eb18h",
+   "num": 95,
+   "area": "psi",
+   "stem": "Durante as atividades de um grupo vivencial, a realidade, o sofrimento e as necessidades dos participantes são vivenciados e, com essa experiência, os componentes do grupo aprendem a pedir aquilo de que necessitam, a tratar conflitos, respeitar o outro e lidar com o próprio sofrimento com a colaboração de pares que vivem e expressam dificuldades diversas.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Julgue os itens subsequentes, com relação aos cuidados e procedimentos reconhecidos como necessários ao planejamento e programação de serviços grupais para assistência a portadores de transtornos mentais."
+  },
+  {
+   "id": "eb18h-096",
+   "exam": "eb18h",
+   "num": 96,
+   "area": "sus",
+   "stem": "A produção da informação estratégica no âmbito do monitoramento e avaliação é fator de estresse e desmotivação para o trabalhador.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Considerando a necessidade de monitoramento e avaliação do trabalho realizado nos serviços de saúde, julgue os itens a seguir, de acordo com a Política Nacional de Atenção Básica (PNAB)."
+  },
+  {
+   "id": "eb18h-097",
+   "exam": "eb18h",
+   "num": 97,
+   "area": "sus",
+   "stem": "Entre os itens que são objeto de avaliação do desempenho técnico, estão o relacionamento do profissional com o paciente e a aplicação da tecnologia médica.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Considerando a necessidade de monitoramento e avaliação do trabalho realizado nos serviços de saúde, julgue os itens a seguir, de acordo com a Política Nacional de Atenção Básica (PNAB)."
+  },
+  {
+   "id": "eb18h-098",
+   "exam": "eb18h",
+   "num": 98,
+   "area": "sus",
+   "stem": "A avaliação do resultado utiliza múltiplas medidas, que incluem a avaliação de saúde física, os inventários de saúde mental e o efeito da doença sobre o comportamento da pessoa assistida.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "A",
+   "context": "Considerando a necessidade de monitoramento e avaliação do trabalho realizado nos serviços de saúde, julgue os itens a seguir, de acordo com a Política Nacional de Atenção Básica (PNAB)."
+  },
+  {
+   "id": "eb18h-099",
+   "exam": "eb18h",
+   "num": 99,
+   "area": "sus",
+   "stem": "A avaliação situacional, que confirma ou corrige as ações em saúde, só é necessária nos casos em que não é feito o monitoramento sistemático e contínuo das informações relevantes ao processo de planejamento.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Considerando a necessidade de monitoramento e avaliação do trabalho realizado nos serviços de saúde, julgue os itens a seguir, de acordo com a Política Nacional de Atenção Básica (PNAB)."
+  },
+  {
+   "id": "eb18h-100",
+   "exam": "eb18h",
+   "num": 100,
+   "area": "sus",
+   "stem": "Um indicador é a medida que resulta do processo de avaliação e que informa a satisfação subjetiva do usuário com o serviço recebido.",
+   "options": [
+    "Certo",
+    "Errado"
+   ],
+   "answer": "B",
+   "context": "Considerando a necessidade de monitoramento e avaliação do trabalho realizado nos serviços de saúde, julgue os itens a seguir, de acordo com a Política Nacional de Atenção Básica (PNAB)."
+  }
+ ]
+}

@@ -725,6 +725,11 @@ const answeredCount = () => Object.keys(S.ans).filter(id => Q[id]).length;
 function areaStats(area){ let n=0, ok=0; for (const [id,r] of Object.entries(S.ans)) { const q = Q[id]; if (!q || q.area !== area || !r.h.length) continue; n++; if (r.h[r.h.length-1].ok) ok++; } return { n, ok }; }
 function statsFor(qs){ let ok=0, bad=0; qs.forEach(q => { const v = lastOk(q.id); if (v === true) ok++; else if (v === false) bad++; }); return { ok, bad, n: qs.length, done: ok + bad }; }
 const playable = qs => qs.filter(q => q.answer !== "NULA");
+/* itens de certo/errado (CEBRASPE): guardados como A = Certo, B = Errado, mostrados como C e E */
+const isCE = q => q.options.length === 2 && q.options[0] === "Certo";
+const lab = (q, L) => isCE(q) ? ({A:"C", B:"E"})[L] || L : L;
+const ansTxt = (q, L) => isCE(q) ? (L === "A" ? "Certo" : L === "B" ? "Errado" : L) : L;
+const simMins = qs => qs.reduce((t, q) => t + (isCE(q) ? 1.8 : 4.8), 0);
 
 /* ------------------------------------------------------------ navigation */
 const NAV = [
@@ -880,10 +885,10 @@ function vBloco(){
     <div class="card list exams">${exs.map(e => {
       const qs = examQs(e.id), st = statsFor(qs), n = qs.length, k = qs.findIndex(q => !rec(q.id));
       let act;
-      if (m === "simulado") act = "Fazer · " + durTxt(n * 4.8);
+      if (m === "simulado") act = "Fazer · " + durTxt(simMins(qs));
       else act = !st.done ? "Começar" : k >= 0 ? "Continuar" : "Refazer";
       return `<button class="exam" data-exam="${e.id}" data-mode="${m}">
-        <span class="ex-t"><span class="nm">${esc(e.year ? e.year + " · " : "")}${esc(e.short || e.title)}</span><span class="meta">${n} questões${st.done ? ` · ${st.done} feitas, ${Math.round(st.ok/st.done*100)}% de acerto` : ""}${e.prelim ? " · gabarito preliminar" : ""}</span></span>
+        <span class="ex-t"><span class="nm">${esc(e.year ? e.year + " · " : "")}${esc(e.short || e.title)}</span><span class="meta">${esc(e.banca)} · ${n} ${isCE(qs[0]) ? "itens de certo/errado" : "questões"}${st.done ? ` · ${st.done} feitas, ${Math.round(st.ok/st.done*100)}% de acerto` : ""}${e.prelim ? " · gabarito preliminar" : ""}</span></span>
         <span class="ex-go">${act} ›</span></button>`;
     }).join("")}</div>
     <button class="btn wide" ${m === "simulado" ? `data-sim="${b}"` : `data-mixblock="${b}"`}>🎲 ${m === "simulado" ? "Simulado misturando todas as provas deste local (até 50 questões)" : `Sortear ${S.prefs.mixN} questões de todas as provas deste local`}</button>
@@ -960,7 +965,7 @@ function vQuiz(){
     else if (L === sel) cls += " sel";
     if (!showing && RUN.cut[id] && RUN.cut[id][L]) cls += " cut";
     const why = "";
-    return `<button class="${cls}" data-opt="${L}" ${showing || q.answer === "NULA" && answered ? "disabled" : ""}><span class="L" aria-hidden="true">${L}</span><span><span class="sr">Alternativa ${L}: </span>${esc(o)}${showing && L === q.answer && q.answer !== "NULA" ? '<span class="mark">✓ gabarito</span>' : showing && L === sel && sel !== q.answer ? '<span class="mark">✗ sua resposta</span>' : ""}</span>${why}</button>`;
+    return `<button class="${cls}" data-opt="${L}" ${showing || q.answer === "NULA" && answered ? "disabled" : ""}><span class="L" aria-hidden="true">${lab(q, L)}</span><span><span class="sr">${isCE(q) ? "" : `Alternativa ${L}: `}</span>${esc(o)}${showing && L === q.answer && q.answer !== "NULA" ? '<span class="mark">✓ gabarito</span>' : showing && L === sel && sel !== q.answer ? '<span class="mark">✗ sua resposta</span>' : ""}</span>${why}</button>`;
   }).join("");
   const pal = RUN.ids.length > 1 ? `<details class="card" ${RUN.ids.length <= 60 ? "" : ""}><summary class="small" style="cursor:pointer;font-weight:600">Ir para outra questão (${Object.keys(RUN.done).length}/${RUN.ids.length} respondidas)</summary><div class="palette" style="margin-top:12px">${RUN.ids.map((x, k) => {
       let c = ""; const qq = Q[x];
@@ -969,8 +974,8 @@ function vQuiz(){
       if (k === RUN.i) c += " p-cur";
       return `<button class="${c}" data-jump="${k}" aria-label="Questão ${k+1}">${isSim || RUN.exam ? qq.num : k+1}</button>`; }).join("")}</div></details>` : "";
   const verdict = showing ? (q.answer === "NULA" ? "" : sel === q.answer
-      ? `<div class="verdict ok"><canvas class="blotc bloom" width="92" height="72" data-seed="${q.num*7+3}" data-color="var(--ok)"></canvas>Acertou! Gabarito ${q.answer}.</div>`
-      : `<div class="verdict bad"><canvas class="blotc bloom" width="92" height="72" data-seed="${q.num*5+1}" data-color="var(--bad)"></canvas>Você marcou ${sel}. Gabarito: ${q.answer}.</div>`) : "";
+      ? `<div class="verdict ok"><canvas class="blotc bloom" width="92" height="72" data-seed="${q.num*7+3}" data-color="var(--ok)"></canvas>Acertou! Gabarito: ${ansTxt(q, q.answer)}.</div>`
+      : `<div class="verdict bad"><canvas class="blotc bloom" width="92" height="72" data-seed="${q.num*5+1}" data-color="var(--bad)"></canvas>Você marcou ${ansTxt(q, sel)}. Gabarito: ${ansTxt(q, q.answer)}.</div>`) : "";
   const r = rec(id);
   const causeSel = r && r.cause || "";
   const explHTML = showing ? `<div class="expl">
@@ -1085,7 +1090,7 @@ function vResultado(){
     <p class="sub">${R.ok} acertos em ${R.n} questões${R.sim ? " · " + blank.length + " em branco" : ""} · tempo ${fmt(R.time)}${R.sim ? " · +50 XP pelo simulado" : ""}</p>
     <div class="row">${wrong.length ? `<button class="btn pri" id="redoWrong">Refazer as ${wrong.length} que errei</button>` : ""}<button class="btn" data-go="inicio">Voltar ao início</button></div></div>${ring(p/100, "de acerto", p + "%")}</div>
     <div class="card"><div class="h2" style="margin-bottom:12px">Desempenho por tema</div><div class="bars">${Object.entries(byTopic).sort((a,b) => a[1].ok/a[1].n - b[1].ok/b[1].n).map(([t,v]) => barRow(TOPIC_NAMES[t]||t, v.ok, v.n)).join("")}</div></div>
-    ${wrong.length ? `<div class="card"><div class="h2" style="margin-bottom:6px">Onde você errou</div><div class="list">${wrong.map(id => liQ(Q[id], `marcou ${R.sel[id]} · gabarito ${Q[id].answer}`)).join("")}</div></div>` : ""}
+    ${wrong.length ? `<div class="card"><div class="h2" style="margin-bottom:6px">Onde você errou</div><div class="list">${wrong.map(id => liQ(Q[id], `marcou ${ansTxt(Q[id], R.sel[id])} · gabarito ${ansTxt(Q[id], Q[id].answer)}`)).join("")}</div></div>` : ""}
   </section>`;
 }
 function barRow(label, ok, n){ const p = n ? ok / n : 0; return `<div class="bar"><span class="lab" title="${esc(label)}">${esc(label)}</span><div class="meter"><i class="m-ok" style="width:${p*100}%"></i><i class="m-bad" style="width:${(1-p)*100}%"></i></div><span class="val">${ok}/${n} · ${Math.round(p*100)}%</span></div>`; }
@@ -1113,7 +1118,7 @@ function vErros(){
       <select class="sel" id="ef-cause" aria-label="Motivo"><option value="">Todos os motivos</option>${[...CAUSES,["sem","Sem motivo marcado"]].map(([k,l]) => `<option value="${k}" ${ERR_FILTER.cause===k?"selected":""}>${esc(l)}</option>`).join("")}</select>
     </div></details>
     <button class="btn pri errrun" id="errRun" ${qs.length?"":"disabled"}>Refazer ${qs.length} ${qs.length===1?"questão":"questões"}</button>
-    <div class="card list">${qs.map(q => { const r = rec(q.id), last = r.h[r.h.length-1], nErr = r.h.filter(h => !h.ok).length; return liQ(q, `marcou ${last.a} · gab. ${q.answer}${nErr>1?" · errou "+nErr+"x":""}`); }).join("") || `<div class="empty">Nada com esses filtros.</div>`}</div>
+    <div class="card list">${qs.map(q => { const r = rec(q.id), last = r.h[r.h.length-1], nErr = r.h.filter(h => !h.ok).length; return liQ(q, `marcou ${ansTxt(q, last.a)} · gab. ${ansTxt(q, q.answer)}${nErr>1?" · errou "+nErr+"x":""}`); }).join("") || `<div class="empty">Nada com esses filtros.</div>`}</div>
   </section>`;
 }
 function bindErros(){
@@ -1343,6 +1348,7 @@ document.addEventListener("keydown", e => {
   if (VIEW !== "quiz" || !RUN) return;
   const k = e.key.toLowerCase(), click = sel => { const el = $(sel); if (el && !el.disabled) { el.click(); return true; } return false; };
   let map = { "1":"a","2":"b","3":"c","4":"d","5":"e" }, L = map[k] || k;
+  const cq = Q[RUN.ids[RUN.i]]; if (cq && isCE(cq) && (k === "c" || k === "e")) L = k === "c" ? "a" : "b";
   if (/^[a-e]$/.test(L) && !(tag === "button" && (k === " "))) { if (click(`[data-opt="${L.toUpperCase()}"]`)) e.preventDefault(); return; }
   if (k === "enter" && ((tag !== "button" && tag !== "summary" && tag !== "a") || e.target.matches("[data-opt]"))) { if (!click("#qconfirm")) click("#qnext"); e.preventDefault(); return; }
   if (k === "arrowright" || k === "n") { if (click("#qnext")) e.preventDefault(); return; }
@@ -1371,7 +1377,7 @@ function keywords(e){
   const out = [], seen = new Set();
   (e || "").replace(/\*\*(.+?)\*\*/g, (_, t) => {
     t = t.replace(/[.:;,]+$/, "").trim(); const k = t.toLowerCase();
-    if (t.length < 3 || t.length > 70 || /^[VF\s–-]+$/.test(t) || /^[IVX,\se]+$/.test(t) || /anulad/i.test(t) || seen.has(k)) return;
+    if (t.length < 3 || t.length > 70 || /^[VF\s–-]+$/.test(t) || /^[IVX,\se]+$/.test(t) || /^(certo|errado)$/i.test(t) || /anulad/i.test(t) || seen.has(k)) return;
     seen.add(k); out.push(t);
   });
   return out.slice(0, 6);
@@ -1512,8 +1518,8 @@ function vDecks(R){
 function fcFaces(c){
   if (c.q) {
     const q = c.q, X = q.x || {}, [k] = splitKey(X.e || "");
-    const ans = q.answer === "NULA" ? "Questão anulada" : `${q.answer}) ${q.options["ABCDE".indexOf(q.answer)] || ""}`;
-    return [`<div class="fc-src">${esc(c.src)}</div><div class="fc-q">${markCommand(esc(q.stem))}</div><ol class="fc-opts" type="A">${q.options.map(o => `<li>${esc(o)}</li>`).join("")}</ol>`,
+    const ans = q.answer === "NULA" ? "Questão anulada" : isCE(q) ? ansTxt(q, q.answer) : `${q.answer}) ${q.options["ABCDE".indexOf(q.answer)] || ""}`;
+    return [`<div class="fc-src">${esc(c.src)}</div><div class="fc-q">${markCommand(esc(q.stem))}</div>${isCE(q) ? `<div class="fc-opts">Certo ou errado?</div>` : `<ol class="fc-opts" type="A">${q.options.map(o => `<li>${esc(o)}</li>`).join("")}</ol>`}`,
             `<div class="fc-src">Gabarito</div><div class="fc-a"><b>${esc(ans)}</b></div>${k ? `<div class="keypt"><span class="kp-l">Ponto-chave</span>${rich(k).replace(/<\/?p>/g, "")}</div>` : ""}<button class="btn sm" data-open="${q.id}">Abrir a questão completa</button>`];
   }
   return [`<div class="fc-src">${esc(c.src)}</div><div class="fc-q">${rich(c.f).replace(/<\/?p>/g, "")}</div>`, `<div class="fc-src">Resposta</div><div class="fc-a">${rich(c.b).replace(/<\/?p>/g, "")}</div>`];
@@ -1590,7 +1596,7 @@ document.addEventListener("click", e => {
   if (t.dataset.exam){
     const qs = examQs(t.dataset.exam), mode = t.dataset.mode;
     const e2 = EXAMS[t.dataset.exam];
-    if (mode === "simulado") startRun(qs.map(q => q.id), { mode: "simulado", title: "Simulado · " + (e2.year||"") + " " + e2.short, limit: qs.length * 4.8 * 60000, exam: t.dataset.exam });
+    if (mode === "simulado") startRun(qs.map(q => q.id), { mode: "simulado", title: "Simulado · " + (e2.year||"") + " " + e2.short, limit: simMins(qs) * 60000, exam: t.dataset.exam });
     else startRun(qs.map(q => q.id), { mode: "estudo", title: (e2.year||"") + " · " + e2.short, exam: t.dataset.exam, resume: true });
   } else if (t.dataset.block){ CUR_BLOCK = t.dataset.block; go("bloco"); }
   else if (t.dataset.mix){ startRun(mix(playable(DATA.questions), S.prefs.mixN), { mode: "estudo", title: "Treino rápido" }); }

@@ -1,0 +1,495 @@
+{
+ "exam": {
+  "id": "eb23n",
+  "block": "eb",
+  "title": "Psicólogo – Neuropsicologia",
+  "year": 2023,
+  "banca": "IBFC",
+  "keysrc": "Gabarito oficial – Concurso 01/2023, Edital 3",
+  "short": "Neuropsicologia",
+  "prelim": false,
+  "pendente": true
+ },
+ "questions": [
+  {
+   "id": "eb23n-021",
+   "exam": "eb23n",
+   "num": 21,
+   "area": "sus",
+   "stem": "De acordo com o previsto na Resolução 453/2012, do Conselho Nacional da Saúde, assinale a alternativa incorreta.",
+   "options": [
+    "A instituição dos Conselhos de Saúde é estabelecida por lei federal, estadual, do Distrito Federal e municipal, obedecida a Lei nº\n8.142/90",
+    "A participação dos membros eleitos do Poder Legislativo, representação do Poder Judiciário e do Ministério Público, como conselheiros, não é permitida nos Conselhos de Saúde",
+    "Na instituição e reformulação dos Conselhos de Saúde o Poder Legislativo, respeitando os princípios da democracia, deverá acolher as demandas da população aprovadas nas Conferências de Saúde, e em consonância com a legislação",
+    "As três esferas de Governo garantirão autonomia administrativa para o pleno funcionamento do Conselho de Saúde, dotação orçamentária, autonomia financeira e organização da secretaria-executiva com a necessária infraestrutura e apoio técnico",
+    "Como Subsistema da Seguridade Social, o Conselho de Saúde atua na formulação e proposição de estratégias e no controle da execução das Políticas de Saúde, inclusive nos seus aspectos econômicos e financeiros"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-022",
+   "exam": "eb23n",
+   "num": 22,
+   "area": "sus",
+   "stem": "Com base na Constituição Federal de 1988, analise as afirmativas abaixo e assinale Verdadeiro (V) ou Falso (F): Compete ao Poder Público, nos termos da lei, organizar a seguridade social, com base nos seguintes objetivos:\n( ) uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais.\n( ) irredutibilidade do valor dos benefícios.\n( ) seletividade da cobertura e do atendimento.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V - V - V",
+    "V - V - F",
+    "V - F - V",
+    "F - F - V",
+    "F - F - F"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-023",
+   "exam": "eb23n",
+   "num": 23,
+   "area": "sus",
+   "stem": "De acordo com a Constituição Federal de 1988, analise o texto abaixo.\n“São de relevância pública as ______ e serviços de saúde, cabendo ao Poder Público dispor, nos termos da lei, sobre sua regulamentação, fiscalização e ______, devendo sua execução ser feita diretamente ou através de terceiros e, também, por pessoa física ou jurídica de direito ______”.\nAssinale a alternativa que preencha correta e respectivamente as seguintes lacunas.",
+   "options": [
+    "medidas / sanção / público",
+    "ações / controle / público",
+    "medidas / sanção / privado",
+    "medidas / controle / público",
+    "ações / controle / privado"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-024",
+   "exam": "eb23n",
+   "num": 24,
+   "area": "sus",
+   "stem": "Ante o que dispõe a Lei Orgânica da Saúde (Lei Federal nº 8.080/90) e suas alterações, analise as afirmativas abaixo.\nI. A saúde é um direito fundamental do ser humano, devendo o Estado prover as condições indispensáveis ao seu pleno exercício.\nII. O dever do Estado de garantir a saúde consiste na formulação e execução de políticas econômicas e sociais que visem à eliminação de riscos de doenças e de outros agravos e no estabelecimento de condições que assegurem acesso regional e igualitário às ações e aos serviços para a sua promoção, proteção e recuperação.\nIII. O dever do Estado exclui o das pessoas, da família, das empresas e da sociedade.\nAssinale a alternativa correta.",
+   "options": [
+    "Apenas a afirmativa I é verdadeira",
+    "Apenas as afirmativas I e II são verdadeiras",
+    "As afirmativas I, II e III são falsas",
+    "Apenas as afirmativas II e III são verdadeiras",
+    "Apenas as afirmativas I e III são verdadeiras"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-025",
+   "exam": "eb23n",
+   "num": 25,
+   "area": "sus",
+   "stem": "De acordo com a Lei Federal nº 8.142/1990 e suas alterações, assinale a alternativa incorreta.",
+   "options": [
+    "O Conselho Nacional de Secretários de Saúde (Conass) e o Conselho Nacional de Secretários Municipais de Saúde (Conasems) terão representação no Conselho Nacional de Saúde",
+    "A representação dos usuários nos Conselhos de Saúde e Conferências será paritária em relação ao conjunto dos demais segmentos",
+    "As Conferências de Saúde e os Conselhos de Saúde terão sua organização e normas de funcionamento definidas em regimento próprio, aprovadas pelo respectivo conselho",
+    "O Conselho de Saúde, em caráter transitório e consultivo, órgão colegiado composto por representantes do governo, prestadores de serviço, profissionais de saúde e usuários, atua na formulação de estratégias e no controle da execução da política de saúde na instância correspondente, inclusive nos aspectos econômicos e financeiros, cujas decisões serão homologadas pelo chefe do poder legalmente constituído em cada esfera do governo",
+    "A Conferência de Saúde reunir-se-á a cada quatro anos com a representação dos vários segmentos sociais, para avaliar a situação de saúde e propor as diretrizes para a formulação da política de saúde nos níveis correspondentes, convocada pelo Poder Executivo ou, extraordinariamente, por esta ou pelo Conselho de Saúde"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-026",
+   "exam": "eb23n",
+   "num": 26,
+   "area": "sus",
+   "stem": "Conforme a Resolução - RDC nº 63/2011, que dispõe sobre os requisitos de boas práticas de funcionamento para os serviços de saúde, assinale a alternativa correta.",
+   "options": [
+    "O instrumento normativo em questão possui o objetivo de estabelecer requisitos de boas práticas para funcionamento de serviços de saúde, fundamentados na quantificação, na humanização da atenção e gestão, e na eliminação de riscos aos usuários e meio ambiente",
+    "O instrumento normativo em análise se aplica a todos os serviços de saúde no país, exceto aos militares",
+    "O serviço de saúde deve desenvolver ações no sentido de estabelecer uma política de qualidade envolvendo estrutura, processo e resultado na sua gestão dos serviços",
+    "As Boas Práticas de Funcionamento (BPF) são os componentes da Garantia da Quantidade que asseguram que os serviços são ofertados de maneira suficiente",
+    "O serviço de saúde deve utilizar a Garantia da Quantidade como ferramenta de gerenciamento"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-027",
+   "exam": "eb23n",
+   "num": 27,
+   "area": "sus",
+   "stem": "De acordo com a Carta dos Direitos e Deveres da Pessoa Usuária da Saúde (Resolução CNS nº 553/2017), a promoção e a proteção da saúde devem estar relacionadas com as condições sociais, culturais e econômicas das pessoas, incluídos aspectos como:",
+   "options": [
+    "segurança alimentar e nutricional, e saneamento básico e ambiental",
+    "iniciativas de combate às endemias e doenças intransmissíveis, e combate a todas as formas de violência e discriminação",
+    "educação baseada nos princípios do Direito Médico",
+    "tratamento às doenças controladas conforme cada região do País",
+    "acesso aos meios de trabalho, energia elétrica, transporte público e assistência social"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-028",
+   "exam": "eb23n",
+   "num": 28,
+   "area": "sus",
+   "stem": "Para efeito do Decreto nº 7.508/2011, o qual regulamentou a Lei nº 8.080/90, considera-se:\nI. ______ - acordo de colaboração firmado entre entes federativos com a finalidade de organizar e integrar as ações e serviços de saúde na rede regionalizada e hierarquizada, com definição de responsabilidades, indicadores e metas de saúde, critérios de avaliação de desempenho, recursos financeiros que serão disponibilizados, forma de controle e fiscalização de sua execução e demais elementos necessários à implementação integrada das ações e serviços de saúde.\nII. ______ - instâncias de pactuação consensual entre os entes federativos para definição das regras da gestão compartilhada do SUS.\nIII. ______ - documento que estabelece: critérios para o diagnóstico da doença ou do agravo à saúde; o tratamento preconizado, com os medicamentos e demais produtos apropriados, quando couber; as posologias recomendadas; os mecanismos de controle clínico; e o acompanhamento e a verificação dos resultados terapêuticos, a serem seguidos pelos gestores do SUS.\nAssinale a alternativa que preencha correta e respectivamente as lacunas.",
+   "options": [
+    "Rede de Atenção à Saúde / Portas de Entrada / Região de Saúde",
+    "Comissões Intergestores / Região de Saúde / Portas de Entrada",
+    "Região de Saúde / Serviços Especiais de Acesso Aberto/ Contrato Organizativo da Ação Pública da Saúde",
+    "Portas de Entrada / Rede de Atenção à Saúde / Região de Saúde",
+    "Contrato Organizativo da Ação Pública da Saúde / Comissões Intergestores / Protocolo Clínico e Diretriz Terapêutica"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-029",
+   "exam": "eb23n",
+   "num": 29,
+   "area": "sus",
+   "stem": "De acordo com a Carta dos Direitos e Deveres da Pessoa Usuária da Saúde (Resolução CNS nº 553/2017), analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). É direito da pessoa ter atendimento adequado, inclusivo e acessível, com qualidade, no tempo certo e com garantia de continuidade do tratamento, e para isso deve ser assegurado:\n( ) atendimento ágil, com estratégias para evitar o agravamento, com tecnologia apropriada, por equipe multiprofissional capacitada e com condições adequadas de atendimento.\n( ) disponibilidade efêmera e acesso a bens e serviços de imunização conforme calendário e especificidades municipais.\n( ) espaços de diálogo entre usuários e profissionais da saúde, gestores e o Ministério Público sobre diferentes formas de tratamentos possíveis.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V - V - V",
+    "V - V - F",
+    "F - F - V",
+    "V - F - F",
+    "F - F - F"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-030",
+   "exam": "eb23n",
+   "num": 30,
+   "area": "sus",
+   "stem": "Quanto aos princípios e diretrizes que o Núcleo de Segurança do Paciente (NSP) deve adotar de acordo com a Resolução – RDC nº 36/2013, que institui ações para a segurança do paciente em serviços de saúde e dá outras providências, assinale a alternativa incorreta.",
+   "options": [
+    "A melhoria contínua dos processos de cuidado e do uso de tecnologias da saúde",
+    "A contribuição à ocorrência do evento adverso",
+    "A disseminação sistemática da cultura de segurança",
+    "A articulação e a integração dos processos de gestão de risco",
+    "A garantia das boas práticas de funcionamento do serviço de saúde"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-041",
+   "exam": "eb23n",
+   "num": 41,
+   "area": "psi",
+   "stem": "O crânio pode ser dividido em duas partes, sendo elas o crânio neural e o crânio visceral. Em relação a composição e a função destes, analise as afirmativas abaixo.\nI. O crânio, num todo (neural e visceral), é composto por 22 ossos.\nII. O crânio visceral é composto pelo osso zigomático, os ossos nasais, maxilar e mandíbula, totalizando, entre todos estes, 14 ossos.\nIII. O crânio visceral, conhecido como os ossos da face, estão relacionados com órgãos do sistema digestivo e respiratório.\nIV. O crânio neural é composto pelos ossos que formam as faces superior, posterior, lateral, anterior e inferior da cabeça, e tem como uma de suas principais finalidades abrigar o encéfalo.\nAssinale a alternativa correta.",
+   "options": [
+    "As afirmativas I e IV estão corretas",
+    "As afirmativas II, III e IV estão corretas",
+    "As afirmativas I e III estão corretas",
+    "Apenas a afirmativa IV está correta",
+    "As afirmativas I, II, III e IV estão corretas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-042",
+   "exam": "eb23n",
+   "num": 42,
+   "area": "psi",
+   "stem": "Um neurônio é composto por diversas partes, sendo elas o corpo celular, dendritos, axônios e terminal pré-sináptico, além de possuir diferentes classificações. Quanto a essas classificações, assinale a alternativa correta.",
+   "options": [
+    "Um neurônio pode ser classificado como bipolar da retina, pseudo unipolar, célula multipolar crítica e interneurônio",
+    "Um neurônio pode ser classificado como funcional e não funcional",
+    "Um neurônio pode ser classificado como saudável, bipolar e pseudo unipolar",
+    "Um neurônio pode ser classificado como bipolar da retina, pseudo unipolar e astrócitos",
+    "Não existem classificações para neurónios"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-043",
+   "exam": "eb23n",
+   "num": 43,
+   "area": "psi",
+   "stem": "Em 1848, um acidente com o jovem Phineas Gage, que teve o crânio atravessado por uma barra de ferro em uma explosão, da qual sobreviveu, permanecendo lúcido nas horas que se seguiram ao acidente, contribuiu quase que de maneira revolucionária com os estudos em relação às funções dos lobos frontais, antes conhecidos como “lobos silenciosos”, já que não são dotados da especificidade de apresentar uma função única, prontamente classificável. Em relação a função dos lobos frontais, assinale a alternativa correta.",
+   "options": [
+    "Os lobos frontais são responsáveis pela função de avaliar apenas o sucesso das ações dirigidas a objetivos estabelecidos",
+    "Os lobos frontais têm a função de integrar todas as informações sensoriais",
+    "Os lobos frontais são responsáveis pela função de percepção visual, incluindo cor, forma e movimento",
+    "A função exercida pelo lobo frontal não se refere a nenhuma habilidade mental específica, porém abrange todas elas. Por esta razão, a função dos lobos frontais é chamada de função executiva",
+    "A função dos lobos frontais é manter o equilíbrio, controle do tônus muscular e a coordenação motora"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-044",
+   "exam": "eb23n",
+   "num": 44,
+   "area": "psi",
+   "stem": "A neuropsicologia, no intuito de avaliar as funções cognitivas, lança mão de diferentes métodos, dentre eles, estão os testes neuropsicológicos. Quanto a avaliação da memória, assinale a alternativa correta.",
+   "options": [
+    "Teste Casa - Árvore - Pessoa - Técnica Projetiva de Desenho (HTP)",
+    "Teste das Matrizes Avançadas de Raven",
+    "Teste da Figura Complexa de Rey-Osterrieth",
+    "Teste Palográfico",
+    "Teste Wisconsin de Classificação de Cartas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-045",
+   "exam": "eb23n",
+   "num": 45,
+   "area": "psi",
+   "stem": "Malloy-Diniz Et-al (2016) em seu livro Neuropsicologia Aplicações Clínicas, apresenta diversas reflexões acerca da Neuropsicologia seu conceito e funções. Analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) O exame neuropsicológico é um procedimento de investigação cujo objetivo geral é esclarecer questões sobre o funcionamento cognitivo, comportamental e em menor grau emocional de um paciente.\n( ) Diferente de outras modalidades de avaliação cognitiva, o exame neuropsicológico parte necessariamente de um pressuposto monista materialista segundo o qual todo comportamento, processo cognitivo ou reação emocional tem como base a atividade de sistemas neurais específicos.\n( ) Os testes psicológicos são indispensáveis na prática da neuropsicologia, porém muitas vezes são supervalorizados em diversos programas de formação em neuropsicologia e por profissionais em início de carreira.\n( ) Embora os testes sejam muito utilizados nas avaliações neuropsicológicas, eles correspondem apenas a um dos pilares deste tipo de exame, sendo os demais: a entrevista, a observação comportamental e as escalas de avaliação de sintomas.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo:",
+   "options": [
+    "V - V - V - V",
+    "V - V - F - F",
+    "V - F - V - F",
+    "V - F - F - F",
+    "V - F - F - V"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-046",
+   "exam": "eb23n",
+   "num": 46,
+   "area": "psi",
+   "stem": "Cada área cerebral apresenta funções específicas. Há um lobo cerebral que tem dentre suas funções as percepções visuais. Diante do exposto, assinale a alternativa correta.",
+   "options": [
+    "Lobo occipital",
+    "Lobo temporal",
+    "Lobo parietal",
+    "Lobo parieto-temporal",
+    "Lobo frontal"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-047",
+   "exam": "eb23n",
+   "num": 47,
+   "area": "psi",
+   "stem": "Leia atentamente a definição de um dos diferentes tipos de diagnóstico em neuropsicologia.\n“O diagnóstico ______ consiste em descrever os sinais e sintomas em termos de padrões de associação de sinais e sintomas (síndromes) ou dissociações entre funções ______ e ______, as quais são interpretadas no contexto de modelos de processamento de informação. É construído a partir dos dados de história clínica e observação do comportamento”. (MALLOY-DINIZ Et-al, 2016).\nAssinale a alternativa que preencha correta e respectivamente as lacunas.",
+   "options": [
+    "funcional / atenção / memória",
+    "topográfico / comprometidas / preservadas",
+    "ecológico / atenção / memória",
+    "funcional / comprometidas / preservadas",
+    "nosológico / atenção / memória"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-048",
+   "exam": "eb23n",
+   "num": 48,
+   "area": "psi",
+   "stem": "Existem etapas para realização do exame neuropsicológico que visam garantir a confiabilidade e efetividade dessa avaliação (MALLOY-DINIZ Et-al, 2016). A esse respeito, analise as afirmativas abaixo.\nI. O primeiro passo é a entrevista clínica na qual deve-se realizar uma exaustiva anamnese sobre o paciente, investigando a fundo sua história de vida e levantando dados para formulação de hipóteses sobre sua condição.\nII. O primeiro passo é a definição dos testes que serão usados na bateria, para posteriormente ser realizada a entrevista clínica com o paciente.\nIII. Na entrevista clínica, o profissional deve tomar cuidado para não obter muitos dados sobre a história de vida do paciente, para que tais dados não influenciem na análise dos resultados dos testes usados.\nIV. A definição da bateria de testes deve ser necessariamente a mesma para todos os pacientes, permitindo a comparação entre os sujeitos.\nEstão corretas as afirmativas:",
+   "options": [
+    "I apenas",
+    "II apenas",
+    "III apenas",
+    "IV apenas",
+    "I, II, III e IV"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-049",
+   "exam": "eb23n",
+   "num": 49,
+   "area": "psi",
+   "stem": "A entrevista clínica é o componente mais importante de um exame neuropsicológico de modo que é visto por alguns autores da área como o “cérebro” desse procedimento clínico. Analise as afirmativas abaixo.\nI. A entrevista clínica na neuropsicologia é um processo com objetivo específico, que deve ser planejada e estruturada com antecedência, considerando os principais pontos a serem abordados e o conjunto de informações que serão essenciais para o diagnóstico e acompanhamento do caso.\nII. Os dados obtidos pela entrevista clínica não são totalmente confiáveis, e por isso, não devem servir como fundamento para a definição das hipóteses diagnósticas que posteriormente serão testadas.\nIII. Apesar de não haver consenso sobre a melhor estruturação da entrevista clínica, ela deve contemplar ao menos aspectos sociodemográficos, familiares e culturais, aspectos relacionados ao desenvolvimento e saúde do paciente, queixa e sintomas atuais, o curso clínico desses sintomas e suas respectivas repercussões sociais e funcionais.\nIV. O modelo mais usado nas entrevistas clínicas em neuropsicologia é o semiestruturado, no qual a partir de um conjunto de perguntas predeterminado, o psicólogo tem autonomia e flexibilidade para abordar outros tópicos que possam surgir.\nAssinale a alternativa correta.",
+   "options": [
+    "Apenas as afirmativas I, II e III estão corretas",
+    "Apenas as afirmativas I e III estão corretas",
+    "Apenas a afirmativa IV está correta",
+    "Apenas as afirmativas I, III e IV estão corretas",
+    "As afirmativas I, II, III e IV estão corretas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-050",
+   "exam": "eb23n",
+   "num": 50,
+   "area": "psi",
+   "stem": "O exame do estado mental é um recurso usado por áreas como a Psicologia, Neurologia e a Psiquiatria. Dentro de um exame neuropsicológico, o exame do estado mental pode ajudar na identificação de sinais e sintomas que posteriormente podem ser avaliados por métodos específicos como testes e escalas. A respeito dos aspectos a serem contemplados durante a realização do exame do estado mental, assinale a alternativa incorreta.",
+   "options": [
+    "aparência/conduta, orientação e pensamento",
+    "linguagem, estado emocional e sensopercepção",
+    "consciência, juízo crítico da realidade (INSIGHT) e orientação",
+    "atividade motora, estado emocional e consciência",
+    "inteligência, consciência e orientação"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-051",
+   "exam": "eb23n",
+   "num": 51,
+   "area": "psi",
+   "stem": "A neuroanatomia divide o cérebro em dois hemisférios (direito e esquerdo), e esses ainda são subdivididos em quatro lobos cerebrais, sendo eles: lobo frontal, temporal, parietal e occipital. Compondo o lobo frontal, temos o córtex préfrontal e, mais especificamente, o córtex órbitofrontal. Pensando nos córtex mencionados, quanto à(s) função(ões) neuropsicológicas dos mesmos, assinale a alternativa correta.",
+   "options": [
+    "Ambos são responsáveis apenas pelo ajuste social do comportamento",
+    "São parte das funções o planejamento de ações, assim como pelo controle dos impulsos, tomada de decisões e resolução de problemas",
+    "São parte das funções a elaboração de estratégias para lidar com situações de estresse e a percepção visual",
+    "Parte das funções é o planejamento de ações, porém, não possuem relação a capacidade de inibir respostas impulsivas",
+    "São parte das funções o planejamento de ações, considerando apenas consequências a curto prazo"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-052",
+   "exam": "eb23n",
+   "num": 52,
+   "area": "psi",
+   "stem": "As funções executivas (FE) são a base do nosso comportamento intencional e incluem diversos processos cognitivos. Leia abaixo o conceito de um desses processos.\n“______ consiste na capacidade de inibir respostas prepotentes (impulsivas) fazendo com que evitemos ______”. (MALLOY-DINIZ Et-al, 2016).\nAssinale a alternativa que preencha correta e respectivamente as lacunas.",
+   "options": [
+    "Memória operacional / Problemas de memória",
+    "Controle inibitório / Estímulos distratores",
+    "Flexibilidade cognitiva / Interferência no curso do pensamento",
+    "Autocontrole / Estímulos distratores",
+    "Memória operacional / Problemas de linguagem"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-053",
+   "exam": "eb23n",
+   "num": 53,
+   "area": "psi",
+   "stem": "De forma simplificada a neuropsicologia pode ser entendida como o estudo das relações entre o cérebro e o comportamento. Os principais métodos e técnicas para a investigação das relações entre o cérebro e comportamento incluem a manipulação do sistema nervoso e a mensuração de parâmetros do sistema nervoso. Diante do exposto, assinale a alternativa correta.",
+   "options": [
+    "Os métodos de manipulação incluem a estimulação e os testes neuropsicológicos e psicométricos",
+    "Os métodos de manipulação incluem a estimulação e os registros por neuroimagens",
+    "Os métodos de mensuração incluem os testes neuropsicológicos e psicométricos e registros eletromagnéticos",
+    "Os métodos de mensuração incluem a inibição temporária/reversível e a inibição permanente/ irreversível",
+    "Os métodos de manipulação e mensuração não tem diferença significativa entre si, sendo apenas uma subdivisão didática"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-054",
+   "exam": "eb23n",
+   "num": 54,
+   "area": "psi",
+   "stem": "Uma bateria de avaliação de atenção normalmente inclui testes que avaliam os diferentes tipos de atenção, tais como Atenção Concentrada, Dividida e Alternada. Dentre os testes validados pelo Conselho Federal de Psicologia há diversas baterias que podem ser usadas para essa função, assinale a alternativa correta.",
+   "options": [
+    "HTP",
+    "BPA",
+    "TEPIC-M",
+    "G-38",
+    "BFP"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-055",
+   "exam": "eb23n",
+   "num": 55,
+   "area": "psi",
+   "stem": "João, 8 anos de idade, é encaminhado pela escola para avaliação neuropsicológica devido a queixa de dificuldade de aprendizagem. Durante a entrevista inicial a mãe relata que o mesmo não se prende a detalhes e comete erros repetidos e descuidados em trabalhos escolares, têm dificuldade para completar tarefas e jogos que inicia e dificuldade de seguir instruções. A partir desses dados iniciais, assinale a alternativa correta quanto à provável função cognitiva alterada.",
+   "options": [
+    "Atenção",
+    "Memória",
+    "Abstração",
+    "Raciocínio lógico",
+    "Inteligência"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-056",
+   "exam": "eb23n",
+   "num": 56,
+   "area": "psi",
+   "stem": "A Neuropsicologia é um campo de atuação da Psicologia, que apresenta seu objetivo de estudo, métodos e fundamentos próprios para seu estudo. Com base no autor HAASE (2012), assinale a alternativa incorreta.",
+   "options": [
+    "A neuropsicologia é considerada uma disciplina científica que se ocupa das relações cérebro/funções cognitivas",
+    "É uma ciência de caráter interdisciplinar em suas origens, que busca estabelecer uma relação entre processos fisiológicos e o funcionamento cerebral",
+    "É uma ciência dedicada a estudar a expressão comportamental, social e emocional das disfunções cerebrais",
+    "É uma ciência dedicada a estudar os déficits em funções superiores, as inter-relações entre cérebro e comportamento humano, cérebro e funções cognitivas",
+    "É uma área mais experimental do que psicométrica, com tarefas e paradigmas experimentais que norteiam para interpretação de processos subjacentes"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-057",
+   "exam": "eb23n",
+   "num": 57,
+   "area": "psi",
+   "stem": "Com base nos estudos da neuropsicologia, algumas áreas do cérebro humano, exercem papéis importantes para a função da linguagem. Referente a essa área, assinale a alternativa correta.",
+   "options": [
+    "Lobo parietal esquerdo",
+    "Lobo parietal direito",
+    "Lobo frontal esquerdo",
+    "Lobo frontal direito",
+    "Lobo occipital"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-058",
+   "exam": "eb23n",
+   "num": 58,
+   "area": "psi",
+   "stem": "Um indivíduo possui dificuldade na compreensão da fala e em decorrência disso, apresenta dificuldade na expressão da mesma. Existe uma área do crânio intimamente ligada a esta função (fala). A respeito das áreas do cérebro, assinale a alternativa correta.",
+   "options": [
+    "Área de Broca",
+    "Área de Wernicke",
+    "Giro angular",
+    "Giro parietal inferior",
+    "Lobo frontal"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-059",
+   "exam": "eb23n",
+   "num": 59,
+   "area": "psi",
+   "stem": "Dentre as funções cognitivas presentes no comportamento humano está a capacidade de promover interação social, possibilitando desenvolver psicologicamente aspectos maturacionais e sociais. Considerando a função cognitiva descrita acima, assinale a alternativa correta.",
+   "options": [
+    "Pensamento",
+    "Memória",
+    "Atenção",
+    "Consciência",
+    "Linguagem"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb23n-060",
+   "exam": "eb23n",
+   "num": 60,
+   "area": "psi",
+   "stem": "As funções cognitivas estão relacionadas ao processamento de informações, sendo um importante componente para a avaliação psicológica. Sobre as habilidades de responsabilidade do lobo frontal, assinale a alternativa incorreta.",
+   "options": [
+    "Planejamento",
+    "Abstração",
+    "Monitoramento",
+    "Regulação emocional",
+    "Descrição"
+   ],
+   "answer": "?",
+   "context": null
+  }
+ ]
+}

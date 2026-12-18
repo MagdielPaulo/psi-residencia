@@ -1,0 +1,644 @@
+{
+ "exam": {
+  "id": "eb19h",
+  "block": "eb",
+  "title": "Psicólogo – Área Hospitalar (Nacional)",
+  "year": 2019,
+  "banca": "IBFC",
+  "keysrc": "Gabarito oficial – Concurso 01/2019, Edital 3",
+  "short": "Hospitalar",
+  "prelim": false,
+  "pendente": true
+ },
+ "questions": [
+  {
+   "id": "eb19h-016",
+   "exam": "eb19h",
+   "num": 16,
+   "area": "sus",
+   "stem": "Considerando que os símbolos ∧, ∨, → e ↔ representem operadores lygicos e significam ³e´, ³ou´, ³entmo´ e ³se e somente se´, respectivamente, análise os seguintes testes lógicos e dê valores de Verdadeiro (V) ou Falso (F).\n( ) ሺ32 െ3 ൈ12 ൌ െ4 ∧12 + 15 ൌ27ሻ\n( ) ሺ15 + 2 17 ∨18 െ9 ൌ9 ሻ\n( ) ሺ12 ൊ4 ൌ4 ↔25 െ13 ൌ12ሻ\n( ) 33ሻ ሺ48 ൊ4 ൌ12 →16 + 17\n( ) ሺ13 + 12 ൌ 9 ∨1 + 1 ൌ3ሻ Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V, F, V, F, V d) V, F, F, V, V",
+    "V, V, F, F, F e) F, V, F, V, F",
+    "F, F, V, V, V"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-017",
+   "exam": "eb19h",
+   "num": 17,
+   "area": "sus",
+   "stem": "Se A e B simbolizam, respectivamente, as proposio}es ³Jomo recebe uma promoomo no emprego´ e ³Jomo compra um carro novo´, considere a proposiomo composta A ĺ B para analisar as afirmações.\nI. A proposição composta A ĺ B é falsa se A é falsa e B é falsa.\nII. A proposição composta A ĺ B é verdadeira se B é verdadeira e A é verdadeira.\nIII. A proposição composta A ĺ B é verdadeira se A é falsa e B é verdadeira.\nAssinale a alternativa correta.",
+   "options": [
+    "Apenas a segunda afirmação é verdadeira",
+    "Apenas a terceira afirmação é falsa",
+    "Apenas a segunda afirmação é falsa",
+    "Todas as afirmações são verdadeiras",
+    "Apenas a primeira afirmação é falsa"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-018",
+   "exam": "eb19h",
+   "num": 18,
+   "area": "sus",
+   "stem": "Dada a sentença\n“Ou Camila é médica ou Ana é dentista.´ Assinale a alternativa que apresenta a negação das proposições anteriores.",
+   "options": [
+    "Camila não é médica e Ana não é dentista",
+    "Camila não é médica ou Ana não é dentista",
+    "Se Camila não é médica então Ana não é dentista",
+    "Camila é médica se e somente se Ana é dentista",
+    "Se Camila é médica então Ana é dentista"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-019",
+   "exam": "eb19h",
+   "num": 19,
+   "area": "sus",
+   "stem": "Considerando o conjunto de números inteiros de três algarismos, analise as afirmativas abaixo.\nI. Existem 56 números menores que 800, terminados em 0 e cujo algarismo da dezena é menor ou igual a 7.\nII. Existem 90 números pares, maiores que 350 cujo algarismo da dezena é igual a 2, 5 ou 9.\nIII. Existem 500 números cujo algarismo da centena é ímpar ou algarismo da dezena é ímpar.\nAssinale a alternativa correta.",
+   "options": [
+    "A primeira afirmação é verdadeira",
+    "A terceira afirmação é verdadeira",
+    "A primeira e a segunda afirmação são verdadeiras",
+    "A segunda e a terceira afirmações são verdadeiras",
+    "A segunda afirmação é verdadeira"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-020",
+   "exam": "eb19h",
+   "num": 20,
+   "area": "sus",
+   "stem": "Analise as sentenças a seguir, verificando quais resultam em valores lógicos verdadeiros e quais resultam em valores lógicos falsos. Considere que os stmbolos ĺ e ļ representam os operadores lygicos ³se«entmo´ e ³se e somente se´, respectivamente.\n( ) A probabilidade de se escolher, ao acaso, um número maior que 6 no conjunto A = {2,5,8,25,1,12} é de 50%.\n( ) A negação da negação de uma proposição, resulta na própria proposição.\n( ) (5 – 2 = 2) ĺ (5 + 2 = 8).\n( ) ( √169 > √225 ) ļ (4 > 3). De acordo com as sentenças apresentadas, assinale a alternativa que apresenta a sequência correta de cima para baixo dos valores lógicos das proposições.",
+   "options": [
+    "V, F, F, V",
+    "F, V, F, V",
+    "V, V, V, F",
+    "F, V, V, F",
+    "V, V, F, V"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-026",
+   "exam": "eb19h",
+   "num": 26,
+   "area": "psi",
+   "stem": "No Capítulo XVI do Estatuto da Empresa Brasileira de Serviços Hospitalares (EBSERH), é tratado sobre a auditoria interna, que é vinculada ao Conselho de Administração, diretamente ou por meio do comitê de auditoria. Sobre a auditoria interna da EBSERH, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) “Compete executar as atividades de auditoria de natureza contábil, financeira, orçamentária, administrativa, patrimonial e operacional da empresa.´\n( ) “Cabe propor as medidas preventivas e corretivas dos desvios detectados.´\n( ) “Deve verificar o cumprimento e a implementação pela empresa das recomendações ou determinações do Ministério da Saúde, da Controladoria Geral da União, do Tribunal de Contas do Estado e do Conselho Executivo.´ Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V, V, V c) V, F, F e) F, F, V",
+    "V, V, F d) F, F, F"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-027",
+   "exam": "eb19h",
+   "num": 27,
+   "area": "psi",
+   "stem": "Leia abaixo o Art. 6º da Lei nº 12.550/2011.\n“A EBSERH, respeitado o princípio da autonomia _____, poderá _____ os serviços relacionados às suas competências mediante contrato com as instituições _____ de ensino ou instituições congêneres´.\nAssinale a alternativa que preencha correta e respectivamente as lacunas.",
+   "options": [
+    "hospitalar / prestar / privadas",
+    "hospitalar / prestar / públicas",
+    "universitária / prestar / federais",
+    "universitária / negar / federais",
+    "universitária / prestar / privadas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-028",
+   "exam": "eb19h",
+   "num": 28,
+   "area": "psi",
+   "stem": "De acordo com o Capítulo III do Código de Ética e Conduta da Empresa Brasileira de Serviços Hospitalares (EBSERH), sobre os compromissos de conduta, os princípios éticos e morais são fundamentais para o trabalho. Em relação ao Art. 6º, sobre os princípios e valores norteadores e compromissos de conduta, assinale a alternativa incorreta.",
+   "options": [
+    "Os valores e compromissos devem estar refletidos nos relacionamentos nos âmbitos interno e externo à Empresa, sempre zelando pela imagem, reputação e integridade da EBSERH",
+    "A marca da empresa e o conhecimento produzido internamente no desenvolvimento de suas atividades ou em parceria são patrimônios institucionais e devem ser sempre protegidos por todos colaboradores",
+    "A propriedade intelectual da empresa diz respeito ao seu direito de proteção às ideias e criação desenvolvidas internamente ou em parceria e inclui sua marca, patentes, direitos autorais, registro de software, dentre outros",
+    "Os valores e compromissos da empresa, com base em seu patrimônio capital e intelectual, não são regidos pelos aspectos éticos e morais de conduta, pois se norteiam com base administrativa e executiva",
+    "Deve-se proteger a marca e a propriedade intelectual do mau uso, desvios ou utilização para benefícios pessoais"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-029",
+   "exam": "eb19h",
+   "num": 29,
+   "area": "psi",
+   "stem": "O Código de Ética e Conduta da Empresa Brasileira de Serviços Hospitalares (EBSERH) baliza os princípios e valores requeridos pela empresa, sob responsabilidade da Comissão de Ética da EBSERH (CEE). Em relação à CEE, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) “Compete à CEE a divulgação, implementação e atualização do Código de Ética e Conduta, a resposta a consultas éticas, bem como a apuração de denúncias de descumprimento de conduta ética.´\n( ) “Qualquer pessoa poderá entrar em contato com a CEE, pelos canais de comunicação indicados na intranet e internet, sendo assegurado parcial sigilo e confidencialidade das informações.´\n( ) “A denúncia de uma conduta contrária aos preceitos éticos poderá ser feita por qualquer cidadão, empregado da EBSERH ou não.´ Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V, F, V",
+    "V, V, V",
+    "F, V, F",
+    "V, V, F",
+    "F, F, F"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-030",
+   "exam": "eb19h",
+   "num": 30,
+   "area": "psi",
+   "stem": "A Assembleia Geral é o órgão máximo da Empresa Brasileira de Serviços Hospitalares (EBSERH), com poderes para deliberar sobre todos os negócios relativos ao seu objeto. Em relação à Assembleia Geral, assinale a alternativa correta.",
+   "options": [
+    "As deliberações serão registradas no livro de atas, que não podem ser lavradas em forma de sumário dos fatos ocorridos e serão divulgadas exclusivamente no Diário Oficial da União em sua versão impressa",
+    "Os trabalhos da Assembleia Geral são dirigidos pelo Presidente da União ou pelo substituto que esse vier a designar",
+    "A Assembleia Geral realizar-se-á ordinariamente 2 (duas) vezes por ano e extraordinariamente sempre que necessário",
+    "A Assembleia Geral será convocada pelo Conselho Executivo ou, nas hipóteses admitidas em lei, pelo Conselho Administrativo, pelo Conselho Fiscal ou pela União",
+    "A Assembleia Geral é composta pela União, representada pela Procuradoria Geral da Fazenda Nacional"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-031",
+   "exam": "eb19h",
+   "num": 31,
+   "area": "psi",
+   "stem": "O código de Ética Profissional do Psicólogo é um instrumento capaz de delinear para a sociedade, as responsabilidades e deveres do psicólogo, oferecer diretrizes para a sua formação e balizar os julgamentos das suas ações, contribuindo para o fortalecimento e ampliação do significado social da profissão. Analise as afirmativas abaixo e dê valores de Verdadeiro(V) ou Falso(F).\n( ) Assumir responsabilidades profissionais somente por atividades para as quais esteja capacitado pessoal, teórica e tecnicamente\n( ) Estabelecer acordos de prestação de serviços que respeitem os direitos do usuário ou beneficiário de serviços de Psicologia.\n( ) Sugerir serviços de outros psicólogos, sempre que, por motivos justificáveis, não puderem ser continuados pelo profissional que os assumiu inicialmente, fornecendo ao seu substituto as informações necessárias à continuidade do trabalho.\n( ) Zelar para que a comercialização, aquisição, doação, empréstimo, guarda e forma de divulgação do material privativo do psicólogo sejam feitas conforme os princípios do código de ética.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V,V,F,F",
+    "V,V,V,V",
+    "V,F,V,F",
+    "V,F,V,V",
+    "F,V,V,V"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-032",
+   "exam": "eb19h",
+   "num": 32,
+   "area": "psi",
+   "stem": "O Art. 2º do código de ética do psicólogo, refere-se ao que é vedado ao psicólogo. Sobre o assunto, analise as afirmativas abaixo:\nI. Induzir a convicções políticas, filosóficas, morais, ideológicas, religiosas, de orientação sexual, quando do exercício de suas funções profissionais; ou a qualquer tipo de preconceito.\nII. Fornecer, a quem de direito, na prestação de serviços psicológicos, informações concernentes ao trabalho a ser realizado e ao seu objetivo profissional.\nIII. Acumpliciar-se com pessoas ou organizações que exerçam ou favoreçam o exercício ilegal da profissão de psicólogo ou de qualquer outra atividade profissional.\nIV. Ser conivente com erros, faltas éticas, violação de direitos, crimes ou contravenções penais praticados por psicólogos na prestação de serviços profissionais Assinale a alternativa correta.",
+   "options": [
+    "As afirmativas I, II, III e IV estão corretas",
+    "Apenas a afirmativa II está correta",
+    "Apenas as afirmativas I, II e III estão corretas",
+    "Apenas as afirmativas I, II e IV estão corretas",
+    "Apenas as afirmativas I, III e IV estão corretas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-033",
+   "exam": "eb19h",
+   "num": 33,
+   "area": "psi",
+   "stem": "Sua avaliação foi solicitada por um vizinho, pois sua esposa de 29 anos (em tratamento psicológico e psiquiátrico por Depressão Maior) está sinalizando através de discurso verbal, que sente desejo de cometer autoextermínio. De acordo com o código de ética, analise as afirmativas abaixo sobre a(s) condição(ões) necessária(s) para realização(ões) do atendimento e dê valores Verdadeiro (V) ou Falso (F).\n( ) Obtenha autorização de ao menos um de seus responsáveis, observadas as determinações da legislação vigente.\n( ) Responsabilizar-se-á pelos encaminhamentos que se fizerem necessários para garantir a proteção integral do atendido.\n( ) Seja caso de emergência ou risco ao beneficiário ou usuário do serviço, quando dará imediata ciência ao profissional.\n( ) Seja pedido do profissional responsável pelo serviço.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V, V, V, F d) F, V, V, V",
+    "V, F, V, F e) F, F, F, F",
+    "F, F, V, F"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-034",
+   "exam": "eb19h",
+   "num": 34,
+   "area": "psi",
+   "stem": "Sobre a definição de Análise Institucional na Psicologia, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) A Análise institucional tenta, timidamente, ser um pouco mais científica. Quer dizer, tenta não fazer um isolamento entre o ato de pesquisar e o momento em que a pesquisa acontece na construção do conhecimento\n( ) A Análise institucional parte do princípio estrutural, porém dando ênfase plena somente no ato de pesquisar\n( ) A Análise Institucional baseia-se no indivíduo institucionalizado e ações grupais\n( ) A Análise Institucional baseia-se apenas em estudos científicos e o estudo da instituição Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V, F, F, F d) F, V, V, V",
+    "V, F, V, F e) F, F, F, V",
+    "F, F, V, F"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-035",
+   "exam": "eb19h",
+   "num": 35,
+   "area": "psi",
+   "stem": "Um dos requisitos fundamentais para a saúde é a educação. Na educação em saúde, destaca-se a Teoria Salutogênica proposta por Aaron Antonovsky, que buscou potencialidades das pessoas para o não adoecimento, a partir da narrativa de compreender as sobreviventes do holocausto. Assinale a alternativa que apresenta a teoria salutogênica como principal foco.",
+   "options": [
+    "É voltado para os riscos comportamentais e hábitos passíveis de mudança",
+    "É a promoção da saúde positiva",
+    "É a prevenção da saúde negativa, em que ser saudável é compreendido como ausência de doença",
+    "É o resgate da autonomia do indivíduo",
+    "É relacionado ao estilo de vida da pessoa"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-036",
+   "exam": "eb19h",
+   "num": 36,
+   "area": "psi",
+   "stem": "Como uma estratégia para o desenvolvimento da educação em saúde, pode ser utilizado o Círculo de Cultura, é um termo criado para representar um espaço dinâmico de aprendizagem e troca de conhecimentos. Os sujeitos se reúnem no processo de educação para investigar temas de interesse do próprio grupo. Esta estratégia de desenvolvimento foi proposta por um educador. Assinale a alternativa que contenha o nome do desenvolvedor do Círculo de Cultura.",
+   "options": [
+    "Aaron Antonovsky",
+    "Lev Vygotsky",
+    "Paulo Freire",
+    "Jean Piaget",
+    "Emília Ferreiro"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-037",
+   "exam": "eb19h",
+   "num": 37,
+   "area": "psi",
+   "stem": "Os Centros de Atenção Psicossocial (CAPS) são instituições destinadas a acolher os pacientes com transtornos mentais, estimular sua integração social e familiar, apoiá-los em suas iniciativas de busca da autonomia, oferecer-lhes atendimento médico e psicológico. Assinale a alternativa que apresenta sua principal característica.",
+   "options": [
+    "Principal estratégia do processo de reforma psiquiátrica",
+    "Busca consolidar um modelo de atenção à saúde mental aberto e de base comunitária",
+    "Garante a livre circulação das pessoas com transtornos mentais pelos serviços, comunidade e cidade, e oferece cuidados com base nos recursos que a comunidade oferece",
+    "Busca integrar pessoas com transtornos mentais a um ambiente social e cultural concreto, designado como seu “território´, o espaço da cidade onde se desenvolve a vida cotidiana de usuários e familiares",
+    "Garante representação dos usuários, trabalhadores, prestadores, organizações da sociedade civil e instituições formadoras"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-038",
+   "exam": "eb19h",
+   "num": 38,
+   "area": "psi",
+   "stem": "Uma relação de dependência se estabelece quando há um investimento desproporcional do sujeito sobre um objeto específico, de tal forma que, esse envolvimento prejudique a participação em outras esferas da vida do sujeito. No caso da dependência de substâncias psicoativas, estamos diante de um fenômeno que se constitui a partir de três elementos. Assinale a alternativa que os apresenta.",
+   "options": [
+    "Laboral, afetiva, social",
+    "Biológica, psicológica ou social",
+    "O indivíduo, social, cultural",
+    "Contexto sociocultural, etiologia e a substância",
+    "A substância, o indivíduo e o contexto sociocultural"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-039",
+   "exam": "eb19h",
+   "num": 39,
+   "area": "psi",
+   "stem": "Mais de 6% da população apresenta transtornos psiquiátricos graves decorrentes do uso de álcool e outras drogas. O Ministério da Saúde definiu as normas de funcionamento e habilitação do Serviço Hospitalar através da portaria 148/12, no Art. 4º. O projeto técnico do Serviço Hospitalar de Referência, para atenção à pessoas com sofrimento ou transtorno mental e com necessidades de saúde decorrentes do uso de álcool, crack e outras drogas, contemplará atividades, de acordo com as demandas singulares de cada usuário. Sobre essas atividades, analise as afirmativas abaixo:\nI. avaliação clínica e psicossocial realizada por equipe multiprofissional, devendo ser considerado o estado clínico/psíquico do paciente.\nII. abordagem familiar, incluídas orientações sobre o diagnóstico, o programa de tratamento, a alta hospitalar e a continuidade do tratamento em outros pontos de atenção da Rede de Atenção Psicossocial.\nIII. articulação com outros pontos de atenção da Rede de Atenção Psicossocial para construção do Projeto Terapêutico Singular.\nAssinale a alternativa correta.",
+   "options": [
+    "As afirmativas I, II e III estão corretas",
+    "Apenas a afirmativa III está correta",
+    "Apenas as afirmativas I e II estão corretas",
+    "Apenas as afirmativas I e III estão corretas",
+    "Apenas as afirmativas II e III estão corretas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-040",
+   "exam": "eb19h",
+   "num": 40,
+   "area": "psi",
+   "stem": "As teorias da personalidade (modelo psicanalítico) e de aprendizagem (modelo comportamental) se destacaram na produção de possíveis explicações para uma conduta adicta. De acordo com os modelos psicanalíticos, assinale a alternativa que apresenta a maneira como a dependência de substâncias psicoativas é compreendida.",
+   "options": [
+    "Tentativa de debelar sentimentos como ansiedade, raiva ou depressão",
+    "Mecanismo natural de adaptação, em que o sujeito busca uma solução para questões que exigem uma resposta adaptada",
+    "A dependência constitui-se como uma possibilidade de escolha dentre as possíveis disponíveis no mundo",
+    "A dependência é compreendida como um sintoma e não necessariamente como causa",
+    "Dependência é resultado da interação entre o contato inicial com a droga e as cognições que se formarão por influência das crenças básicas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-041",
+   "exam": "eb19h",
+   "num": 41,
+   "area": "psi",
+   "stem": "O suicídio é um fenômeno complexo e multifacetado, que pode afetar indivíduos de diferentes, origens, classes sociais, idades, orientações sexuais e identidades de gênero. O Ministério da Saúde lançou em 2006 a Portaria nº\n1.876, de 14 de agosto de 2006, que institui Diretrizes Nacionais para Prevenção do Suicídio. Existem três características próprias do estado em que se encontra a maioria das pessoas sob risco de suicídio.\nAssinale a alternativas que apresenta essas características.",
+   "options": [
+    "Sofre e faz sofrer a sociedade, não aprende com a experiência, transtelírios",
+    "Ambivalência, impulsividade, rigidez/ constrição",
+    "Alucinações, constrição, impulsividade",
+    "Comportamento desorganizado, ambivalência, impulsividade",
+    "Sentimentos intensos de vazio, não aprende com a experiência, impulsividade"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-042",
+   "exam": "eb19h",
+   "num": 42,
+   "area": "psi",
+   "stem": "Assinale a alternativas que apresenta os sentimentos comuns em pessoas com risco de suicídio.",
+   "options": [
+    "Raiva, hostilidade, tristeza e desamparo",
+    "Medo, Frustração, aversão e desesperança",
+    "Depressão, desesperança, desamparo e desespero",
+    "Frustração, desespero, tristeza e raiva",
+    "Frustração, desamparo, desespero e medo"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-043",
+   "exam": "eb19h",
+   "num": 43,
+   "area": "psi",
+   "stem": "O risco para o suicídio é subdividido em Baixo, Médio e Alto risco. Assinale a alternativa correta que define médio risco para o suicídio.",
+   "options": [
+    "A pessoa tem um plano definido, tem os meios para fazê-lo e planeja fazê-lo prontamente. Muitas vezes já tomou algumas providências prévias e parece estar se despedindo",
+    "A pessoa tem pensamentos e planos, mas não tem planos de cometer suicídio imediatamente",
+    "A pessoa teve alguns pensamentos de suicídio e tem plano definido mas não pretende cometer suicídio imediatamente",
+    "A pessoa teve alguns pensamentos suicidas, como “eu não consigo continuar´, “eu gostaria de estar morto´, mas não fez nenhum plano",
+    "A pessoa gostaria de morrer, mas deseja que seja por meios naturais ou por “vontade de Deus´"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-044",
+   "exam": "eb19h",
+   "num": 44,
+   "area": "psi",
+   "stem": "Para abordar Saúde Mental na família por meio de ações de educação em saúde, faz-se necessário conhecê-la em seus múltiplos aspectos, oferecendo-lhe suporte para encarar adversidades. O método do ciclo de aprendizagem vivencial (CAV). O CAV é um método que incentiva os participantes a se envolverem no processo de solução de um problema ou desafio. Assinale a alternativa que apresenta um dos principais benefícios que o CAV está relacionado.",
+   "options": [
+    "Eficiente como ferramenta de coleta de dados com grupos em investigações intervencionistas qualitativas",
+    "A possibilidade de integrar os conhecimentos previamente adquiridos com o aprimoramento da habilidade de tomar decisões e a capacidade de avaliar e explicar os resultados alcançados",
+    "Ao contribuir para a reflexão das práticas científicas e assistenciais, resultando em aprendizagem mútua para profissionais e pesquisadores",
+    "Torna o aprendizado significativo e transformador, coerente com as práticas de educação permanente, dinâmica e significativa para profissionais e usuários",
+    "São atividades realizadas individualmente ou em grupo, como dramatização, competição ou fabricação de produtos e peças de arte"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-045",
+   "exam": "eb19h",
+   "num": 45,
+   "area": "psi",
+   "stem": "Atestado psicológico é um documento expedido pelo psicólogo, que certifica uma determinada situação ou estado psicológico. Leia as afirmativas abaixo do atestado psicológico:\nI. Afirmar como testemunha, por escrito, a informação ou estado psicológico de quem, por requerimento, o solicita, aos fins expressos por este.\nII. Justificar faltas e/ou impedimentos do solicitante, atestando-os como decorrentes do estado psicológico informado.\nIII. Solicitar afastamento e/ou dispensa do solicitante, subsidiado na afirmação atestada do fato, em acordo com o disposto na Resolução CFP nº 015/96.\nIV. Apresentar resultados e conclusões da avaliação psicológica.\nAssinale a alternativa correta.",
+   "options": [
+    "As afirmativas I, II, III e IV estão corretas",
+    "Apenas as afirmativas I e IV estão corretas",
+    "Apenas as afirmativas I, II e III estão corretas",
+    "Apenas as afirmativas I, II e IV estão corretas",
+    "Apenas as afirmativas I, III e IV estão corretas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-046",
+   "exam": "eb19h",
+   "num": 46,
+   "area": "psi",
+   "stem": "De acordo com o Art. 4º da Consolidação das Normas sobre as redes do Sistema Único de Saúde, analise as afirmativas abaixo sobre os objetivos específicos da Rede de Atenção Psicossocial e dê valores Verdadeiro (V) ou Falso (F).\n( ) Promover cuidados em saúde especialmente para grupos mais vulneráveis (crianças, adolescentes, jovens, pessoas em situação de rua e populações indígenas.\n( ) Prevenir o consumo e a dependência de crack, álcool e outras drogas.\n( ) Reduzir danos provocados pelo consumo de crack, álcool e outras drogas.\n( ) Leitos de Saúde Mental em Hospital Geral: oferece tratamento hospitalar para casos graves relacionados aos transtornos mentais e ao uso de álcool, crack e outras drogas, em especial de abstinências e intoxicações severas.\n( ) Promover mecanismos de formação permanente aos profissionais de saúde.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "F,V,V,V,F",
+    "V,V,V,F,V",
+    "V,V,F,V,F",
+    "F,V,V,V,V",
+    "F,F,F,V,V"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-047",
+   "exam": "eb19h",
+   "num": 47,
+   "area": "psi",
+   "stem": "A Psicologia Médica é o braço clínico da concepção psicossomática original, com uma diferença fundamental. Sobre essa diferença, assinale a alternativa correta.",
+   "options": [
+    "Estuda as relações mente-corpo e seu foco é a patogenia",
+    "Estuda prevenção, tratamento ou reabilitação",
+    "Estuda as relações assistenciais e seu foco é a terapêutica",
+    "Estuda as Terapias psicofisiológicas aplicadas",
+    "Estuda e tem seu foco psicoterapêutico"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-048",
+   "exam": "eb19h",
+   "num": 48,
+   "area": "psi",
+   "stem": "As funções dos profissionais de Psicologia da Saúde estão se expandindo, à medida que o campo amadurece. A intervenção em Centros de Saúde e Hospitais deve levar em consideração, uma tripla dimensão de intervenção. Assinale a alternativa que a apresenta os itens da tripla dimensão de intervenção.",
+   "options": [
+    "Os aspectos psicológicos, causas psicológicas, variáveis psicológicas",
+    "Os pacientes, seus familiares e os profissionais de saúde",
+    "O Comportamento humano, comportamento social, relações humanas",
+    "O Informativo, profilático e terapêutico",
+    "Físico, psíquico e cultural"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-049",
+   "exam": "eb19h",
+   "num": 49,
+   "area": "psi",
+   "stem": "As unidades de internação ou enfermarias são a essência, a característica principal de um hospital. Como o próprio nome diz, o paciente ficará internado no hospital. Na hospitalização, o paciente perde sua individualidade, sente uma brusca ruptura com seu cotidiano, sente-se agredido pela rotina hospitalar e seu horário rígido, o que acaba por levá-lo ao processo de despersonalização, caracterizado pela sensação de perda de identidade e autonomia. O paciente, enquanto hospitalizado, é incitado a ficar mais introspectivo e a reavaliar sua vida e seus valores. Assinale a alternativa que apresenta o que psicólogo hospitalar irá abordar com o paciente nessas unidades.",
+   "options": [
+    "O sofrimento físico e psíquico do paciente precisa ser entendido como uma coisa única, pois os dois aspectos interferem um no outro, visando um caminho de enfrentamento da dor, do sofrimento e eventualmente da própria morte mais digna e menos sofrida",
+    "O psicólogo deve facilitar, criar e garantir a comunicação efetiva e afetiva entre paciente/família e equipe, identificando qual membro da família tem mais condições intelectuais e emotivas para receber as informações da equipe",
+    "A presença do psicólogo é episódica, respondendo a uma solicitação específica de outro profissional. Sua atuação se baseia em auxiliar no diagnóstico, no tratamento, no plano de ação, fornecendo orientações ao paciente, aos familiares e aos membros da equipe",
+    "Somente proponha acompanhamento psicológico, àqueles pacientes cujo problema emocional principal guarde estreita ligação com sua patologia orgânica",
+    "Sua hospitalização, o que ela significa para o doente e para sua família, além de tentar conhecer um pouco de sua história de vida e sua doença. As questões psicológicas devem ser focais, visando aspectos estritamente relacionados com a doença, as dificuldades adaptativas à instituição hospitalar, o processo do adoecer e os meios diagnósticos"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-050",
+   "exam": "eb19h",
+   "num": 50,
+   "area": "psi",
+   "stem": "Leia as afirmativas abaixo sobre fundamentos da psicologia da saúde:\nI. A perspectiva de gênero chama atenção para diferenças entre homens e mulheres no risco de determinadas doenças e condições, assim como em vários comportamentos que possam comprometer ou contribuir para a saúde.\nII. A perspectiva biopsicossocial combina essas modalidades, reconhecendo que forças biológicas, psicológicas e sociais agem em conjunto para determinar a saúde e a vulnerabilidade de um indivíduo à doença.\nIII. A perspectiva sociocultural chama atenção para a maneira como fatores psicológicos, e como podem ser as causas da doença, afetam a saúde.\nAssinale a alternativa correta.",
+   "options": [
+    "As afirmativas I, II e III estão corretas",
+    "Apenas a afirmativa II está correta",
+    "Apenas as afirmativas I e III estão corretas",
+    "Apenas as afirmativas I e II estão corretas",
+    "Apenas as afirmativas II e III estão corretas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-051",
+   "exam": "eb19h",
+   "num": 51,
+   "area": "psi",
+   "stem": "O Sistema de Planejamento, Monitoramento e Avaliação das Ações em Saúde (Sisplam). O Sisplam constitui o início de um trabalho que busca institucionalizar o processo de planejamento estratégico. Sobre isso, assinale a alternativa que apresenta quais são os três módulos que compõem o Sisplam.",
+   "options": [
+    "Normatização, desenvolvimento e operacionalização",
+    "Programação ,monitoramento, avaliação",
+    "Eficiência, eficácia e efetividade na execução das ações",
+    "Desenvolvimento, monitoramento, avaliação",
+    "Institucionalização, monitoramento, operacionalização"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-052",
+   "exam": "eb19h",
+   "num": 52,
+   "area": "psi",
+   "stem": "A avaliação de programas de saúde, é feito por meio de coleta e análises sistemáticas de informações sobre características, processos e impactos de um programa. Assinale a alternativa que apresenta os critérios em que se baseiam.",
+   "options": [
+    "Pertinência e a oportunidade das suas estratégias, indicadores e ações",
+    "Gerencial, execução e monitoramento",
+    "Eficiência, eficácia e efetividade",
+    "Indicadores, ações e monitoramento",
+    "Níveis de desempenho e nível alcançado"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-053",
+   "exam": "eb19h",
+   "num": 53,
+   "area": "psi",
+   "stem": "Em relação à psicologia clínica, através das sessões de psicoterapia, analise as afirmativas abaixo sobre o que podemos identificar no paciente e dê valores Verdadeiro (V) ou Falso (F).\n( ) suas relações humanas.\n( ) suas falhas.\n( ) suas vertentes.\n( ) sua maneira de se comportar perante aos outros.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V, F, V, F d) F, F, V, F",
+    "F, F, F, V e) V, V, V, V",
+    "V, V, F, V"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-054",
+   "exam": "eb19h",
+   "num": 54,
+   "area": "psi",
+   "stem": "Em relação à entrevista psicológica baseada em método de seleção, leia as afirmativas abaixo sobre o tipo de análise realizada e dê valores Verdadeiro (V) ou Falso (F).\n( ) O entrevistado devera manter postura exemplar, veracidade e coerência em suas respostas, não sendo necessários demonstrar conhecimentos a respeito da missão, visão e valores do cargo pleiteado.\n( ) O entrevistador não necessita ter conhecimento prévio do currículo do entrevistado, porém é necessário que o mesmo saiba sobre o perfil do cargo e os benefícios oferecidos.\n( ) O entrevistador deverá apresentar ao candidato apenas a missão, visão e valores da instituição.\n( ) O entrevistador deve ter um conhecimento prévio do currículo do entrevistado, do perfil do cargo, deve fazer uma sondagem sobre as informações que o candidato tem a respeito da empresa, e destacar os aspectos mais significativos do examinado em relação à vaga pleiteada.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V, V, V, F",
+    "V, V, F, F",
+    "F, V, V, F",
+    "F, F, F, V",
+    "F, F, V, V"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-055",
+   "exam": "eb19h",
+   "num": 55,
+   "area": "psi",
+   "stem": "Sobre o objetivo de como uma entrevista psicológica deve ser, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Diagnóstica\n( ) Psicoterapêutica\n( ) De encaminhamento e seleção\n( ) De desligamento e pesquisa Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "F, V, F, V",
+    "F, F, F, F",
+    "V, F, V, F",
+    "F, F, V, F",
+    "V, V, V, V"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-056",
+   "exam": "eb19h",
+   "num": 56,
+   "area": "psi",
+   "stem": "Verificamos que baseado no trabalho em equipe interprofissional, os profissionais se deparam com seus próprios limites e encontram nos colegas de outras formações, subsídios para a compreensão e atendimento do caso em questão. Visto isso, podemos afirmar que:\nI. Será sempre necessário, dominar a própria prática, tendo uma visão pautada em conceitos teóricos e científicos de referência.\nII. Manter a capacidade técnica de observação para análise e indicação pertinente ao caso.\nIII. É preciso desenvolver meios de comunicação assertivos, claros e concisos, que permitam a explanação durante discussão de equipe, não atingindo a compreensão dos colegas que não são da área.\nAssinale a alternativa correta.",
+   "options": [
+    "Aa afirmativas I, II e III estão corretas",
+    "Apenas a afirmativa II está correta",
+    "Apenas as afirmativas I e II estão corretas",
+    "Apenas as afirmativas I e III estão corretas",
+    "Apenas as afirmativas II e III estão corretas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-057",
+   "exam": "eb19h",
+   "num": 57,
+   "area": "psi",
+   "stem": "Acredita-se que a educação interprofissional se realiza no momento em que uma ou mais profiss}es aprendem ³com, para e sobre cada uma´. A respeito da finalidade do trecho acima, analise as afirmativas a seguir:\nI. melhorar a comunicação.\nII. obter a colaboração interprofissional.\nIII. consequentemente, melhorar a qualidade do cuidado.\nAssinale a alternativa correta.",
+   "options": [
+    "As afirmativas I, II e III estão corretas",
+    "Apenas a afirmativa I está correta",
+    "Apenas as afirmativas I e II estão corretas",
+    "Apenas as afirmativas I e III estão corretas",
+    "Apenas as afirmativas II e III estão corretas"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-058",
+   "exam": "eb19h",
+   "num": 58,
+   "area": "psi",
+   "stem": "Baseada nas diferentes interações em relação ao trabalho interprofissional, analise as afirmativas a respeito de interação multidisciplinar e dê valores Verdadeiro (V) ou Falso (F).\n( ) A interação é multidisciplinar quando alguns especialistas discutem entre si a situação de um paciente sobre aspectos comuns a mais de uma especialidade.\n( ) É multidisciplinar quando existem vários profissionais atendendo o mesmo paciente de maneira independente, com base em sua própria visão de prioridade na demanda.\n( ) É multidisciplinar quando as ações são definidas e planejadas em conjunto.\n( ) É multidisciplinar quando existem vários profissionais atendendo o mesmo paciente de maneira independente, com base nas ações definidas pela equipe titular do paciente.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "F, V, V, V",
+    "F, V, F, F",
+    "V, F, V, F",
+    "V, F, F, F",
+    "F, F, F, F"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-059",
+   "exam": "eb19h",
+   "num": 59,
+   "area": "psi",
+   "stem": "A respeito das relações humanas e o que a psicologia estuda, analise as afirmativas abaixo:\n( ) Padrões de comportamento humano e as implicações subjetivas e constantes nele.\n( ) Padrões de comportamento humano, apenas.\n( ) Relações humanas baseadas em psicologia implicam subjetividade.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "V, F, F",
+    "F, V, F",
+    "V, V, F",
+    "V, V, V",
+    "F, F, F"
+   ],
+   "answer": "?",
+   "context": null
+  },
+  {
+   "id": "eb19h-060",
+   "exam": "eb19h",
+   "num": 60,
+   "area": "psi",
+   "stem": "Correlacione as colunas a respeito das Dinâmicas sobre constituição da Análise Institucional da Psicologia:\n1. Análise baseada em Saúde Mental\n2. Experiência de Pedagogia Literária\n3. Psicossociologia\n4. Fase “todo estrutural´\n5. Psicanálise\n( ) Questionamentos sobre alguns postulados da pesquisa - ação. Agente de mudança.\n( ) Transporte à pratica de psicoterapia institucional destacando o analisador e a transversalidade.\n( ) Questionamentos da educação vigente.\n( ) Interação entre o individuo e o meio em um campo de forças dinâmicas.\n( ) Técnicas grupais.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "1, 2, 3, 5, 4",
+    "5, 1, 2, 4, 3",
+    "5, 1, 2, 3, 4",
+    "2, 3, 4, 1, 5",
+    "2, 3, 1, 5, 4"
+   ],
+   "answer": "?",
+   "context": null
+  }
+ ]
+}
