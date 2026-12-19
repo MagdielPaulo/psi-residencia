@@ -31,6 +31,7 @@ O progresso fica salvo no próprio navegador (`localStorage`). Em **Ajustes › 
   - flashcards com revisão espaçada (126 prontos, mais os das questões erradas e os cards próprios);
   - ranking do que mais cai.
 - Anotações, favoritas, XP, níveis, conquistas e sequência de dias.
+- **Torcida do Magdiel:** um bonequinho que aparece no canto em momentos-chave (chegada do dia, sequência de acertos, erros seguidos, meta batida, fim da sessão) com uma frase de apoio e some sozinho. Não aparece durante o simulado nem no modo foco, e dá para desligar em Ajustes.
 - **Ajustes e acessibilidade:**
   - temas claro, sépia e escuro, e alto contraste;
   - fontes Inter, Atkinson Hyperlegible e Literata;
@@ -44,6 +45,8 @@ O progresso fica salvo no próprio navegador (`localStorage`). Em **Ajustes › 
 index.html            página do app (sem dependências externas)
 css/app.css           estilos (temas, layout, animações)
 js/app.js             lógica do app (navegação, quiz, revisão, resumos)
+js/torcida.js         Torcida do Magdiel: desenho em SVG, frases e quando aparece
+css/torcida.css       estilo e animações da Torcida
 dados/questoes.js     banco de questões (window.PSI_QUESTOES)
 dados/explicacoes.js  dicas e explicações (window.PSI_EXPLICACOES)
 dados/resumos.js      mapas mentais, flashcards e termos do ranking

@@ -1,0 +1,48 @@
+/* Torcida do Magdiel: bonequinho que aparece no canto, fala e some (js/torcida.js) */
+.torcida{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:flex-end;flex-direction:row-reverse;gap:8px;max-width:min(340px,calc(100vw - 28px));pointer-events:none;visibility:hidden}
+/* celular/tablet: fica acima da barra de baixo e da barra Anterior/Próxima da questão */
+@media (max-width:900px){.torcida{bottom:calc(142px + env(safe-area-inset-bottom,0px));right:10px}}
+.torcida.on,.torcida.saindo{visibility:visible}
+.torcida.on > *{pointer-events:auto}
+
+.tc-fig{flex:none;width:76px;height:79px;padding:0;margin:0;border:0;border-radius:50%;background:radial-gradient(circle at 50% 62%,color-mix(in srgb,var(--accent-soft,#ddf1ed) 90%,transparent) 0 54%,transparent 55%);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tc-fig:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tc-svg{display:block;width:100%;height:100%;overflow:visible}
+
+.tc-bolha{position:relative;margin-bottom:34px;padding:10px 30px 10px 13px;border-radius:16px 16px 4px 16px;background:var(--card,#fff);color:var(--ink);font:600 14px/1.38 var(--f-ui,system-ui);box-shadow:0 1px 2px rgb(0 0 0 / .06),0 12px 28px -10px rgb(0 0 0 / .28);border:1px solid var(--edge,rgb(0 0 0 / .08));text-wrap:pretty}
+.tc-x{position:absolute;top:4px;right:4px;width:24px;height:24px;display:grid;place-items:center;padding:0;border:0;border-radius:8px;background:none;color:var(--muted);font-size:18px;line-height:1;cursor:pointer}
+@media (hover:hover){.tc-x:hover{background:color-mix(in srgb,var(--ink) 7%,transparent);color:var(--ink)}}
+@media (pointer:coarse){.tc-x{width:32px;height:32px;top:0;right:0}.tc-bolha{padding-right:34px}}
+
+/* humor: qual boca aparece, sobrancelha, mão e coração */
+.tc-boca,.tc-mao,.tc-cor{display:none}
+.torcida[data-humor="feliz"] .tc-b-sorriso,.torcida[data-humor="oi"] .tc-b-aberta,.torcida[data-humor="festa"] .tc-b-aberta,.torcida[data-humor="calmo"] .tc-b-calma{display:inline}
+.torcida[data-humor="oi"] .tc-mao,.torcida[data-humor="festa"] .tc-cor{display:inline}
+.torcida[data-humor="festa"] .tc-sobr{transform:translateY(-2px)}
+.torcida[data-humor="calmo"] .tc-sobr{transform:translateY(1px)}
+
+/* movimento: entra de baixo, cabeça balança de leve, pisca, acena; tudo curto */
+.tc-cabeca{transform-origin:60px 96px;transform-box:view-box}
+.tc-olhos{transform-origin:60px 52px;transform-box:view-box}
+.tc-mao{transform-origin:106px 94px;transform-box:view-box}
+.tc-cor{transform-box:fill-box;transform-origin:center}
+.torcida.on .tc-fig{animation:tc-entra .42s cubic-bezier(.2,0,0,1) both}
+.torcida.on .tc-bolha{animation:tc-bolha .3s cubic-bezier(.2,0,0,1) .16s both;transform-origin:100% 100%}
+.torcida.on .tc-cabeca{animation:tc-inclina 2.4s ease-in-out .45s 1 both}
+.torcida.on .tc-olhos{animation:tc-pisca 3.2s .9s 2}
+.torcida.on .tc-mao{animation:tc-acena .9s ease-in-out .35s 2}
+.torcida.on .tc-cor{animation:tc-coracao 1.3s cubic-bezier(.2,0,0,1) .3s both}
+.torcida.saindo .tc-fig,.torcida.saindo .tc-bolha{animation:tc-sai .22s cubic-bezier(.2,0,0,1) both}
+
+@keyframes tc-entra{from{opacity:0;transform:translateY(22px) scale(.92)}}
+@keyframes tc-bolha{from{opacity:0;transform:translateY(6px) scale(.96)}}
+@keyframes tc-sai{to{opacity:0;transform:translateY(10px) scale(.98)}}
+@keyframes tc-inclina{0%,100%{transform:none}30%{transform:rotate(-5deg)}65%{transform:rotate(3deg)}}
+@keyframes tc-pisca{0%,44%,52%,100%{transform:none}48%{transform:scaleY(.1)}}
+@keyframes tc-acena{0%,100%{transform:rotate(0)}25%{transform:rotate(14deg)}75%{transform:rotate(-10deg)}}
+@keyframes tc-coracao{0%{opacity:0;transform:translateY(8px) scale(.6)}35%{opacity:1;transform:translateY(-2px) scale(1.1)}70%{opacity:1;transform:translateY(-6px) scale(1)}100%{opacity:0;transform:translateY(-14px) scale(.9)}}
+
+/* "Reduzir animações" (do site ou do sistema): aparece e some sem movimento */
+:root[data-motion="off"] .torcida *{animation:none!important}
+@media (prefers-reduced-motion:reduce){.torcida *{animation:none!important}}
+@media print{.torcida{display:none!important}}

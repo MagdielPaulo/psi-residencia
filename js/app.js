@@ -81,7 +81,7 @@ const TOPIC_NAMES = {
 const CAUSES = [["conteudo","Não sabia o conteúdo"],["comando","Li errado o comando (INCORRETA/EXCETO)"],["confundi","Confundi conceitos/autores"],["pegadinha","Caí numa pegadinha"],["atencao","Falta de atenção"],["chute","Chutei"]];
 
 /* ------------------------------------------------------------ state + persistence */
-const PREF_DEF = { theme:"auto", read:"inter", ui:"inter", fs:1, lh:"normal", measure:"normal", contrast:false, motion:"auto", zen:false, oneTap:false, mixN:20, name:"", mode:"estudo", cover:true };
+const PREF_DEF = { theme:"auto", read:"inter", ui:"inter", fs:1, lh:"normal", measure:"normal", contrast:false, motion:"auto", zen:false, oneTap:false, mixN:20, name:"", mode:"estudo", cover:true, torcida:true };
 const blank = () => ({ v:1, upd:0, xp:0, ans:{}, notes:{}, journal:"", days:{}, badges:{}, goal:20, sims:[], lastExam:null, hints:{}, fc:{}, qcards:[], mycards:[], fcdays:{}, prefs:{ ...PREF_DEF } });
 let S = blank();
 function normalize(obj){ const n = Object.assign(blank(), obj || {}); n.prefs = Object.assign({ ...PREF_DEF }, (obj && obj.prefs) || {}); return n; }
@@ -146,14 +146,31 @@ function recordAnswer(q, letter, opts = {}){
   const d = today(); S.days[d] = (S.days[d]||0) + 1;
   let gain = ok ? (opts.hint ? 6 : 10) : 2;
   S.run = ok ? (S.run||0) + 1 : 0;
+  S.wrun = ok ? 0 : (S.wrun||0) + 1;
+  if (opts.mode !== "simulado") {
+    if (ok && S.run % 10 === 0) torcer("acerto10", null, 2900);
+    else if (ok && S.run === 5) torcer("acerto5", null, 2900);
+    else if (!ok && S.wrun === 3) torcer("erros3", null, 2900);
+    else if (S.days[d] === 40 || S.days[d] === 80) torcer("pausa", { q: S.days[d] }, 2900);
+  }
   if (ok && S.run && S.run % 5 === 0) gain += 5;
   if (ok && wasWrong) gain += 4;
-  if (S.days[d] === S.goal) { gain += 30; setTimeout(() => celebrate("Meta do dia batida! +30 XP", 11), 200); }
+  if (S.days[d] === S.goal) { gain += 30; setTimeout(() => celebrate("Meta do dia batida! +30 XP", 11), 200); if (opts.mode !== "simulado") torcer("meta", null, 3000); }
   addXP(gain);
   checkBadges();
   touch();
   return { ok, gain };
 }
+
+/* ------------------------------------------------------------ torcida do Magdiel (js/torcida.js)
+   aparece depois do aviso de XP (que dura ~2,6 s) para não ficar um em cima do outro */
+const TC_VISTO = new Set();
+function torcer(tipo, extra, espera = 0){
+  if (!window.Torcida) return;
+  const vai = () => { if (RUN && RUN.mode === "simulado") return; Torcida.evento(tipo, extra); };
+  if (espera) setTimeout(vai, espera); else vai();
+}
+function torcerUmaVez(tipo, espera){ if (TC_VISTO.has(tipo)) return; TC_VISTO.add(tipo); torcer(tipo, null, espera); }
 
 /* ------------------------------------------------------------ badges */
 const BADGES = [
@@ -223,7 +240,7 @@ function navHTML(bottom){
     return (id === "ajustes" ? '<div class="sep" aria-hidden="true"></div>' : "") + `<button class="navbtn" data-go="${id}" ${cur?'aria-current="page"':""} ${txt !== full ? `aria-label="${full}"` : ""}>${cur ? `<span class="npill" data-k="nav-${bottom ? "b" : "s"}" aria-hidden="true"></span>` : ""}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ico}</svg>${txt}${c}</button>`;
   }).join("");
 }
-function go(v, push = true){ if (v === "resumos" && VIEW !== "resumos") FC = null; VIEW = v; if (v !== "quiz") RUN = RUN && RUN.keep ? RUN : null; render(); window.scrollTo({top:0}); const mn = $("#main"); if (mn) mn.focus({ preventScroll: true }); if (push) { try { history.replaceState(null, "", "#" + v); } catch(e){} } }
+function go(v, push = true){ if (v === "erros" || v === "revisao") torcerUmaVez(v, 900); if (v === "resumos" && VIEW !== "resumos") FC = null; VIEW = v; if (v !== "quiz") RUN = RUN && RUN.keep ? RUN : null; render(); window.scrollTo({top:0}); const mn = $("#main"); if (mn) mn.focus({ preventScroll: true }); if (push) { try { history.replaceState(null, "", "#" + v); } catch(e){} } }
 document.addEventListener("click", e => {
   const g = e.target.closest("[data-go]"); if (g) { go(g.dataset.go); return; }
 });
@@ -286,6 +303,7 @@ function countUp(root){
   });
 }
 function render(){
+  if (RUN && RUN.mode === "simulado" && window.Torcida) Torcida.esconde();   // simulado sem distração
   if (!DATA) return;
   const snap = snapFlip();
   renderHeader();
@@ -615,6 +633,7 @@ function finishStudy(){
   const ok = done.filter(id => RUN.sel[id] === Q[id].answer).length;
   RESULT = { title: RUN.title, ids, sel: RUN.sel, ok, n: done.length, time: Date.now() - RUN.start, sim: false };
   RUN = null; VIEW = "resultado"; render(); window.scrollTo({top:0}); if (RESULT.n >= 5 && RESULT.ok / RESULT.n >= .7) setTimeout(burst, 450);
+  if (RESULT.n >= 3) torcer(RESULT.n >= 5 && RESULT.ok / RESULT.n >= .7 ? "fimBom" : "fimOk", null, 1300);
 }
 let RESULT = null;
 function finishSim(){
@@ -627,6 +646,7 @@ function finishSim(){
   addXP(50); checkBadges(); touch();
   RESULT = { title: RUN.title, ids, sel: RUN.sel, ok, n: valid.length, time: sim.time, sim: true };
   RUN = null; VIEW = "resultado"; render(); window.scrollTo({top:0}); if (RESULT.n >= 5 && RESULT.ok / RESULT.n >= .7) setTimeout(burst, 450);
+  torcer(RESULT.n >= 5 && RESULT.ok / RESULT.n >= .7 ? "fimBom" : "simulado", null, 3000);
 }
 function vResultado(){
   if (!RESULT) return vHome();
@@ -757,6 +777,7 @@ function applyPrefs(){
   if (P.contrast) R.dataset.contrast = "high"; else delete R.dataset.contrast;
   if (P.motion === "off") R.dataset.motion = "off"; else delete R.dataset.motion;
   R.dataset.zen = P.zen ? "1" : "0";
+  if (window.Torcida) Torcida.config({ ativo: P.torcida !== false, foco: !!P.zen, nome: P.name });
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.content = getComputedStyle(R).getPropertyValue("--paper").trim() || "#f6f5f9";
   const logo = $("#logo"); if (logo) drawBlot(logo, 42);
@@ -830,6 +851,7 @@ function vAjustes(){
       ${setrow("Questões por treino rápido", "", seg("mixN", [[10,"10"],[20,"20"],[30,"30"],[50,"50"]], P.mixN))}
       ${setrow("Responder com um toque", "Tocar na alternativa já confirma, sem o botão Confirmar. Não vale para simulados.", sw("oneTap", P.oneTap, "Responder com um toque"))}
       ${setrow("Imagem da tela inicial", "Mostra a mensagem e o desenho de vocês no topo do Início.", sw("cover", S.prefs.cover !== false, "Mostrar imagem na tela inicial"))}
+      ${setrow("Torcida do Magdiel", "De vez em quando o bonequinho aparece no canto com uma mensagem de apoio e some sozinho. Nunca aparece durante o simulado nem no modo foco.", sw("torcida", P.torcida !== false, "Torcida do Magdiel"))}
       ${setrow("Modo foco", "Esconde XP, nível e sequência de dias pra estudar sem distração.", sw("zen", P.zen, "Modo foco"))}
     </div>
 
@@ -869,6 +891,7 @@ function bindAjustes(){
     const k = b.dataset.toggle;
     if (k === "motion") S.prefs.motion = S.prefs.motion === "off" ? "auto" : "off"; else S.prefs[k] = !S.prefs[k];
     applyPrefs(); touch(); render(); refocus(`[data-toggle="${k}"]`);
+    if (k === "torcida" && window.Torcida) { if (S.prefs.torcida) setTimeout(() => Torcida.agora("oi"), 250); else Torcida.esconde(); }
   });
   const nm = $("#pname"); let nt = null; nm.oninput = () => { clearTimeout(nt); nt = setTimeout(() => { S.prefs.name = nm.value.trim(); touch(); }, 500); };
   $("#goal").onchange = e => { S.goal = +e.target.value; touch(); renderHeader(); toast("Meta diária: " + S.goal + " questões"); };
@@ -1202,5 +1225,6 @@ async function boot(){
   if (["inicio","provas","erros","revisao","notas","stats","ajustes","resumos"].includes(h)) VIEW = h;
   render();
   setSync("on","Progresso salvo neste navegador");
+  if (S.tcOi !== today()) { S.tcOi = today(); touch(); torcer("oi", null, 1500); }
 }
 boot();
