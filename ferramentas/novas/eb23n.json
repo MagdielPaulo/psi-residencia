@@ -5,10 +5,9 @@
   "title": "Psicólogo – Neuropsicologia",
   "year": 2023,
   "banca": "IBFC",
-  "keysrc": "Gabarito oficial – Concurso 01/2023, Edital 3",
+  "keysrc": "Gabarito oficial pós-recurso – Concurso 01/2023, Edital 3 (IBFC_179)",
   "short": "Neuropsicologia",
-  "prelim": false,
-  "pendente": true
+  "prelim": false
  },
  "questions": [
   {
@@ -18,13 +17,13 @@
    "area": "sus",
    "stem": "De acordo com o previsto na Resolução 453/2012, do Conselho Nacional da Saúde, assinale a alternativa incorreta.",
    "options": [
-    "A instituição dos Conselhos de Saúde é estabelecida por lei federal, estadual, do Distrito Federal e municipal, obedecida a Lei nº\n8.142/90",
+    "A instituição dos Conselhos de Saúde é estabelecida por lei federal, estadual, do Distrito Federal e municipal, obedecida a Lei nº 8.142/90",
     "A participação dos membros eleitos do Poder Legislativo, representação do Poder Judiciário e do Ministério Público, como conselheiros, não é permitida nos Conselhos de Saúde",
     "Na instituição e reformulação dos Conselhos de Saúde o Poder Legislativo, respeitando os princípios da democracia, deverá acolher as demandas da população aprovadas nas Conferências de Saúde, e em consonância com a legislação",
     "As três esferas de Governo garantirão autonomia administrativa para o pleno funcionamento do Conselho de Saúde, dotação orçamentária, autonomia financeira e organização da secretaria-executiva com a necessária infraestrutura e apoio técnico",
     "Como Subsistema da Seguridade Social, o Conselho de Saúde atua na formulação e proposição de estratégias e no controle da execução das Políticas de Saúde, inclusive nos seus aspectos econômicos e financeiros"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -40,7 +39,7 @@
     "F - F - V",
     "F - F - F"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -56,7 +55,7 @@
     "medidas / controle / público",
     "ações / controle / privado"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
@@ -72,7 +71,7 @@
     "Apenas as afirmativas II e III são verdadeiras",
     "Apenas as afirmativas I e III são verdadeiras"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -88,7 +87,7 @@
     "O Conselho de Saúde, em caráter transitório e consultivo, órgão colegiado composto por representantes do governo, prestadores de serviço, profissionais de saúde e usuários, atua na formulação de estratégias e no controle da execução da política de saúde na instância correspondente, inclusive nos aspectos econômicos e financeiros, cujas decisões serão homologadas pelo chefe do poder legalmente constituído em cada esfera do governo",
     "A Conferência de Saúde reunir-se-á a cada quatro anos com a representação dos vários segmentos sociais, para avaliar a situação de saúde e propor as diretrizes para a formulação da política de saúde nos níveis correspondentes, convocada pelo Poder Executivo ou, extraordinariamente, por esta ou pelo Conselho de Saúde"
    ],
-   "answer": "?",
+   "answer": "D",
    "context": null
   },
   {
@@ -104,7 +103,7 @@
     "As Boas Práticas de Funcionamento (BPF) são os componentes da Garantia da Quantidade que asseguram que os serviços são ofertados de maneira suficiente",
     "O serviço de saúde deve utilizar a Garantia da Quantidade como ferramenta de gerenciamento"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -120,7 +119,7 @@
     "tratamento às doenças controladas conforme cada região do País",
     "acesso aos meios de trabalho, energia elétrica, transporte público e assistência social"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -136,7 +135,7 @@
     "Portas de Entrada / Rede de Atenção à Saúde / Região de Saúde",
     "Contrato Organizativo da Ação Pública da Saúde / Comissões Intergestores / Protocolo Clínico e Diretriz Terapêutica"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
@@ -152,7 +151,7 @@
     "V - F - F",
     "F - F - F"
    ],
-   "answer": "?",
+   "answer": "D",
    "context": null
   },
   {
@@ -168,7 +167,7 @@
     "A articulação e a integração dos processos de gestão de risco",
     "A garantia das boas práticas de funcionamento do serviço de saúde"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -184,7 +183,7 @@
     "Apenas a afirmativa IV está correta",
     "As afirmativas I, II, III e IV estão corretas"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
@@ -200,7 +199,7 @@
     "Um neurônio pode ser classificado como bipolar da retina, pseudo unipolar e astrócitos",
     "Não existem classificações para neurónios"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -216,7 +215,7 @@
     "A função exercida pelo lobo frontal não se refere a nenhuma habilidade mental específica, porém abrange todas elas. Por esta razão, a função dos lobos frontais é chamada de função executiva",
     "A função dos lobos frontais é manter o equilíbrio, controle do tônus muscular e a coordenação motora"
    ],
-   "answer": "?",
+   "answer": "D",
    "context": null
   },
   {
@@ -232,7 +231,7 @@
     "Teste Palográfico",
     "Teste Wisconsin de Classificação de Cartas"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -248,7 +247,7 @@
     "V - F - F - F",
     "V - F - F - V"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -264,7 +263,7 @@
     "Lobo parieto-temporal",
     "Lobo frontal"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -280,7 +279,7 @@
     "funcional / comprometidas / preservadas",
     "nosológico / atenção / memória"
    ],
-   "answer": "?",
+   "answer": "D",
    "context": null
   },
   {
@@ -296,7 +295,7 @@
     "IV apenas",
     "I, II, III e IV"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -312,7 +311,7 @@
     "Apenas as afirmativas I, III e IV estão corretas",
     "As afirmativas I, II, III e IV estão corretas"
    ],
-   "answer": "?",
+   "answer": "D",
    "context": null
   },
   {
@@ -328,7 +327,7 @@
     "atividade motora, estado emocional e consciência",
     "inteligência, consciência e orientação"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
@@ -344,7 +343,7 @@
     "Parte das funções é o planejamento de ações, porém, não possuem relação a capacidade de inibir respostas impulsivas",
     "São parte das funções o planejamento de ações, considerando apenas consequências a curto prazo"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -360,7 +359,7 @@
     "Autocontrole / Estímulos distratores",
     "Memória operacional / Problemas de linguagem"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -376,7 +375,7 @@
     "Os métodos de mensuração incluem a inibição temporária/reversível e a inibição permanente/ irreversível",
     "Os métodos de manipulação e mensuração não tem diferença significativa entre si, sendo apenas uma subdivisão didática"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -392,7 +391,7 @@
     "G-38",
     "BFP"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -408,7 +407,7 @@
     "Raciocínio lógico",
     "Inteligência"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -424,7 +423,7 @@
     "É uma ciência dedicada a estudar os déficits em funções superiores, as inter-relações entre cérebro e comportamento humano, cérebro e funções cognitivas",
     "É uma área mais experimental do que psicométrica, com tarefas e paradigmas experimentais que norteiam para interpretação de processos subjacentes"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -440,7 +439,7 @@
     "Lobo frontal direito",
     "Lobo occipital"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -456,7 +455,7 @@
     "Giro parietal inferior",
     "Lobo frontal"
    ],
-   "answer": "?",
+   "answer": "NULA",
    "context": null
   },
   {
@@ -472,7 +471,7 @@
     "Consciência",
     "Linguagem"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
@@ -488,7 +487,7 @@
     "Regulação emocional",
     "Descrição"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   }
  ]

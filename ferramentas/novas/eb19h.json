@@ -5,165 +5,89 @@
   "title": "Psicólogo – Área Hospitalar (Nacional)",
   "year": 2019,
   "banca": "IBFC",
-  "keysrc": "Gabarito oficial – Concurso 01/2019, Edital 3",
+  "keysrc": "Gabarito oficial publicado pela IBFC na pasta do preliminar – Concurso 01/2019, Edital 3 (IBFC_136)",
   "short": "Hospitalar",
-  "prelim": false,
-  "pendente": true
+  "prelim": true
  },
  "questions": [
   {
-   "id": "eb19h-016",
+   "id": "eb19h-021",
    "exam": "eb19h",
-   "num": 16,
+   "num": 21,
    "area": "sus",
-   "stem": "Considerando que os símbolos ∧, ∨, → e ↔ representem operadores lygicos e significam ³e´, ³ou´, ³entmo´ e ³se e somente se´, respectivamente, análise os seguintes testes lógicos e dê valores de Verdadeiro (V) ou Falso (F).\n( ) ሺ32 െ3 ൈ12 ൌ െ4 ∧12 + 15 ൌ27ሻ\n( ) ሺ15 + 2 17 ∨18 െ9 ൌ9 ሻ\n( ) ሺ12 ൊ4 ൌ4 ↔25 െ13 ൌ12ሻ\n( ) 33ሻ ሺ48 ൊ4 ൌ12 →16 + 17\n( ) ሺ13 + 12 ൌ 9 ∨1 + 1 ൌ3ሻ Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "stem": "É previsto na Lei nº 8.080/1990, em seu Capítulo VI no Art. 1º, sobre o subsistema e atendimento domiciliar, incluído pela Lei nº 10.424/2002, que dispõe sobre os atendimentos e internações domiciliares no âmbito do Sistema Único de Saúde (SUS). Com base no exposto, assinale a alternativa correta.",
    "options": [
-    "V, F, V, F, V d) V, F, F, V, V",
-    "V, V, F, F, F e) F, V, F, V, F",
-    "F, F, V, V, V"
+    "Na modalidade de assistência de atendimento e internação domiciliares incluem-se, principalmente, os procedimentos médicos, de enfermagem, fisioterapêuticos, psicológicos e de assistência social, entre outros necessários ao cuidado integral dos pacientes em seu domicílio",
+    "Na modalidade de assistência de atendimento e internação domiciliares incluem-se os procedimentos médicos e de enfermagem, não havendo necessidade entre outras áreas para este tipo de cuidado",
+    "O atendimento e a internação domiciliares serão realizados por equipes, exclusivamente médicas, que atuarão nos níveis da medicina preventiva, terapêutica e reabilitadora",
+    "O atendimento e a internação domiciliares só poderão ser realizados por indicação da família, sem a concordância com a equipe médica",
+    "O atendimento e a internação domiciliares só poderão ser realizados por indicação médica, sem a necessidade de concordância do paciente ou de sua família"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
-   "id": "eb19h-017",
+   "id": "eb19h-022",
    "exam": "eb19h",
-   "num": 17,
+   "num": 22,
    "area": "sus",
-   "stem": "Se A e B simbolizam, respectivamente, as proposio}es ³Jomo recebe uma promoomo no emprego´ e ³Jomo compra um carro novo´, considere a proposiomo composta A ĺ B para analisar as afirmações.\nI. A proposição composta A ĺ B é falsa se A é falsa e B é falsa.\nII. A proposição composta A ĺ B é verdadeira se B é verdadeira e A é verdadeira.\nIII. A proposição composta A ĺ B é verdadeira se A é falsa e B é verdadeira.\nAssinale a alternativa correta.",
+   "stem": "Leia abaixo parte do Art. 1º da Lei nº 8142/1990, que discorre sobre a participação popular no Sistema Único de Saúde (SUS).\n“O Conselho de Saúde, em caráter permanente e deliberativo, órgão colegiado composto por representantes do governo, prestadores de serviço, _____ e _____, atua na formulação de estratégias e no controle da execução da política de saúde na instância correspondente, inclusive nos aspectos econômicos e financeiros, cujas decisões serão homologadas pelo chefe do poder _____ constituído em cada esfera do governo”.\nAssinale a alternativa que preencha correta e respectivamente as lacunas",
    "options": [
-    "Apenas a segunda afirmação é verdadeira",
-    "Apenas a terceira afirmação é falsa",
-    "Apenas a segunda afirmação é falsa",
-    "Todas as afirmações são verdadeiras",
-    "Apenas a primeira afirmação é falsa"
+    "profissionais de saúde / usuários / ilegalmente",
+    "médicos / sanitaristas / verbalmente",
+    "profissionais de saúde / usuários / legalmente",
+    "profissionais de saúde / sanitaristas / legalmente",
+    "médicos / usuários / legalmente"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
-   "id": "eb19h-018",
+   "id": "eb19h-023",
    "exam": "eb19h",
-   "num": 18,
+   "num": 23,
    "area": "sus",
-   "stem": "Dada a sentença\n“Ou Camila é médica ou Ana é dentista.´ Assinale a alternativa que apresenta a negação das proposições anteriores.",
+   "stem": "Os serviços de saúde devem garantir a segurança do seu paciente. Para auxiliar nesse manejo do cuidado, foi criada a Resolução da Diretoria Colegiada (RDC) de nº 36, de 25 de julho de 2013, com objetivo de instituir ações para promoção da segurança do paciente e a melhoria da qualidade nos serviços de saúde. Em relação à vigilância, monitoramento e notificações de eventos adversos, assinale a alternativa correta.",
    "options": [
-    "Camila não é médica e Ana não é dentista",
-    "Camila não é médica ou Ana não é dentista",
-    "Se Camila não é médica então Ana não é dentista",
-    "Camila é médica se e somente se Ana é dentista",
-    "Se Camila é médica então Ana é dentista"
+    "A notificação dos eventos adversos, para fins desta Resolução, deve ser realizada semestralmente pelo Núcleo de Segurança do Paciente (NSP), até o 15º (décimo quinto) dia útil do mês subsequente ao mês de vigilância, por meio das ferramentas eletrônicas disponibilizadas pela Anvisa",
+    "Os eventos adversos que evoluírem para óbito devem ser notificados em até 72 (setenta e duas) horas a partir do ocorrido",
+    "A notificação dos eventos adversos, para fins desta Resolução, deve ser realizada mensalmente pelo Núcleo de Segurança do Paciente (NSP), até o 20º (vigésimo) dia útil do mês subsequente ao mês de vigilância, por meio das ferramentas eletrônicas disponibilizadas pelo Ministério da Saúde",
+    "Os eventos adversos que evoluírem para óbito devem ser notificados em até 24 (vinte e quatro) horas a partir do ocorrido",
+    "Os eventos adversos que evoluírem para óbito devem ser notificados em até 48 (quarenta e oito) horas a partir do ocorrido"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
-   "id": "eb19h-019",
+   "id": "eb19h-024",
    "exam": "eb19h",
-   "num": 19,
+   "num": 24,
    "area": "sus",
-   "stem": "Considerando o conjunto de números inteiros de três algarismos, analise as afirmativas abaixo.\nI. Existem 56 números menores que 800, terminados em 0 e cujo algarismo da dezena é menor ou igual a 7.\nII. Existem 90 números pares, maiores que 350 cujo algarismo da dezena é igual a 2, 5 ou 9.\nIII. Existem 500 números cujo algarismo da centena é ímpar ou algarismo da dezena é ímpar.\nAssinale a alternativa correta.",
+   "stem": "O Conselho Nacional de Saúde é procurado por várias instâncias como: usuários, trabalhadores, gestores, diferentes entidades da sociedade civil (como Organizações não governamentais e órgãos de exercício profissional), entre outros, com a finalidade de sanar dúvidas e obter esclarecimentos sobre o plano de gestão. Neste sentido, também é indicado aos membros dos conselhos de saúde fiscalizar o andamento dos serviços. Em relação à fiscalização dos conselheiros de saúde, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) “É recomendada a leitura do Plano de Saúde e as deliberações apresentadas no relatório da última Conferência de Saúde da cada região.”\n( ) “São indicadas visitas às unidades de saúde, sem agendamento ou aviso prévio, com a finalidade de analisar a compatibilidade do serviço com critérios pré-definidos.”\n( ) “É orientado conversar com usuários e com trabalhadores de saúde, levantando informações e percepções sobre a qualidade e deficiências dos serviços de saúde.”\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
    "options": [
-    "A primeira afirmação é verdadeira",
-    "A terceira afirmação é verdadeira",
-    "A primeira e a segunda afirmação são verdadeiras",
-    "A segunda e a terceira afirmações são verdadeiras",
-    "A segunda afirmação é verdadeira"
-   ],
-   "answer": "?",
-   "context": null
-  },
-  {
-   "id": "eb19h-020",
-   "exam": "eb19h",
-   "num": 20,
-   "area": "sus",
-   "stem": "Analise as sentenças a seguir, verificando quais resultam em valores lógicos verdadeiros e quais resultam em valores lógicos falsos. Considere que os stmbolos ĺ e ļ representam os operadores lygicos ³se«entmo´ e ³se e somente se´, respectivamente.\n( ) A probabilidade de se escolher, ao acaso, um número maior que 6 no conjunto A = {2,5,8,25,1,12} é de 50%.\n( ) A negação da negação de uma proposição, resulta na própria proposição.\n( ) (5 – 2 = 2) ĺ (5 + 2 = 8).\n( ) ( √169 > √225 ) ļ (4 > 3). De acordo com as sentenças apresentadas, assinale a alternativa que apresenta a sequência correta de cima para baixo dos valores lógicos das proposições.",
-   "options": [
-    "V, F, F, V",
-    "F, V, F, V",
-    "V, V, V, F",
-    "F, V, V, F",
-    "V, V, F, V"
-   ],
-   "answer": "?",
-   "context": null
-  },
-  {
-   "id": "eb19h-026",
-   "exam": "eb19h",
-   "num": 26,
-   "area": "psi",
-   "stem": "No Capítulo XVI do Estatuto da Empresa Brasileira de Serviços Hospitalares (EBSERH), é tratado sobre a auditoria interna, que é vinculada ao Conselho de Administração, diretamente ou por meio do comitê de auditoria. Sobre a auditoria interna da EBSERH, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) “Compete executar as atividades de auditoria de natureza contábil, financeira, orçamentária, administrativa, patrimonial e operacional da empresa.´\n( ) “Cabe propor as medidas preventivas e corretivas dos desvios detectados.´\n( ) “Deve verificar o cumprimento e a implementação pela empresa das recomendações ou determinações do Ministério da Saúde, da Controladoria Geral da União, do Tribunal de Contas do Estado e do Conselho Executivo.´ Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
-   "options": [
-    "V, V, V c) V, F, F e) F, F, V",
-    "V, V, F d) F, F, F"
-   ],
-   "answer": "?",
-   "context": null
-  },
-  {
-   "id": "eb19h-027",
-   "exam": "eb19h",
-   "num": 27,
-   "area": "psi",
-   "stem": "Leia abaixo o Art. 6º da Lei nº 12.550/2011.\n“A EBSERH, respeitado o princípio da autonomia _____, poderá _____ os serviços relacionados às suas competências mediante contrato com as instituições _____ de ensino ou instituições congêneres´.\nAssinale a alternativa que preencha correta e respectivamente as lacunas.",
-   "options": [
-    "hospitalar / prestar / privadas",
-    "hospitalar / prestar / públicas",
-    "universitária / prestar / federais",
-    "universitária / negar / federais",
-    "universitária / prestar / privadas"
-   ],
-   "answer": "?",
-   "context": null
-  },
-  {
-   "id": "eb19h-028",
-   "exam": "eb19h",
-   "num": 28,
-   "area": "psi",
-   "stem": "De acordo com o Capítulo III do Código de Ética e Conduta da Empresa Brasileira de Serviços Hospitalares (EBSERH), sobre os compromissos de conduta, os princípios éticos e morais são fundamentais para o trabalho. Em relação ao Art. 6º, sobre os princípios e valores norteadores e compromissos de conduta, assinale a alternativa incorreta.",
-   "options": [
-    "Os valores e compromissos devem estar refletidos nos relacionamentos nos âmbitos interno e externo à Empresa, sempre zelando pela imagem, reputação e integridade da EBSERH",
-    "A marca da empresa e o conhecimento produzido internamente no desenvolvimento de suas atividades ou em parceria são patrimônios institucionais e devem ser sempre protegidos por todos colaboradores",
-    "A propriedade intelectual da empresa diz respeito ao seu direito de proteção às ideias e criação desenvolvidas internamente ou em parceria e inclui sua marca, patentes, direitos autorais, registro de software, dentre outros",
-    "Os valores e compromissos da empresa, com base em seu patrimônio capital e intelectual, não são regidos pelos aspectos éticos e morais de conduta, pois se norteiam com base administrativa e executiva",
-    "Deve-se proteger a marca e a propriedade intelectual do mau uso, desvios ou utilização para benefícios pessoais"
-   ],
-   "answer": "?",
-   "context": null
-  },
-  {
-   "id": "eb19h-029",
-   "exam": "eb19h",
-   "num": 29,
-   "area": "psi",
-   "stem": "O Código de Ética e Conduta da Empresa Brasileira de Serviços Hospitalares (EBSERH) baliza os princípios e valores requeridos pela empresa, sob responsabilidade da Comissão de Ética da EBSERH (CEE). Em relação à CEE, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) “Compete à CEE a divulgação, implementação e atualização do Código de Ética e Conduta, a resposta a consultas éticas, bem como a apuração de denúncias de descumprimento de conduta ética.´\n( ) “Qualquer pessoa poderá entrar em contato com a CEE, pelos canais de comunicação indicados na intranet e internet, sendo assegurado parcial sigilo e confidencialidade das informações.´\n( ) “A denúncia de uma conduta contrária aos preceitos éticos poderá ser feita por qualquer cidadão, empregado da EBSERH ou não.´ Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
-   "options": [
-    "V, F, V",
-    "V, V, V",
     "F, V, F",
+    "V, V, V",
+    "V, F, F",
     "V, V, F",
-    "F, F, F"
+    "V, F, V"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
-   "id": "eb19h-030",
+   "id": "eb19h-025",
    "exam": "eb19h",
-   "num": 30,
-   "area": "psi",
-   "stem": "A Assembleia Geral é o órgão máximo da Empresa Brasileira de Serviços Hospitalares (EBSERH), com poderes para deliberar sobre todos os negócios relativos ao seu objeto. Em relação à Assembleia Geral, assinale a alternativa correta.",
+   "num": 25,
+   "area": "sus",
+   "stem": "Os determinantes sociais da saúde interferem diretamente no processo saúde-doença e ditam o mapa de saúde de uma região. Esses determinantes sociais referem-se aos fatores sociais, culturais, étnicos/raciais, psicológicos e comportamentais que influenciam a ocorrência de problemas de saúde e seus fatores de risco na população. Em relação aos determinantes sociais da saúde, assinale a alternativa correta.",
    "options": [
-    "As deliberações serão registradas no livro de atas, que não podem ser lavradas em forma de sumário dos fatos ocorridos e serão divulgadas exclusivamente no Diário Oficial da União em sua versão impressa",
-    "Os trabalhos da Assembleia Geral são dirigidos pelo Presidente da União ou pelo substituto que esse vier a designar",
-    "A Assembleia Geral realizar-se-á ordinariamente 2 (duas) vezes por ano e extraordinariamente sempre que necessário",
-    "A Assembleia Geral será convocada pelo Conselho Executivo ou, nas hipóteses admitidas em lei, pelo Conselho Administrativo, pelo Conselho Fiscal ou pela União",
-    "A Assembleia Geral é composta pela União, representada pela Procuradoria Geral da Fazenda Nacional"
+    "No Brasil, com a finalidade de identificar com menor precisão os fatores ambientais que determinam a saúde, foi criada a Comissão Nacional sobre Determinantes Sociais da Saúde",
+    "No Brasil, com a finalidade de identificar com maior precisão os fatores genéticos e hereditários que determinam a saúde, foi criada a Comissão Nacional sobre Determinantes Sociais da Saúde",
+    "No Brasil, com a finalidade de identificar com maior precisão os fatores sociais que determinam a saúde, foi criada a Comissão Global sobre Determinantes Sociais da Vida",
+    "No Brasil, com a finalidade de identificar com maior precisão os fatores sociais que determinam a saúde, foi criada a Comissão Nacional sobre Determinantes Sociais da Saúde",
+    "No Brasil, com a finalidade de identificar com maior precisão os fatores biopsicossociais que determinam a doença, foi criada a Comissão Nacional contra os Determinantes Culturais da Saúde"
    ],
-   "answer": "?",
+   "answer": "D",
    "context": null
   },
   {
@@ -179,7 +103,7 @@
     "V,F,V,V",
     "F,V,V,V"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -187,7 +111,7 @@
    "exam": "eb19h",
    "num": 32,
    "area": "psi",
-   "stem": "O Art. 2º do código de ética do psicólogo, refere-se ao que é vedado ao psicólogo. Sobre o assunto, analise as afirmativas abaixo:\nI. Induzir a convicções políticas, filosóficas, morais, ideológicas, religiosas, de orientação sexual, quando do exercício de suas funções profissionais; ou a qualquer tipo de preconceito.\nII. Fornecer, a quem de direito, na prestação de serviços psicológicos, informações concernentes ao trabalho a ser realizado e ao seu objetivo profissional.\nIII. Acumpliciar-se com pessoas ou organizações que exerçam ou favoreçam o exercício ilegal da profissão de psicólogo ou de qualquer outra atividade profissional.\nIV. Ser conivente com erros, faltas éticas, violação de direitos, crimes ou contravenções penais praticados por psicólogos na prestação de serviços profissionais Assinale a alternativa correta.",
+   "stem": "O Art. 2º do código de ética do psicólogo, refere-se ao que é vedado ao psicólogo. Sobre o assunto, analise as afirmativas abaixo:\nI. Induzir a convicções políticas, filosóficas, morais, ideológicas, religiosas, de orientação sexual, quando do exercício de suas funções profissionais; ou a qualquer tipo de preconceito.\nII. Fornecer, a quem de direito, na prestação de serviços psicológicos, informações concernentes ao trabalho a ser realizado e ao seu objetivo profissional.\nIII. Acumpliciar-se com pessoas ou organizações que exerçam ou favoreçam o exercício ilegal da profissão de psicólogo ou de qualquer outra atividade profissional.\nIV. Ser conivente com erros, faltas éticas, violação de direitos, crimes ou contravenções penais praticados por psicólogos na prestação de serviços profissionais\nAssinale a alternativa correta.",
    "options": [
     "As afirmativas I, II, III e IV estão corretas",
     "Apenas a afirmativa II está correta",
@@ -195,7 +119,7 @@
     "Apenas as afirmativas I, II e IV estão corretas",
     "Apenas as afirmativas I, III e IV estão corretas"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
@@ -205,11 +129,13 @@
    "area": "psi",
    "stem": "Sua avaliação foi solicitada por um vizinho, pois sua esposa de 29 anos (em tratamento psicológico e psiquiátrico por Depressão Maior) está sinalizando através de discurso verbal, que sente desejo de cometer autoextermínio. De acordo com o código de ética, analise as afirmativas abaixo sobre a(s) condição(ões) necessária(s) para realização(ões) do atendimento e dê valores Verdadeiro (V) ou Falso (F).\n( ) Obtenha autorização de ao menos um de seus responsáveis, observadas as determinações da legislação vigente.\n( ) Responsabilizar-se-á pelos encaminhamentos que se fizerem necessários para garantir a proteção integral do atendido.\n( ) Seja caso de emergência ou risco ao beneficiário ou usuário do serviço, quando dará imediata ciência ao profissional.\n( ) Seja pedido do profissional responsável pelo serviço.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
    "options": [
-    "V, V, V, F d) F, V, V, V",
-    "V, F, V, F e) F, F, F, F",
-    "F, F, V, F"
+    "V, V, V, F",
+    "V, F, V, F",
+    "F, F, V, F",
+    "F, V, V, V",
+    "F, F, F, F"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -217,13 +143,15 @@
    "exam": "eb19h",
    "num": 34,
    "area": "psi",
-   "stem": "Sobre a definição de Análise Institucional na Psicologia, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) A Análise institucional tenta, timidamente, ser um pouco mais científica. Quer dizer, tenta não fazer um isolamento entre o ato de pesquisar e o momento em que a pesquisa acontece na construção do conhecimento\n( ) A Análise institucional parte do princípio estrutural, porém dando ênfase plena somente no ato de pesquisar\n( ) A Análise Institucional baseia-se no indivíduo institucionalizado e ações grupais\n( ) A Análise Institucional baseia-se apenas em estudos científicos e o estudo da instituição Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "stem": "Sobre a definição de Análise Institucional na Psicologia, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) A Análise institucional tenta, timidamente, ser um pouco mais científica. Quer dizer, tenta não fazer um isolamento entre o ato de pesquisar e o momento em que a pesquisa acontece na construção do conhecimento\n( ) A Análise institucional parte do princípio estrutural, porém dando ênfase plena somente no ato de pesquisar\n( ) A Análise Institucional baseia-se no indivíduo institucionalizado e ações grupais\n( ) A Análise Institucional baseia-se apenas em estudos científicos e o estudo da instituição\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
    "options": [
-    "V, F, F, F d) F, V, V, V",
-    "V, F, V, F e) F, F, F, V",
-    "F, F, V, F"
+    "V, F, F, F",
+    "V, F, V, F",
+    "F, F, V, F",
+    "F, V, V, V",
+    "F, F, F, V"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -239,7 +167,7 @@
     "É o resgate da autonomia do indivíduo",
     "É relacionado ao estilo de vida da pessoa"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -255,7 +183,7 @@
     "Jean Piaget",
     "Emília Ferreiro"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -268,10 +196,10 @@
     "Principal estratégia do processo de reforma psiquiátrica",
     "Busca consolidar um modelo de atenção à saúde mental aberto e de base comunitária",
     "Garante a livre circulação das pessoas com transtornos mentais pelos serviços, comunidade e cidade, e oferece cuidados com base nos recursos que a comunidade oferece",
-    "Busca integrar pessoas com transtornos mentais a um ambiente social e cultural concreto, designado como seu “território´, o espaço da cidade onde se desenvolve a vida cotidiana de usuários e familiares",
+    "Busca integrar pessoas com transtornos mentais a um ambiente social e cultural concreto, designado como seu “território”, o espaço da cidade onde se desenvolve a vida cotidiana de usuários e familiares",
     "Garante representação dos usuários, trabalhadores, prestadores, organizações da sociedade civil e instituições formadoras"
    ],
-   "answer": "?",
+   "answer": "D",
    "context": null
   },
   {
@@ -287,7 +215,7 @@
     "Contexto sociocultural, etiologia e a substância",
     "A substância, o indivíduo e o contexto sociocultural"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
@@ -303,7 +231,7 @@
     "Apenas as afirmativas I e III estão corretas",
     "Apenas as afirmativas II e III estão corretas"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -319,7 +247,7 @@
     "A dependência é compreendida como um sintoma e não necessariamente como causa",
     "Dependência é resultado da interação entre o contato inicial com a droga e as cognições que se formarão por influência das crenças básicas"
    ],
-   "answer": "?",
+   "answer": "D",
    "context": null
   },
   {
@@ -327,7 +255,7 @@
    "exam": "eb19h",
    "num": 41,
    "area": "psi",
-   "stem": "O suicídio é um fenômeno complexo e multifacetado, que pode afetar indivíduos de diferentes, origens, classes sociais, idades, orientações sexuais e identidades de gênero. O Ministério da Saúde lançou em 2006 a Portaria nº\n1.876, de 14 de agosto de 2006, que institui Diretrizes Nacionais para Prevenção do Suicídio. Existem três características próprias do estado em que se encontra a maioria das pessoas sob risco de suicídio.\nAssinale a alternativas que apresenta essas características.",
+   "stem": "O suicídio é um fenômeno complexo e multifacetado, que pode afetar indivíduos de diferentes, origens, classes sociais, idades, orientações sexuais e identidades de gênero. O Ministério da Saúde lançou em 2006 a Portaria nº 1.876, de 14 de agosto de 2006, que institui Diretrizes Nacionais para Prevenção do Suicídio. Existem três características próprias do estado em que se encontra a maioria das pessoas sob risco de suicídio. Assinale a alternativas que apresenta essas características.",
    "options": [
     "Sofre e faz sofrer a sociedade, não aprende com a experiência, transtelírios",
     "Ambivalência, impulsividade, rigidez/ constrição",
@@ -335,7 +263,7 @@
     "Comportamento desorganizado, ambivalência, impulsividade",
     "Sentimentos intensos de vazio, não aprende com a experiência, impulsividade"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -351,7 +279,7 @@
     "Frustração, desespero, tristeza e raiva",
     "Frustração, desamparo, desespero e medo"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -364,10 +292,10 @@
     "A pessoa tem um plano definido, tem os meios para fazê-lo e planeja fazê-lo prontamente. Muitas vezes já tomou algumas providências prévias e parece estar se despedindo",
     "A pessoa tem pensamentos e planos, mas não tem planos de cometer suicídio imediatamente",
     "A pessoa teve alguns pensamentos de suicídio e tem plano definido mas não pretende cometer suicídio imediatamente",
-    "A pessoa teve alguns pensamentos suicidas, como “eu não consigo continuar´, “eu gostaria de estar morto´, mas não fez nenhum plano",
-    "A pessoa gostaria de morrer, mas deseja que seja por meios naturais ou por “vontade de Deus´"
+    "A pessoa teve alguns pensamentos suicidas, como “eu não consigo continuar”, “eu gostaria de estar morto”, mas não fez nenhum plano",
+    "A pessoa gostaria de morrer, mas deseja que seja por meios naturais ou por “vontade de Deus”"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -383,7 +311,7 @@
     "Torna o aprendizado significativo e transformador, coerente com as práticas de educação permanente, dinâmica e significativa para profissionais e usuários",
     "São atividades realizadas individualmente ou em grupo, como dramatização, competição ou fabricação de produtos e peças de arte"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -399,7 +327,7 @@
     "Apenas as afirmativas I, II e IV estão corretas",
     "Apenas as afirmativas I, III e IV estão corretas"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -415,7 +343,7 @@
     "F,V,V,V,V",
     "F,F,F,V,V"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -431,7 +359,7 @@
     "Estuda as Terapias psicofisiológicas aplicadas",
     "Estuda e tem seu foco psicoterapêutico"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -447,7 +375,7 @@
     "O Informativo, profilático e terapêutico",
     "Físico, psíquico e cultural"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -463,7 +391,7 @@
     "Somente proponha acompanhamento psicológico, àqueles pacientes cujo problema emocional principal guarde estreita ligação com sua patologia orgânica",
     "Sua hospitalização, o que ela significa para o doente e para sua família, além de tentar conhecer um pouco de sua história de vida e sua doença. As questões psicológicas devem ser focais, visando aspectos estritamente relacionados com a doença, as dificuldades adaptativas à instituição hospitalar, o processo do adoecer e os meios diagnósticos"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
@@ -479,7 +407,7 @@
     "Apenas as afirmativas I e II estão corretas",
     "Apenas as afirmativas II e III estão corretas"
    ],
-   "answer": "?",
+   "answer": "D",
    "context": null
   },
   {
@@ -495,7 +423,7 @@
     "Desenvolvimento, monitoramento, avaliação",
     "Institucionalização, monitoramento, operacionalização"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -511,7 +439,7 @@
     "Indicadores, ações e monitoramento",
     "Níveis de desempenho e nível alcançado"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -521,11 +449,13 @@
    "area": "psi",
    "stem": "Em relação à psicologia clínica, através das sessões de psicoterapia, analise as afirmativas abaixo sobre o que podemos identificar no paciente e dê valores Verdadeiro (V) ou Falso (F).\n( ) suas relações humanas.\n( ) suas falhas.\n( ) suas vertentes.\n( ) sua maneira de se comportar perante aos outros.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
    "options": [
-    "V, F, V, F d) F, F, V, F",
-    "F, F, F, V e) V, V, V, V",
-    "V, V, F, V"
+    "V, F, V, F",
+    "F, F, F, V",
+    "V, V, F, V",
+    "F, F, V, F",
+    "V, V, V, V"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
@@ -541,7 +471,7 @@
     "F, F, F, V",
     "F, F, V, V"
    ],
-   "answer": "?",
+   "answer": "D",
    "context": null
   },
   {
@@ -549,7 +479,7 @@
    "exam": "eb19h",
    "num": 55,
    "area": "psi",
-   "stem": "Sobre o objetivo de como uma entrevista psicológica deve ser, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Diagnóstica\n( ) Psicoterapêutica\n( ) De encaminhamento e seleção\n( ) De desligamento e pesquisa Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "stem": "Sobre o objetivo de como uma entrevista psicológica deve ser, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Diagnóstica\n( ) Psicoterapêutica\n( ) De encaminhamento e seleção\n( ) De desligamento e pesquisa\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
    "options": [
     "F, V, F, V",
     "F, F, F, F",
@@ -557,7 +487,7 @@
     "F, F, V, F",
     "V, V, V, V"
    ],
-   "answer": "?",
+   "answer": "E",
    "context": null
   },
   {
@@ -573,7 +503,7 @@
     "Apenas as afirmativas I e III estão corretas",
     "Apenas as afirmativas II e III estão corretas"
    ],
-   "answer": "?",
+   "answer": "C",
    "context": null
   },
   {
@@ -581,7 +511,7 @@
    "exam": "eb19h",
    "num": 57,
    "area": "psi",
-   "stem": "Acredita-se que a educação interprofissional se realiza no momento em que uma ou mais profiss}es aprendem ³com, para e sobre cada uma´. A respeito da finalidade do trecho acima, analise as afirmativas a seguir:\nI. melhorar a comunicação.\nII. obter a colaboração interprofissional.\nIII. consequentemente, melhorar a qualidade do cuidado.\nAssinale a alternativa correta.",
+   "stem": "Acredita-se que a educação interprofissional se realiza no momento em que uma ou mais profissões aprendem “com, para e sobre cada uma”. A respeito da finalidade do trecho acima, analise as afirmativas a seguir:\nI. melhorar a comunicação.\nII. obter a colaboração interprofissional.\nIII. consequentemente, melhorar a qualidade do cuidado.\nAssinale a alternativa correta.",
    "options": [
     "As afirmativas I, II e III estão corretas",
     "Apenas a afirmativa I está correta",
@@ -589,7 +519,7 @@
     "Apenas as afirmativas I e III estão corretas",
     "Apenas as afirmativas II e III estão corretas"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -605,7 +535,7 @@
     "V, F, F, F",
     "F, F, F, F"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   },
   {
@@ -621,7 +551,7 @@
     "V, V, V",
     "F, F, F"
    ],
-   "answer": "?",
+   "answer": "A",
    "context": null
   },
   {
@@ -629,7 +559,7 @@
    "exam": "eb19h",
    "num": 60,
    "area": "psi",
-   "stem": "Correlacione as colunas a respeito das Dinâmicas sobre constituição da Análise Institucional da Psicologia:\n1. Análise baseada em Saúde Mental\n2. Experiência de Pedagogia Literária\n3. Psicossociologia\n4. Fase “todo estrutural´\n5. Psicanálise\n( ) Questionamentos sobre alguns postulados da pesquisa - ação. Agente de mudança.\n( ) Transporte à pratica de psicoterapia institucional destacando o analisador e a transversalidade.\n( ) Questionamentos da educação vigente.\n( ) Interação entre o individuo e o meio em um campo de forças dinâmicas.\n( ) Técnicas grupais.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "stem": "Correlacione as colunas a respeito das Dinâmicas sobre constituição da Análise Institucional da Psicologia:\n1. Análise baseada em Saúde Mental\n2. Experiência de Pedagogia Literária\n3. Psicossociologia\n4. Fase “todo estrutural”\n5. Psicanálise\n( ) Questionamentos sobre alguns postulados da pesquisa - ação. Agente de mudança.\n( ) Transporte à pratica de psicoterapia institucional destacando o analisador e a transversalidade.\n( ) Questionamentos da educação vigente.\n( ) Interação entre o individuo e o meio em um campo de forças dinâmicas.\n( ) Técnicas grupais.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
    "options": [
     "1, 2, 3, 5, 4",
     "5, 1, 2, 4, 3",
@@ -637,7 +567,7 @@
     "2, 3, 4, 1, 5",
     "2, 3, 1, 5, 4"
    ],
-   "answer": "?",
+   "answer": "B",
    "context": null
   }
  ]

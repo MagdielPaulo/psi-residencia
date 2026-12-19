@@ -165,7 +165,9 @@ EXAMS = [
     dict(id="eb25", block="eb", title="Grupo Psicologia (Hospitalar / Organizacional / Neuro)", year=2025, banca="FGV",
          src=os.path.join(C, "psicologo_psicologia_hospitalar(2).txt"), qre=BARE_Q, ore=PAREN_OPT, nopt=5, n=60,
          keyfile=("gabarito(1).txt", r"PSICOLOGIA - PROVA TIPO 1", r"PROVA TIPO 2"),
-         keysrc="Gabarito PRELIMINAR – Edital 03/2024 (pasta Gabaritos)", keep=(16, 60), susr=(16, 30)),
+         keysrc="Gabarito definitivo FGV – Edital 03/2024 (conhecimento.fgv.br)", keep=(16, 60), susr=(16, 30),
+         # o definitivo (após recursos) mudou só estas duas questões em relação ao preliminar da pasta
+         keyfix={21: "D", 23: "E"}),
     dict(id="eb23h", block="eb", title="Psicólogo – Psicologia Hospitalar", year=2023, banca="IBFC",
          src=os.path.join(C, "psicologo_psicologia_hospitalar(1).txt"), qre=IBFC_Q, ore=IBFC_OPT, nopt=5, n=60,
          keyfile=("gabarito.txt", r"IBFC_177 - PSICÓLOGO", r"IBFC_\d+ -"),
@@ -365,6 +367,7 @@ def main():
         else:
             f, a, b = ex["keyfile"]
             key = parse_key(key_section(os.path.join(G, f), a, b))
+        key = {**key, **ex.get("keyfix", {})}
         missing = [i for i in range(1, ex["n"] + 1) if i not in qs]
         kmiss = [i for i in range(1, ex["n"] + 1) if i not in key]
         problems = []
@@ -429,4 +432,5 @@ def main():
     print("TOTAL", len(out["questions"]))
 
 
-main()
+if __name__ == "__main__":
+    main()

@@ -65,4 +65,5 @@ def main():
     print("total:", len(d["questions"]), "questões,", len(x), "explicações")
 
 
-main()
+if __name__ == "__main__":
+    main()

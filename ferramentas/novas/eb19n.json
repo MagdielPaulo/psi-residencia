@@ -1,0 +1,574 @@
+{
+ "exam": {
+  "id": "eb19n",
+  "block": "eb",
+  "title": "Psicólogo – Neuropsicologia (Nacional)",
+  "year": 2019,
+  "banca": "IBFC",
+  "keysrc": "Gabarito oficial publicado pela IBFC na pasta do preliminar – Concurso 01/2019, Edital 3 (IBFC_138)",
+  "short": "Neuropsicologia",
+  "prelim": true
+ },
+ "questions": [
+  {
+   "id": "eb19n-021",
+   "exam": "eb19n",
+   "num": 21,
+   "area": "sus",
+   "stem": "É previsto na Lei nº 8.080/1990, em seu Capítulo VI no Art. 1º, sobre o subsistema e atendimento domiciliar, incluído pela Lei nº 10.424/2002, que dispõe sobre os atendimentos e internações domiciliares no âmbito do Sistema Único de Saúde (SUS). Com base no exposto, assinale a alternativa correta.",
+   "options": [
+    "Na modalidade de assistência de atendimento e internação domiciliares incluem-se, principalmente, os procedimentos médicos, de enfermagem, fisioterapêuticos, psicológicos e de assistência social, entre outros necessários ao cuidado integral dos pacientes em seu domicílio",
+    "Na modalidade de assistência de atendimento e internação domiciliares incluem-se os procedimentos médicos e de enfermagem, não havendo necessidade entre outras áreas para este tipo de cuidado",
+    "O atendimento e a internação domiciliares serão realizados por equipes, exclusivamente médicas, que atuarão nos níveis da medicina preventiva, terapêutica e reabilitadora",
+    "O atendimento e a internação domiciliares só poderão ser realizados por indicação da família, sem a concordância com a equipe médica",
+    "O atendimento e a internação domiciliares só poderão ser realizados por indicação médica, sem a necessidade de concordância do paciente ou de sua família"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb19n-022",
+   "exam": "eb19n",
+   "num": 22,
+   "area": "sus",
+   "stem": "Leia abaixo parte do Art. 1º da Lei nº 8142/1990, que discorre sobre a participação popular no Sistema Único de Saúde (SUS).\n“O Conselho de Saúde, em caráter permanente e deliberativo, órgão colegiado composto por representantes do governo, prestadores de serviço, _____ e _____, atua na formulação de estratégias e no controle da execução da política de saúde na instância correspondente, inclusive nos aspectos econômicos e financeiros, cujas decisões serão homologadas pelo chefe do poder _____ constituído em cada esfera do governo”.\nAssinale a alternativa que preencha correta e respectivamente as lacunas",
+   "options": [
+    "profissionais de saúde / usuários / ilegalmente",
+    "médicos / sanitaristas / verbalmente",
+    "profissionais de saúde / usuários / legalmente",
+    "profissionais de saúde / sanitaristas / legalmente",
+    "médicos / usuários / legalmente"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb19n-023",
+   "exam": "eb19n",
+   "num": 23,
+   "area": "sus",
+   "stem": "Os serviços de saúde devem garantir a segurança do seu paciente. Para auxiliar nesse manejo do cuidado, foi criada a Resolução da Diretoria Colegiada (RDC) de nº 36, de 25 de julho de 2013, com objetivo de instituir ações para promoção da segurança do paciente e a melhoria da qualidade nos serviços de saúde. Em relação à vigilância, monitoramento e notificações de eventos adversos, assinale a alternativa correta.",
+   "options": [
+    "A notificação dos eventos adversos, para fins desta Resolução, deve ser realizada semestralmente pelo Núcleo de Segurança do Paciente (NSP), até o 15º (décimo quinto) dia útil do mês subsequente ao mês de vigilância, por meio das ferramentas eletrônicas disponibilizadas pela Anvisa",
+    "Os eventos adversos que evoluírem para óbito devem ser notificados em até 72 (setenta e duas) horas a partir do ocorrido",
+    "A notificação dos eventos adversos, para fins desta Resolução, deve ser realizada mensalmente pelo Núcleo de Segurança do Paciente (NSP), até o 20º (vigésimo) dia útil do mês subsequente ao mês de vigilância, por meio das ferramentas eletrônicas disponibilizadas pelo Ministério da Saúde",
+    "Os eventos adversos que evoluírem para óbito devem ser notificados em até 24 (vinte e quatro) horas a partir do ocorrido",
+    "Os eventos adversos que evoluírem para óbito devem ser notificados em até 48 (quarenta e oito) horas a partir do ocorrido"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb19n-024",
+   "exam": "eb19n",
+   "num": 24,
+   "area": "sus",
+   "stem": "O Conselho Nacional de Saúde é procurado por várias instâncias como: usuários, trabalhadores, gestores, diferentes entidades da sociedade civil (como Organizações não governamentais e órgãos de exercício profissional), entre outros, com a finalidade de sanar dúvidas e obter esclarecimentos sobre o plano de gestão. Neste sentido, também é indicado aos membros dos conselhos de saúde fiscalizar o andamento dos serviços. Em relação à fiscalização dos conselheiros de saúde, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) “É recomendada a leitura do Plano de Saúde e as deliberações apresentadas no relatório da última Conferência de Saúde da cada região.”\n( ) “São indicadas visitas às unidades de saúde, sem agendamento ou aviso prévio, com a finalidade de analisar a compatibilidade do serviço com critérios pré-definidos.”\n( ) “É orientado conversar com usuários e com trabalhadores de saúde, levantando informações e percepções sobre a qualidade e deficiências dos serviços de saúde.”\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
+   "options": [
+    "F, V, F",
+    "V, V, V",
+    "V, F, F",
+    "V, V, F",
+    "V, F, V"
+   ],
+   "answer": "E",
+   "context": null
+  },
+  {
+   "id": "eb19n-025",
+   "exam": "eb19n",
+   "num": 25,
+   "area": "sus",
+   "stem": "Os determinantes sociais da saúde interferem diretamente no processo saúde-doença e ditam o mapa de saúde de uma região. Esses determinantes sociais referem-se aos fatores sociais, culturais, étnicos/raciais, psicológicos e comportamentais que influenciam a ocorrência de problemas de saúde e seus fatores de risco na população. Em relação aos determinantes sociais da saúde, assinale a alternativa correta.",
+   "options": [
+    "No Brasil, com a finalidade de identificar com menor precisão os fatores ambientais que determinam a saúde, foi criada a Comissão Nacional sobre Determinantes Sociais da Saúde",
+    "No Brasil, com a finalidade de identificar com maior precisão os fatores genéticos e hereditários que determinam a saúde, foi criada a Comissão Nacional sobre Determinantes Sociais da Saúde",
+    "No Brasil, com a finalidade de identificar com maior precisão os fatores sociais que determinam a saúde, foi criada a Comissão Global sobre Determinantes Sociais da Vida",
+    "No Brasil, com a finalidade de identificar com maior precisão os fatores sociais que determinam a saúde, foi criada a Comissão Nacional sobre Determinantes Sociais da Saúde",
+    "No Brasil, com a finalidade de identificar com maior precisão os fatores biopsicossociais que determinam a doença, foi criada a Comissão Nacional contra os Determinantes Culturais da Saúde"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb19n-031",
+   "exam": "eb19n",
+   "num": 31,
+   "area": "psi",
+   "stem": "A neuropsicologia é uma ciência interdisciplinar, com contribuições específicas para diversas áreas de conhecimento. Do mesmo modo, a avaliação neuropsicológica pode ser realizada a fim de responder às diferentes demandas investigativas. Assinale a alternativa que apresenta uma demanda na qual uma avaliação neuropsicológica, apenas, não é suficiente para a realização de uma investigação adequada.",
+   "options": [
+    "Quantificação e qualificação das alterações de funções cognitivas",
+    "Avaliação e reavaliação para acompanhamento de tratamentos cirúrgicos, medicamentosos e de reabilitação",
+    "Avaliação para concessão de porte de arma de fogo",
+    "Avaliação no âmbito jurídico sobre condições e possíveis incapacidades de pessoas com lesões no sistema nervoso central",
+    "Avaliação de funções executivas em crianças com suspeita de transtornos do neurodesenvolvimento"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb19n-032",
+   "exam": "eb19n",
+   "num": 32,
+   "area": "psi",
+   "stem": "Leia o trecho a seguir\n“Walsh (1992) adota uma postura essencialmente clínica quando afirma que”...na realidade, não existem testes neuropsicológicos. Apenas o método de construir as inferências sobre os testes é neuropsicológico”. (MADER, Joaquim, 2018, p.15)\nAssinale a alternativa que explica a afirmação presente no texto.",
+   "options": [
+    "A avaliação neuropsicológica, quando feita com rigor, não deve considerar as métricas e normas dos testes, mas eleger o raciocínio clínico como método principal",
+    "A neuropsicologia deve ser praticada apenas no contexto clínico, pois fora dos consultórios de psicologia sua validade é questionável",
+    "O neuropsicólogo não pode deixar que o raciocínio clínico e a entrevista inicial interfiram em suas inferências sobre o resultado dos testes",
+    "Os testes são atividades formais e estruturadas, a partir das quais constroem-se normas específicas para avaliar funções neuropsicológicas, que são afetadas por variáveis diversas (fatores culturais, educacionais, idade e gênero)",
+    "A fim de evitar um possível viés na interpretação do raciocínio clínico, deve-se realizar uma interpretação baseada apenas em resultados quantitativos"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb19n-033",
+   "exam": "eb19n",
+   "num": 33,
+   "area": "psi",
+   "stem": "Sobre a atuação do neuropsicólogo, analise as afirmativas a seguir.\nI. A Neuropsicologia é uma área de especialização da Psicologia ainda recente e em constante evolução. Os testes são um dos principais instrumentos, e o Conselho Federal de Psicologia preconiza que em investigações neuropsicológicas, pode-se utilizar testes não padronizados na avaliação.\nII. Atua no diagnóstico, no acompanhamento, no tratamento e na pesquisa da cognição, das emoções, da personalidade e do comportamento sob o enfoque da relação entre estes aspectos e o funcionamento cerebral.\nIII. A atuação do neuropsicólogo se dá exclusivamente no contexto de avaliação, prestando grande contribuições para o campo da avaliação psicológica, na interface com as neurociências.\nAssinale a alternativa correta.",
+   "options": [
+    "Apenas as afirmativas II e III estão corretas",
+    "Apenas a afirmativa II está correta",
+    "Apenas as afirmativas I e III estão corretas",
+    "Apenas as afirmativas I e II estão corretas",
+    "Apenas a afirmativa III está correta"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb19n-034",
+   "exam": "eb19n",
+   "num": 34,
+   "area": "psi",
+   "stem": "Sobre a utilização de estudos de caso como método de investigação e pesquisa em neuropsicologia, assinale a alternativa correta.",
+   "options": [
+    "É um tipo de avaliação qualitativa, que não produz impacto na pesquisa, somente para os casos clínicos individualmente",
+    "Atualmente não são mais utilizados, apenas os casos clássicos como os de Phineas Cage, por exemplo, são relembrados para fins acadêmicos",
+    "Nos estudos de caso, as avaliações a partir de testes padronizados não são realizadas, priorizando-se a análise qualitativa",
+    "É um método útil no âmbito da intervenção neuropsicológica, para a comparação de um mesmo sujeito em diferentes etapas de um processo de reabilitação, por exemplo",
+    "São úteis e largamente utilizados, pela facilidade de observação dos fenômenos e por não ser necessário a autorização do examinando por meio do Termo de Consentimento Livre e Esclarecido (TCLE)"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb19n-035",
+   "exam": "eb19n",
+   "num": 35,
+   "area": "psi",
+   "stem": "A inteligência é um constructo amplamente estudado na neuropsicologia. Apesar disso, ainda há controvérsias a respeito de sua definição e do que, de fato, compõe a inteligência. Considerando este constructo, assinale a alternativa correta.",
+   "options": [
+    "Os testes neuropsicológicos utilizados para avaliar a inteligência buscam mensurar, a partir de diferentes tarefas, somente a inteligência cristalizada do avaliando",
+    "Atualmente, a inteligência é conceituada a partir da análise das Funções Executivas e suas repercussões nas atividades de vida diária",
+    "Na avaliação da inteligência, é fundamental conhecer as habilidades que estão sendo avaliadas, bem como outros constructos, além da inteligência, envolvidos na avaliação",
+    "O termo fator g caiu em desuso, sendo substituída por uma compreensão mais ampla, a partir do conceito de inteligência cristalizada",
+    "A inteligência pode ser compreendida como um constructo cognitivo independente da motivação"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb19n-036",
+   "exam": "eb19n",
+   "num": 36,
+   "area": "psi",
+   "stem": "“É o medo que nos faz (re)agir, sem pensar, diante de algo percebido como uma ameaça, real ou imaginária. Sem ele, por exemplo, os animais não conseguiriam fugir de seus predadores. Para ser eficiente na tarefa de garantir a perpetuação das espécies, esse medo se apresenta, muitas vezes, exacerbado e infundado. Evolutivamente, a estratégia de errar para mais do que para menos parece ser mais eficiente. Ou, como diz o neurologista norte-americano Joseph LeDoux, da Universidade de Nova York, autor de um livro capital sobre as emoções e o cérebro (The Emotional Brain),\n“é melhor confundir um pedaço de pau com uma cobra do que uma cobra com um pedaço de pau”. Trecho extraído da reportagem Circuitos do Medo, de Marcos Pivetta. Revista Fapesp, edição 74, abril de 2002. Disponível em: https://revistapesquisa.fapesp.br/2002/04/01/circuitos-do-medo/.\nAs reações primitivas de medo nos seres humanos são a resposta fisiológica da ativação e conexão de diversas áreas e circuitos cerebrais. Uma estrutura cerebral, especificamente, atua ativamente neste processo, e também em respostas ligadas à motivação e recompensa.\nAssinale a alternativa que contém o nome desta estrutura cerebral.",
+   "options": [
+    "Cerebelo",
+    "Hipocampo",
+    "Glândula pineal",
+    "Amígdala",
+    "Lobo parietal"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb19n-037",
+   "exam": "eb19n",
+   "num": 37,
+   "area": "psi",
+   "stem": "A avaliação neuropsicológica é indicada frequentemente em casos de pacientes com quadro de Acidente Vascular Cerebral (AVC). A respeito deste tipo de avaliação, assinale a alternativa correta.",
+   "options": [
+    "Avaliam-se as funções relacionadas à linguagem, único domínio onde podem haver déficits em casos de AVC",
+    "Avaliam-se possíveis alterações neuropsiquiátricas, como apatia, depressão e ansiedade, pois nestes casos descarta-se o diagnóstico de AVC",
+    "A idade e escolaridade do paciente são fatores que podem influenciar a dimensão dos danos cognitivos",
+    "Avaliam-se memória e linguagem, exclusivamente, na bateria padrão ouro de rastreio de déficits em AVC",
+    "Os resultados dos testes somente são considerados válidos quando não há dissociação, isto é, diferenças de desempenho em diferentes tarefas"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb19n-038",
+   "exam": "eb19n",
+   "num": 38,
+   "area": "psi",
+   "stem": "O neuropsicólogo, a partir da entrevista inicial e da queixa apresentada, levanta uma hipótese de um diagnóstico diferencial entre dois quadros clínicos. Assinale a alternativa que os apresenta.",
+   "options": [
+    "Declínio cognitivo leve e transtorno de personalidade",
+    "Afasia e demência leve",
+    "Depressão e deficiência intelectual",
+    "Transtorno de personalidade e demência",
+    "Demência e depressão"
+   ],
+   "answer": "E",
+   "context": "Leia o caso clínico fictício a seguir para responder às questões 38 e 39.\n“N.J.S., paciente do sexo feminino, 70 anos, casada, com curso superior completo, é encaminhada para avaliação neuropsicológica pelo clínico geral. Após consulta com o médico, que não formulou nenhum diagnóstico, este pediu uma avaliação neuropsicológica da paciente. N.J.S. apresenta queixa de esquecimento (não lembra onde guardou as coisas), falta de energia e desmotivação, bem como alterações no sono. O filho comparece com a mãe na anamnese, e relata que esta está mais irritada e perdeu o interesse em atividades nas quais costumava ter prazer em realizar.”"
+  },
+  {
+   "id": "eb19n-039",
+   "exam": "eb19n",
+   "num": 39,
+   "area": "psi",
+   "stem": "Assinale a alternativa que contém instrumentos que são adequados para a avaliação da paciente N.J.S.",
+   "options": [
+    "Figura de Rey, WISC-IV, Mini Exame do Estado Mental, Escala de Depressão Geriátrica",
+    "Mini Exame do Estado Mental (MEEM), RAVLT, Rivermead Behavioral Memory Test (RBMT), Escala de Depressão Geriátrica",
+    "WAIS-III, WISC-IV, Escala de Depressão Geriátrica, Mini Exame do Estado Mental",
+    "Torre de Hanói, CAT, Fluência Verbal (FAS), Teste do relógio",
+    "WISC- III, Teste de Rorschach, Figura de Rey, Mini Exame do Estado Mental"
+   ],
+   "answer": "B",
+   "context": "Leia o caso clínico fictício a seguir para responder às questões 38 e 39.\n“N.J.S., paciente do sexo feminino, 70 anos, casada, com curso superior completo, é encaminhada para avaliação neuropsicológica pelo clínico geral. Após consulta com o médico, que não formulou nenhum diagnóstico, este pediu uma avaliação neuropsicológica da paciente. N.J.S. apresenta queixa de esquecimento (não lembra onde guardou as coisas), falta de energia e desmotivação, bem como alterações no sono. O filho comparece com a mãe na anamnese, e relata que esta está mais irritada e perdeu o interesse em atividades nas quais costumava ter prazer em realizar.”"
+  },
+  {
+   "id": "eb19n-040",
+   "exam": "eb19n",
+   "num": 40,
+   "area": "psi",
+   "stem": "“(...) As habilidades de leitura e compreensão de texto seguem estagnadas na última década no Brasil, de acordo com os mais recentes dados do Programa Internacional de Avaliação de Estudantes 2018 (PISA, na sigla em inglês), divulgado nesta terça-feira (3). Embora numericamente os dados indiquem uma leve melhora em toda a série histórica, que começa nos anos 2000, a avaliação do relatório é que pouco mudou nos últimos dez anos. Em 2000, a pontuação do Brasil nas habilidades de leitura era de 396 pontos. Em 2009, chegou a 412. Quase dez anos depois, em 2018, a pontuação foi de 413. As notas dos demais países variam de 340 a 555, na média, sendo que 400 pontos indicaria um nível básico de compreensão .(...)”.\nTrecho da reportagem Brasil está estagnado há dez anos no nível básico de leitura e compreensão de textos, aponta Pisa 2018, de Elida Oliveira e Ana Carolina Monteiro, do portal G1 de notícias. https://g1.globo.com/educacao/noticia/2019/12/03/brasil-esta-estagnado-ha-dez-anos-no-nivel-basico-de-leitura-e-compreensao-de-textos-aponta-pisa-2018.ghtml\nSobre os aspectos neuropsicológicos envolvidos na compreensão leitora, assinale a alternativa correta.",
+   "options": [
+    "A compreensão leitora pressupõe a construção de uma representação mental sobre o texto, o que envolve múltiplos processos cognitivos, como memória, atenção e funções executivas, por exemplo",
+    "Dificuldades na recepção de informações, especialmente na rota lexical são as responsáveis pelos baixos índices de compreensão leitora no Brasil",
+    "A atenção visual de crianças vem sendo grandemente comprometida pelo uso de tecnologias, o que causa impacto direto nos processos de leitura e escrita",
+    "Os déficits na compreensão leitora são causados por déficits na memória operacional, o que compromete a reflexão acerca do que é lido",
+    "A reabilitação neuropsicológica em leitura e escrita tem como objetivo principal o trabalho com pseudopalavras e a melhoria dos processos mnésicos"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb19n-041",
+   "exam": "eb19n",
+   "num": 41,
+   "area": "psi",
+   "stem": "O filósofo Blaise Pascal é o autor da célebre frase: “O coração tem razões que a própria razão desconhece”. A ciência dedica-se a pesquisar as complexas relações entre razão e emoção, no intuito de explicar o comportamento e os processos de tomada de decisão no ser humano. Considerando os estudos em neuropsicologia acerca deste tema, analise as afirmações a seguir.\nI. Nos processos de tomada de decisão, as emoções surgem após a escolha, como sensação da consequência desta, ativando os sistemas de recompensa (ganho/perda).\nII. Os termos Funções Executivas Frias e Funções Executivas Quentes foram revistos, pois destacavam uma dicotomia entre razão e emoção que a ciência busca superar.\nIII. A hipótese do marcador somático afirma que sinais emocionais permeiam os processos cognitivos envolvidos na tomada de decisão.\nIV. Processos de decisão afetivos ativam sistemas neuroanatômicos mais primitivos, como a área tegmental ventral e suas conexões subcorticais (amígdala e estriado ventral) e corticais (córtices frontomedial, orbitofrontal e insular).\nAssinale a alternativa correta.",
+   "options": [
+    "Apenas as afirmativas I, III e IV estão corretas",
+    "Apenas as afirmativas II e IV estão corretas",
+    "Apenas as afirmativas III e IV estão corretas",
+    "Apenas as afirmativas II, III e IV estão corretas",
+    "Apenas as afirmativas I, II e III estão corretas"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb19n-042",
+   "exam": "eb19n",
+   "num": 42,
+   "area": "psi",
+   "stem": "Processos cognitivos, intencionais, relacionados à capacidade de planejar e direcionar comportamentos à objetivos específicos. Essa afirmação corresponde ao conceito de _____.\nAssinale a alternativa que preencha corretamente a lacuna.",
+   "options": [
+    "Flexibilidade cognitiva",
+    "Funções executivas",
+    "Memória operacional",
+    "Memória episódica",
+    "Controle inibitório"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb19n-043",
+   "exam": "eb19n",
+   "num": 43,
+   "area": "psi",
+   "stem": "Leia atentamente o trecho de texto abaixo.\n“Costumo dizer em minhas aulas que alguns colegas ainda têm uma ideia ingênua acerca do neuropsicólogo: desde que não fosse ele mesmo disléxico, bastaria comprar um teste, ler seu manual e aplicá-lo, corrigindo os escores de acordo com as tabelas fornecidas”. (MATTOS, 2014 — Prefácio)\nAssinale a alternativa que explica a afirmação do autor sobre a visão ingênua a respeito do neuropsicólogo.",
+   "options": [
+    "Os profissionais de áreas afins desconhecem o fato de que os testes neuropsicológicos são privativos de psicólogos",
+    "Há preconceitos acerca dos testes neuropsicológicos, a partir da afirmação de que eles não revelariam as diferenças individuais dos sujeitos",
+    "Os neuropsicólogos têm conhecimentos ainda superficiais de psicometria, e, portanto, tornam-se ingênuos ao aplicar testes",
+    "A correção dos testes neuropsicológicos deve ir além das tabelas oferecidas, e considerar as tabelas normativas de outras populações",
+    "Os testes revelam qual é o desempenho na execução de determinada tarefa, mas não explicam os motivos de possíveis dificuldades apresentadas pelo examinando"
+   ],
+   "answer": "E",
+   "context": null
+  },
+  {
+   "id": "eb19n-044",
+   "exam": "eb19n",
+   "num": 44,
+   "area": "psi",
+   "stem": "Sobre o percurso histórico da neuropsicologia, analise as afirmações a seguir\nI. Na teoria de Luria, a perspectiva funcional foi duramente criticada, priorizando-se, a partir da teoria dos sistemas funcionais, a localização das funções cerebrais.\nII. As teorias iniciais na neuropsicologia preconizavam o método anatomoclínico, que reforçava a divisão dicotomizada entre mente e cérebro.\nIII. Luria introduziu o conceito de uma construção histórica de vínculos entre diferentes áreas do cérebro.\nIV. O método anatomoclínico, iniciado por Broca, combinava o exame clínico das funções cognitivas do paciente com exames anatômicos post mortem.\nAssinale a alternativa correta.",
+   "options": [
+    "Apenas as afirmativas I, III e IV estão corretas",
+    "Apenas as afirmativas II e III estão corretas",
+    "Apenas as afirmativas I, II e IV estão corretas",
+    "Apenas as afirmativas III e IV estão corretas",
+    "Apenas as afirmativas I, II e III estão corretas"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb19n-045",
+   "exam": "eb19n",
+   "num": 45,
+   "area": "psi",
+   "stem": "Ligue as afirmações aos termos correspondentes.\nI. Área tempoparietal\nII. Córtex cerebral\nIII. Lobo límbico\nIV. Córtex pré-frontal\nA. Localiza-se em torno das estruturas do diencéfalo e do tronco encefálico.\nB. Relacionada à praxia, linguagem, atenção espacial, planejamento visuomotor e integração.\nC. Camada de substância cinzenta que reveste o cérebro.\nD. Coordena as Funções Executivas\nAssinale a alternativa que contém a correlação correta.",
+   "options": [
+    "I-B; II-C; III-A; IV-D",
+    "I-D; II-A; III-B; IV-C",
+    "I-B; II-A; III-C; IV-D",
+    "I-C; II-B; III-D; IV-A",
+    "I-A; II-D; III-C; IV-B"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb19n-046",
+   "exam": "eb19n",
+   "num": 46,
+   "area": "psi",
+   "stem": "“(...) têm a característica de disparar impulsos quando o indivíduo executa uma ação e também quando a mesma ação é observada em outras pessoas. Eles estão provavelmente envolvidos em um circuito parieto-pré-motor importante na compreensão dos atos motores e da intenção que os motiva, constituindo a base para a teoria da mente, isto é, a capacidade de identificar pensamentos intenções nos outros”. (CONSENZA, 2014, p. 36)\nO texto acima se refere ao conceito de _____.\nAssinale a alternativa que preencha corretamente a lacuna.",
+   "options": [
+    "Neurônio motor",
+    "Córtex pré-motor",
+    "Neurônio espelho",
+    "Função executiva quente",
+    "Córtex límbico"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb19n-047",
+   "exam": "eb19n",
+   "num": 47,
+   "area": "psi",
+   "stem": "A cognição é um processo complexo e derivado das funções cerebrais. Os avanços mais recentes em neurociência nos permitem afirmar que um modelo de redes neurocognitivas integradas é atualmente o mais apropriado para explicar a dinâmica das funções cognitivas. A respeito das interrelações e funções das diversas áreas do cérebro, assinale a alternativa correta.",
+   "options": [
+    "Os exames de imagem evidenciam a hipótese de que determinadas áreas corticais são exclusivamente responsáveis por funções especificas no cérebro",
+    "Os circuitos neurais responsáveis pela cognição são organizados de forma complexa, envolvendo áreas corticais e subcorticais",
+    "As redes integradas são especificas de funções que ativam o sistema límbico, responsável pelas emoções",
+    "As neurociências atuais mostraram que tanto o pensamento localizacionista quanto o holista estavam corretos",
+    "Atualmente, sabe que todas as áreas cerebrais são ativadas, em maior ou menor grau, em toda atividade humana"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb19n-048",
+   "exam": "eb19n",
+   "num": 48,
+   "area": "psi",
+   "stem": "Analise o caso fictício a seguir:\nUma neuropsicóloga recebe em seu consultório um encaminhamento de um colega neurologista. Trata-se de uma paciente do sexo feminino, de 17 anos de idade, com hipótese diagnóstica de Transtorno de Déficit de Atenção e Hiperatividade (TDAH). Há 5 anos, realizou uma avaliação neuropsicológica que evidenciou disfunções executivas, déficits importantes na velocidade de processamento e controle inibitório. O neurologista prescreveu uma medicação para o controle dos sintomas do TDAH, e encaminhou para a neuropsicóloga. Após contato telefônico com o médico, ela imediatamente iniciou um protocolo de atividades de reabilitação neuropsicológica.\nSobre a atuação da profissional, assinale a alternativa correta.",
+   "options": [
+    "Está correta, pois a reabilitação neuropsicológica é fundamental em pacientes com TDAH",
+    "A profissional deveria ter entrado em contato com o médico neurologista, para ajudá-la a definir quais atividades incluir na reabilitação",
+    "A neuropsicóloga deveria ter iniciado suas atividades com uma avaliação de personalidade, e posteriormente, a reabilitação da atenção",
+    "A postura da profissional está correta, mas o neurologista falhou ao determinar um diagnóstico antes do processo de reabilitação",
+    "A neuropsicóloga deveria ter realizado uma avaliação prévia na paciente a fim de planejar o processo de reabilitação neuropsicológica"
+   ],
+   "answer": "E",
+   "context": null
+  },
+  {
+   "id": "eb19n-049",
+   "exam": "eb19n",
+   "num": 49,
+   "area": "psi",
+   "stem": "Leia o caso abaixo extraído de Camargo, Bolognani, e Zuccolo (2014)\n“Por exemplo, tomemos o caso de um jovem de 17 anos encaminhado pela escola devido a mudanças no comportamento há três meses. Ele sofrera TCE há seis anos, ficando em coma por três meses, recobrando a consciência com déficits graves. Esteve em reabilitação continua, mas jamais recobrou movimentação independente (em parte devido a ataxia grave), nem a memória para novas informações. Porém, seu comportamento social e afetivo continuou apropriado, mantendo as características previas ao acidente de ser bem-humorado, piadista, um “ator”. Ele ficou estável até dois meses antes do referimento, quando os professores notaram que, quando não falavam diretamente com ele, gesticulava, tinha solilóquios, ria sem motivo, tinha reações agressivas e sarcásticas, e masturbava-se em público”. (CAMARGO, BOLOGNANI, ZUCCOLO, 2014, p. 84)\nPara este caso, assinale a alternativa que exemplifica uma possibilidade adequada de atuação do neuropsicólogo.",
+   "options": [
+    "Avaliação neuropsicológica como auxiliar no diagnóstico diferencial",
+    "Avaliação de personalidade, a fim de verificar comportamentos e sintomas que não foram contemplados pela reabilitação",
+    "Reavaliação neuropsicológica para novo protocolo de reabilitação, com foco na memória e controle inibitório",
+    "Retomar a avaliação neuropsicológica anterior do paciente e compor uma bateria de atividades para recuperar os déficits",
+    "Treinamento de habilidades sociais, já que os demais déficits foram trabalhados e os sintomas atuais são novos"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb19n-050",
+   "exam": "eb19n",
+   "num": 50,
+   "area": "psi",
+   "stem": "Uma das mais frequentes aplicações da avaliação neuropsicológica ocorre em casos de crianças com suspeitas de transtornos de neurodesenvolvimento. Sobre este tipo de avaliação, analise as afirmativas a seguir.\nI. Para este tipo de população, atualmente há uma bateria confiável de testes padronizados, que permite estabelecer uma relação direta entre os resultados e o diagnóstico neuropsiquiátrico.\nII. A avaliação neuropsicológica permite estabelecer o perfil cognitivo dos pacientes, o que pode ser útil no diagnóstico diferencial entre transtornos que possuem perfil comportamental com semelhanças.\nIII. É importante distinguir, durante o processo de avaliação, déficits primários, principais, e os possíveis efeitos secundários, como queixa escolar, por exemplo.\nAssinale a alternativa correta.",
+   "options": [
+    "Apenas a afirmativa III está correta",
+    "Apenas as afirmativas I e II estão corretas",
+    "Apenas as afirmativas I e III estão corretas",
+    "Apenas as afirmativas II e III estão corretas",
+    "Apenas a afirmativa II está correta"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb19n-051",
+   "exam": "eb19n",
+   "num": 51,
+   "area": "psi",
+   "stem": "A memória é uma habilidade fundamental para a adaptação e desenvolvimento do ser humano. A respeito desta habilidade, assinale a alternativa incorreta.",
+   "options": [
+    "Casos clínicos de pacientes com lesão cerebral revelam que a memória é uma função cerebral distinta da personalidade e da inteligência",
+    "O armazenamento de informações na memória pode ocorrer de modo não linear e em paralelo entre sistemas de memória diferente",
+    "Apesar do nome, a memória operacional não faz parte dos sistemas de memória, uma vez que é um componente das funções executivas",
+    "A memória declarativa ou explícita refere-se à recuperação de conteúdos relacionados às experiências vividas ou informações aprendidas",
+    "A memória semântica está diretamente relacionada aos conceitos gerais aprendidos ao longo da vida"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb19n-052",
+   "exam": "eb19n",
+   "num": 52,
+   "area": "psi",
+   "stem": "Sobre o desenvolvimento das funções executivas no ciclo vital, assinale a alternativa correta.",
+   "options": [
+    "Atingem seu ápice de desenvolvimento aos 12 anos, quando entram em posterior declínio",
+    "Entre os 6 e 8 anos de idade, atingem seu primeiro ápice, para posteriormente, na adolescência e início da vida adulta completarem sua maturação",
+    "O desenvolvimento das funções executivas inicia-se aos 2 anos, com o aparecimento da linguagem e função simbólica",
+    "É a única função cognitiva que não apresenta declínio em função do envelhecimento, ao contrário da memória, por exemplo",
+    "As funções executivas surgem quando o adolescente inicia o estágio das operações formais, possibilitando o pensamento abstrato"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb19n-053",
+   "exam": "eb19n",
+   "num": 53,
+   "area": "psi",
+   "stem": "O Transtorno de Déficit de Atenção e Hiperatividade (TDAH) é o transtorno neuropsiquiátrico com início na infância e adolescência mais comum e prevalente na população. A respeito da avaliação neuropsicológica em TDAH, assinale a alternativa correta.",
+   "options": [
+    "Os testes neuropsicológicos são necessários para o diagnóstico de TDAH, pois sem eles não se pode confirmar a hipótese do transtorno",
+    "A memória episódica é o componente mais afetado no TDAH",
+    "As disfunções executivas são os achados mais comuns",
+    "Déficits no controle inibitório caracterizam os casos de TDAH em seus subtipos diversos",
+    "O processamento da informação temporal é preservado em pacientes com TDAH"
+   ],
+   "answer": "C",
+   "context": null
+  },
+  {
+   "id": "eb19n-054",
+   "exam": "eb19n",
+   "num": 54,
+   "area": "psi",
+   "stem": "Atualmente, a neuropsicologia possui uma importante interface com a Psiquiatria, atuando na compreensão e tratamento de transtornos mentais. A avaliação neuropsicológica auxilia a Psiquiatria clínica em diversas dimensões. Assinale a alternativa que não apresenta uma contribuição possível da investigação neuropsicológica em casos psiquiátricos.",
+   "options": [
+    "Predição do curso da doença psiquiátrica",
+    "Discriminação entre psicopatologias",
+    "Auxiliar na escolha de farmacoterapia",
+    "Auxiliar na escolha de psicoterapia",
+    "Localização de áreas cerebrais desencadeantes de transtornos mentais"
+   ],
+   "answer": "E",
+   "context": null
+  },
+  {
+   "id": "eb19n-055",
+   "exam": "eb19n",
+   "num": 55,
+   "area": "psi",
+   "stem": "As baterias de testes neuropsicológicos fazem parte do método comumente utilizado por neuropsicólogos para avaliação clínica. A respeito dessas baterias, assinale a alternativa correta.",
+   "options": [
+    "Baterias flexíveis são mais utilizadas em contextos de investigação clínica, adaptando-se às características individuais do avaliando",
+    "As baterias padronizadas são aquelas compostas por testes com padronização brasileira, e com parecer favorável do Conselho Federal de Psicologia (CFP)",
+    "Nas baterias flexíveis, podem ser utilizados testes com parecer desfavorável do Conselho Federal de Psicologia (CFP)",
+    "Geralmente utilizadas em pesquisas, as baterias flexíveis se adaptam ao tempo e as necessidades do profissional que as aplica",
+    "Para cada tipo de hipótese diagnóstica, há uma bateria padronizada de testes que deve ser realizada com rigor, a fim de chegar-se ao resultado pretendido"
+   ],
+   "answer": "A",
+   "context": null
+  },
+  {
+   "id": "eb19n-056",
+   "exam": "eb19n",
+   "num": 56,
+   "area": "psi",
+   "stem": "É definida como a perda ou deficiência da linguagem expressiva e/ou receptiva, provocada por dano cerebral, geralmente no hemisfério esquerdo. Assinale a alternativa que apresenta o nome dessa definição.",
+   "options": [
+    "Acidente vascular cerebral (AVC)",
+    "Agnosia",
+    "Demência linguística",
+    "Afasia",
+    "Disfunção executiva"
+   ],
+   "answer": "D",
+   "context": null
+  },
+  {
+   "id": "eb19n-057",
+   "exam": "eb19n",
+   "num": 57,
+   "area": "psi",
+   "stem": "Sobre a importância da anamnese no exame neuropsicológico, analise as afirmações a seguir.\nI. A principal função da anamnese é estabelecer um vínculo positivo entre o examinador e o examinado, pois esta condição influencia decisivamente o desempenho nos testes.\nII. Os resultados dos testes precisam estar ancorados num raciocínio clínico que estabeleça as relações entre o desempenho e as queixas apresentadas. Neste caso, a anamnese fornece dados importantes sobre fatores que podem contribuir para este raciocínio.\nIII. Na avaliação de idosos, a anamnese é realizada somente com o examinando, a fim de se ter uma ideia fidedigna das capacidades de orientação espaço temporal deste.\nIV. Numa anamnese completa, investiga-se acerca da história clínica do examinando, padrões familiares, fatores de risco, história acadêmica e profissional, fatores estressores e possíveis hábitos e padrões comportamentais nocivos.\nAssinale a alternativa correta.",
+   "options": [
+    "Apenas as afirmativas I, II e IV estão corretas",
+    "Apenas as afirmativas II e IV estão corretas",
+    "Apenas as afirmativas I, II e III estão corretas",
+    "Apenas as afirmativas III e IV estão corretas",
+    "Apenas as afirmativas II, III e IV estão corretas"
+   ],
+   "answer": "B",
+   "context": null
+  },
+  {
+   "id": "eb19n-058",
+   "exam": "eb19n",
+   "num": 58,
+   "area": "psi",
+   "stem": "No texto, os termos “focalização, concentração da consciência” podem ser compreendidos como uma referência específica a um dos componentes do sistema atencional. Assinale a alternativa que apresenta tal componente.",
+   "options": [
+    "Vigília",
+    "Processos atencionais controlados",
+    "Atenção alternada",
+    "Processos atencionais automáticos",
+    "Atenção plena"
+   ],
+   "answer": "B",
+   "context": "Leia o texto a seguir para responder às questões 58 e 59.\nWillian James (1842-1910) foi um célebre estudioso das questões filosóficas e psicológicas, e considerado um dos precursores da Psicologia Moderna. No trecho a seguir, o autor discorre acerca do que é a atenção.\n“Todos sabem o que é a atenção. É a ação de tomar posse realizada pelo espírito, de forma clara e vívida, de um entre outros vários objetos ou séries de pensamentos simultaneamente possíveis. Focalização, concentração da consciência são sua essência. Implica o afastamento de algumas coisas para ocupar-se efetivamente de outras (...)” (James, 1890/1952, p. 375 apud FERRAZ, KASTRUP, 2007, p. 63)."
+  },
+  {
+   "id": "eb19n-059",
+   "exam": "eb19n",
+   "num": 59,
+   "area": "psi",
+   "stem": "Ainda em relação à atenção, sabe-se que esta é uma função interdependente de processos cognitivos complexos, como as funções executivas, por exemplo. Nesse sentido, na frase de James: “Implica o afastamento de algumas coisas para ocupar-se efetivamente de outras”, temos um exemplo da atuação de um elemento das funções executivas que é fundamental nos processos de atenção. Assinale a alternativa que apresenta este elemento.",
+   "options": [
+    "Controle inibitório",
+    "Controle motor",
+    "Memória operacional",
+    "Seletividade",
+    "Tomada de decisão"
+   ],
+   "answer": "A",
+   "context": "Leia o texto a seguir para responder às questões 58 e 59.\nWillian James (1842-1910) foi um célebre estudioso das questões filosóficas e psicológicas, e considerado um dos precursores da Psicologia Moderna. No trecho a seguir, o autor discorre acerca do que é a atenção.\n“Todos sabem o que é a atenção. É a ação de tomar posse realizada pelo espírito, de forma clara e vívida, de um entre outros vários objetos ou séries de pensamentos simultaneamente possíveis. Focalização, concentração da consciência são sua essência. Implica o afastamento de algumas coisas para ocupar-se efetivamente de outras (...)” (James, 1890/1952, p. 375 apud FERRAZ, KASTRUP, 2007, p. 63)."
+  },
+  {
+   "id": "eb19n-060",
+   "exam": "eb19n",
+   "num": 60,
+   "area": "psi",
+   "stem": "A avaliação neuropsicológica em idosos possui algumas particularidades e especificidades relacionadas ao contexto desta população. A respeito disso, considere as afirmações a seguir.\nI. A avaliação das atividades de vida diária (AVDs) é um elemento importante, pois atua como medida da funcionalidade do idoso em tarefas cotidianas.\nII. Um erro comum neste tipo de avaliação é ater-se em determinar o nível prévio do funcionamento do idoso avaliado, o que pode tornar-se um viés de interpretação dos dados novos em relação ao funcionamento cognitivo.\nIII. Coletar dados de anamnese com outros informantes, além do avaliando, é uma estratégia importante para detectar possíveis suspeitas de declínio cognitivo.\nAssinale a alternativa correta.",
+   "options": [
+    "Apenas a afirmativa III está correta",
+    "Apenas as afirmativas II e III estão corretas",
+    "As afirmativas I, II e III estão corretas",
+    "Apenas as afirmativas I e III estão corretas",
+    "Apenas as afirmativas I está correta"
+   ],
+   "answer": "D",
+   "context": null
+  }
+ ]
+}
