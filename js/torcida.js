@@ -2,7 +2,7 @@
    Um bichinho com os adesivos do Magdiel (img/torcida/*.webp) que mora num cantinho do site.
    Modos (Ajustes › Torcida do Magdiel):
      "sempre"   – fica por perto: no computador passeia embaixo do menu da esquerda; no celular
-                  espia pela beirada direita. De vez em quando some e volta, troca de cara, acena.
+                  fica sentado em cima da barra de baixo. De vez em quando some e volta, troca de cara, acena.
                   Tocar nele: uma frase de resenha.
      "momentos" – só aparece nos momentos de apoio (acertos seguidos, meta, fim de sessão…) e some.
      "off"      – desligado.
@@ -45,7 +45,7 @@
   };
   // intervalo mínimo entre falas automáticas; marcos importantes passam na frente
   const ESPERA = 90 * 1000, MARCOS = new Set(["meta", "acerto10", "fimBom", "simulado"]);
-  const TAM = 64;   // tamanho dele no computador (px)
+  const TAM = 108;  // tamanho dele no computador (px)
 
   let cfg = { modo: "sempre", foco: false, animar: true, nome: "" };
   let ctx = { simulado: false };
@@ -78,6 +78,7 @@
     el.querySelector(".tc-x").onclick = e => { e.stopPropagation(); calaBoca(); };
     document.body.appendChild(el);
     window.addEventListener("resize", () => { if (estado !== "fora") posiciona(true); });
+    window.addEventListener("load", () => { if (estado !== "fora") posiciona(true); });
     document.addEventListener("visibilitychange", atualiza);
   }
 
@@ -85,16 +86,31 @@
   function area() {
     const side = document.querySelector(".side");
     const r = side && side.getBoundingClientRect();
-    if (!celular() && r && r.width > 120) return { esq: Math.max(8, r.left + 4), larg: Math.max(80, r.width - 8) };
+    if (!celular() && r && r.width > 120) return { esq: Math.max(8, r.left + 10), larg: Math.max(TAM + 10, r.width - 20) };
     return null;
   }
+
+  /* celular: ele senta em cima da barra de baixo (ou da barra Anterior/Próxima, quando ela está grudada embaixo) */
+  function chao() {
+    if (!el) return;
+    const nav = document.querySelector(".bottom");
+    let topo = nav && nav.offsetHeight ? nav.getBoundingClientRect().top : innerHeight;
+    const nq = document.querySelector(".navq");
+    if (nq) { const r = nq.getBoundingClientRect(); if (r.height && r.bottom >= topo - 16 && r.top < topo) topo = r.top; }
+    el.style.setProperty("--chao", Math.max(0, innerHeight - topo) + "px");
+  }
+  let rolando = false;
+  window.addEventListener("scroll", () => {
+    if (rolando || !el || !el.classList.contains("tc-cel")) return;
+    rolando = true; requestAnimationFrame(() => { rolando = false; chao(); });
+  }, { passive: true });
 
   function cara(nome) { if (nome && img && img.getAttribute("src") !== src(nome)) img.src = src(nome); }
 
   function posiciona(instantaneo) {
     const a = area();
     el.classList.toggle("tc-cel", !a);
-    if (!a) { el.style.left = ""; return; }
+    if (!a) { el.style.left = ""; chao(); return; }
     x = Math.min(Math.max(x, 0), Math.max(0, a.larg - TAM));
     if (instantaneo) el.classList.add("sem-trans");
     el.style.left = (a.esq + x) + "px";
@@ -130,7 +146,7 @@
   function agendaPasso() {
     clearTimeout(tPasso);
     if (cfg.modo !== "sempre" || !visivelNaTela()) return;
-    tPasso = setTimeout(passo, rnd(10000, 25000));
+    tPasso = setTimeout(passo, rnd(7000, 16000));
   }
   function passo() {
     if (cfg.modo !== "sempre" || !visivelNaTela()) return;
@@ -215,6 +231,8 @@
       // o menu lateral pode mudar de lugar/tamanho entre uma tela e outra: reposiciona se mudou
       const a = el && estado !== "fora" ? area() : null, chave = a ? a.esq + "|" + a.larg : "cel";
       if (el && estado !== "fora" && chave !== ultimaArea) posiciona(true);
+      // a tela é redesenhada logo depois desta chamada: mede a barra de baixo depois disso
+      if (el) requestAnimationFrame(() => { if (el.classList.contains("tc-cel")) chao(); });
       ultimaArea = chave;
     },
     /* momentos de apoio: devolve true se falou */

@@ -1,43 +1,50 @@
 /* Torcida do Magdiel (js/torcida.js, img/torcida/)
-   computador: mora embaixo do menu lateral e passeia ali; celular: espia pela beirada direita */
-.torcida{position:fixed;z-index:60;left:24px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:64px;height:64px;pointer-events:none;visibility:hidden;transition:left var(--dur,1.6s) linear,transform .4s cubic-bezier(.2,0,0,1),opacity .3s}
+   computador: mora no pé do menu lateral e passeia ali; celular: sentado em cima da barra de baixo */
+.torcida{position:fixed;z-index:30;left:24px;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:108px;height:108px;pointer-events:none;visibility:hidden;
+  transition:left var(--dur,1.6s) linear,transform .45s cubic-bezier(.2,0,0,1),opacity .3s}
 .torcida.on{visibility:visible}
 .torcida.sem-trans{transition:none}
 .torcida.on > .tc-fig,.torcida.fala > .tc-bolha{pointer-events:auto}
 /* sumiu um pouco: desce pra fora da tela e volta depois */
-.torcida.escondido{transform:translateY(130%);opacity:0}
+.torcida.escondido{transform:translateY(125%);opacity:0}
 
-.tc-fig{display:block;width:100%;height:100%;padding:0;margin:0;border:0;border-radius:50%;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tc-fig{position:relative;display:block;width:100%;height:100%;padding:0;margin:0;border:0;border-radius:50%;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .tc-fig:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.tc-img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 5px 8px rgb(0 0 0 / .2));transform-origin:50% 90%;transition:transform .2s cubic-bezier(.2,0,0,1)}
-@media (hover:hover){.tc-fig:hover .tc-img{transform:translateY(-3px) rotate(-3deg)}}
+/* sombrinha no chão */
+.tc-fig::after{content:"";position:absolute;left:18%;right:18%;bottom:-6px;height:10px;border-radius:50%;background:radial-gradient(closest-side,rgb(0 0 0 / .22),transparent);z-index:-1;animation:tc-sombra 3.4s ease-in-out infinite}
+.tc-img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 10px rgb(0 0 0 / .22));transform-origin:50% 92%;animation:tc-respira 3.4s ease-in-out infinite}
+@media (hover:hover){.tc-fig:hover .tc-img{animation-play-state:paused;transform:translateY(-5px) rotate(-4deg) scale(1.04);transition:transform .2s cubic-bezier(.2,0,0,1)}}
+.tc-fig:active .tc-img{transform:scale(.94)}
 
-/* balão: no computador fica em cima dele */
-.tc-bolha{position:absolute;left:var(--bx,0px);bottom:calc(100% + 8px);width:max-content;max-width:var(--bmax,210px);padding:10px 30px 10px 12px;border-radius:14px;background:var(--card,#fff);color:var(--ink);font:600 13.5px/1.38 var(--f-ui,system-ui);box-shadow:0 1px 2px rgb(0 0 0 / .06),0 12px 28px -10px rgb(0 0 0 / .28);border:1px solid var(--edge,rgb(0 0 0 / .08));text-wrap:pretty;opacity:0;transform:translateY(6px) scale(.96);transform-origin:0 100%;visibility:hidden;transition:opacity .2s,transform .25s cubic-bezier(.2,0,0,1),visibility 0s .25s}
-.torcida.fala .tc-bolha{opacity:1;transform:none;visibility:visible;transition:opacity .2s,transform .3s cubic-bezier(.2,0,0,1)}
-.tc-x{position:absolute;top:3px;right:3px;width:24px;height:24px;display:grid;place-items:center;padding:0;border:0;border-radius:8px;background:none;color:var(--muted);font-size:18px;line-height:1;cursor:pointer}
+/* balão: no computador fica em cima dele, dentro do menu */
+.tc-bolha{position:absolute;left:var(--bx,0px);bottom:calc(100% + 10px);width:max-content;max-width:var(--bmax,230px);padding:11px 32px 11px 13px;border-radius:15px;background:var(--card,#fff);color:var(--ink);font:600 14.5px/1.4 var(--f-ui,system-ui);box-shadow:0 1px 2px rgb(0 0 0 / .06),0 14px 30px -10px rgb(0 0 0 / .3);border:1px solid var(--edge,rgb(0 0 0 / .08));text-wrap:pretty;opacity:0;transform:translateY(8px) scale(.96);transform-origin:30% 100%;visibility:hidden;transition:opacity .2s,transform .25s cubic-bezier(.2,0,0,1),visibility 0s .25s}
+.torcida.fala .tc-bolha{opacity:1;transform:none;visibility:visible;transition:opacity .2s,transform .32s cubic-bezier(.2,0,0,1)}
+.tc-x{position:absolute;top:4px;right:4px;width:26px;height:26px;display:grid;place-items:center;padding:0;border:0;border-radius:8px;background:none;color:var(--muted);font-size:19px;line-height:1;cursor:pointer}
 @media (hover:hover){.tc-x:hover{background:color-mix(in srgb,var(--ink) 7%,transparent);color:var(--ink)}}
-@media (pointer:coarse){.tc-x{width:32px;height:32px;top:0;right:0}.tc-bolha{padding-right:34px}}
+@media (pointer:coarse){.tc-x{width:34px;height:34px;top:0;right:0}.tc-bolha{padding-right:36px}}
 
-/* ---------- celular: meia carinha espiando pela beirada direita */
-.torcida.tc-cel{left:auto!important;right:-26px;bottom:auto;top:44vh;width:58px;height:58px;transition:right .35s cubic-bezier(.2,0,0,1),transform .4s cubic-bezier(.2,0,0,1),opacity .3s}
-.torcida.tc-cel .tc-img{transform:rotate(-14deg)}
-.torcida.tc-cel.fala{right:8px}
-.torcida.tc-cel.fala .tc-img{transform:none}
-.torcida.tc-cel.escondido{transform:translateX(120%);opacity:1}
-.torcida.tc-cel .tc-bolha{left:auto;right:calc(100% + 6px);bottom:auto;top:50%;max-width:min(240px,calc(100vw - 90px));border-radius:14px 14px 4px 14px;transform:translate(6px,-50%) scale(.96);transform-origin:100% 50%}
-.torcida.tc-cel.fala .tc-bolha{transform:translateY(-50%)}
+/* ---------- celular/tablet: sentado em cima da barra de baixo, com o peito escondido atrás dela */
+.torcida.tc-cel{z-index:14;left:auto!important;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(var(--chao,64px) - 26px);width:84px;height:84px;
+  transition:bottom .25s cubic-bezier(.2,0,0,1),transform .45s cubic-bezier(.2,0,0,1),opacity .3s}
+.torcida.tc-cel .tc-fig::after{display:none}
+.torcida.tc-cel.escondido{transform:translateY(105%);opacity:1}
+.torcida.tc-cel .tc-bolha{left:auto;right:6px;bottom:calc(100% + 4px);max-width:min(260px,calc(100vw - 40px));border-radius:15px 15px 4px 15px;transform-origin:100% 100%}
+@media (min-width:601px){.torcida.tc-cel{width:96px;height:96px}}
 
 /* ---------- movimento */
-.torcida.chegando .tc-fig{animation:tc-entra .42s cubic-bezier(.2,0,0,1) both}
+.torcida.chegando .tc-fig{animation:tc-entra .5s cubic-bezier(.2,0,0,1) both}
 .torcida.andando .tc-img{animation:tc-anda .42s ease-in-out infinite}
-.torcida.fala.festa .tc-img{animation:tc-pula .7s cubic-bezier(.2,0,0,1) .1s 2 both}
-@keyframes tc-entra{from{opacity:0;transform:translateY(22px) scale(.9)}}
-@keyframes tc-anda{0%,100%{transform:translateY(0) rotate(calc(var(--lado,1) * 4deg))}50%{transform:translateY(-6px) rotate(calc(var(--lado,1) * -2deg))}}
-@keyframes tc-pula{0%,100%{transform:none}40%{transform:translateY(-8px)}70%{transform:translateY(0) scale(1.03,.97)}}
+.torcida.fala .tc-img{animation:tc-fala 1.1s ease-in-out 2}
+.torcida.fala.festa .tc-img{animation:tc-pula .7s cubic-bezier(.2,0,0,1) .1s 3 both}
+@keyframes tc-respira{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.015,1.03)}}
+@keyframes tc-sombra{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.88);opacity:.75}}
+@keyframes tc-entra{0%{opacity:0;transform:translateY(40px) scale(.9)}70%{opacity:1;transform:translateY(-6px) scale(1.02)}100%{transform:none}}
+@keyframes tc-anda{0%,100%{transform:translateY(0) rotate(calc(var(--lado,1) * 5deg))}50%{transform:translateY(-9px) rotate(calc(var(--lado,1) * -3deg))}}
+@keyframes tc-fala{0%,100%{transform:rotate(0)}25%{transform:rotate(-4deg)}60%{transform:rotate(3deg)}}
+@keyframes tc-pula{0%,100%{transform:none}40%{transform:translateY(-12px)}70%{transform:translateY(0) scale(1.04,.96)}}
 
 /* "Reduzir animações" (do site ou do sistema): fica parado */
-.torcida.quieto,.torcida.quieto *{animation:none!important}
-:root[data-motion="off"] .torcida *{animation:none!important}
-@media (prefers-reduced-motion:reduce){.torcida *{animation:none!important}.torcida{transition:opacity .2s}}
+.torcida.quieto,.torcida.quieto *,.torcida.quieto .tc-fig::after{animation:none!important}
+:root[data-motion="off"] .torcida *,:root[data-motion="off"] .torcida .tc-fig::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){.torcida *,.torcida .tc-fig::after{animation:none!important}.torcida{transition:opacity .2s}}
 @media print{.torcida{display:none!important}}

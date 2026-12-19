@@ -1212,6 +1212,9 @@ function confirmBox(msg, okLabel, fn, o = {}){
 }
 
 /* ------------------------------------------------------------ boot */
+/* altura do cabeçalho, para o menu lateral ocupar o resto da tela */
+function medeTopo(){ const t = document.querySelector(".top"); if (t) document.documentElement.style.setProperty("--top-h", t.offsetHeight + "px"); }
+window.addEventListener("resize", medeTopo);
 async function boot(){
   loadLocal();
   applyPrefs();
@@ -1226,6 +1229,7 @@ async function boot(){
   const h = (location.hash || "").slice(1);
   if (["inicio","provas","erros","revisao","notas","stats","ajustes","resumos"].includes(h)) VIEW = h;
   render();
+  medeTopo();
   setSync("on","Progresso salvo neste navegador");
   if (S.tcOi !== today()) { S.tcOi = today(); touch(); torcer("oi", null, 1500); }
 }
