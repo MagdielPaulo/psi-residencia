@@ -31,7 +31,7 @@ O progresso fica salvo no próprio navegador (`localStorage`). Em **Ajustes › 
   - flashcards com revisão espaçada (126 prontos, mais os das questões erradas e os cards próprios);
   - ranking do que mais cai.
 - Anotações, favoritas, XP, níveis, conquistas e sequência de dias.
-- **Torcida do Magdiel:** os adesivos do Magdiel aparecem no canto em momentos-chave (chegada do dia, sequência de acertos, erros seguidos, meta batida, fim da sessão) com uma frase de apoio e some sozinho. Não aparece durante o simulado nem no modo foco, e dá para desligar em Ajustes.
+- **Torcida do Magdiel:** o Magdiel (em adesivos) mora num cantinho do site. No computador passeia embaixo do menu; no celular espia pela beirada direita. De vez em quando some e volta, comemora os acertos e a meta, apoia depois de erros seguidos, e fala uma frase de resenha quando ela toca nele. Em Ajustes: *Sempre por perto*, *Só nos momentos* ou *Desligada*. Nunca aparece durante o simulado nem no modo foco.
 - **Ajustes e acessibilidade:**
   - temas claro, sépia e escuro, e alto contraste;
   - fontes Inter, Atkinson Hyperlegible e Literata;

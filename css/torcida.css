@@ -1,35 +1,43 @@
-/* Torcida do Magdiel: adesivo que aparece no canto, fala e some (js/torcida.js, img/torcida/) */
-.torcida{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:flex-end;flex-direction:row-reverse;gap:6px;max-width:min(360px,calc(100vw - 24px));pointer-events:none;visibility:hidden}
-/* celular/tablet: fica acima da barra de baixo e da barra Anterior/Próxima da questão */
-@media (max-width:900px){.torcida{bottom:calc(140px + env(safe-area-inset-bottom,0px));right:8px}}
-.torcida.on,.torcida.saindo{visibility:visible}
-.torcida.on > *{pointer-events:auto}
+/* Torcida do Magdiel (js/torcida.js, img/torcida/)
+   computador: mora embaixo do menu lateral e passeia ali; celular: espia pela beirada direita */
+.torcida{position:fixed;z-index:60;left:24px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:64px;height:64px;pointer-events:none;visibility:hidden;transition:left var(--dur,1.6s) linear,transform .4s cubic-bezier(.2,0,0,1),opacity .3s}
+.torcida.on{visibility:visible}
+.torcida.sem-trans{transition:none}
+.torcida.on > .tc-fig,.torcida.fala > .tc-bolha{pointer-events:auto}
+/* sumiu um pouco: desce pra fora da tela e volta depois */
+.torcida.escondido{transform:translateY(130%);opacity:0}
 
-.tc-fig{flex:none;width:96px;height:96px;padding:0;margin:0;border:0;border-radius:50%;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
-@media (max-width:600px){.tc-fig{width:80px;height:80px}}
+.tc-fig{display:block;width:100%;height:100%;padding:0;margin:0;border:0;border-radius:50%;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .tc-fig:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.tc-img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 10px rgb(0 0 0 / .22));transform-origin:50% 90%}
+.tc-img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 5px 8px rgb(0 0 0 / .2));transform-origin:50% 90%;transition:transform .2s cubic-bezier(.2,0,0,1)}
+@media (hover:hover){.tc-fig:hover .tc-img{transform:translateY(-3px) rotate(-3deg)}}
 
-.tc-bolha{position:relative;margin-bottom:40px;padding:10px 30px 10px 13px;border-radius:16px 16px 4px 16px;background:var(--card,#fff);color:var(--ink);font:600 14px/1.38 var(--f-ui,system-ui);box-shadow:0 1px 2px rgb(0 0 0 / .06),0 12px 28px -10px rgb(0 0 0 / .28);border:1px solid var(--edge,rgb(0 0 0 / .08));text-wrap:pretty}
-@media (max-width:600px){.tc-bolha{margin-bottom:32px}}
-.tc-x{position:absolute;top:4px;right:4px;width:24px;height:24px;display:grid;place-items:center;padding:0;border:0;border-radius:8px;background:none;color:var(--muted);font-size:18px;line-height:1;cursor:pointer}
+/* balão: no computador fica em cima dele */
+.tc-bolha{position:absolute;left:var(--bx,0px);bottom:calc(100% + 8px);width:max-content;max-width:var(--bmax,210px);padding:10px 30px 10px 12px;border-radius:14px;background:var(--card,#fff);color:var(--ink);font:600 13.5px/1.38 var(--f-ui,system-ui);box-shadow:0 1px 2px rgb(0 0 0 / .06),0 12px 28px -10px rgb(0 0 0 / .28);border:1px solid var(--edge,rgb(0 0 0 / .08));text-wrap:pretty;opacity:0;transform:translateY(6px) scale(.96);transform-origin:0 100%;visibility:hidden;transition:opacity .2s,transform .25s cubic-bezier(.2,0,0,1),visibility 0s .25s}
+.torcida.fala .tc-bolha{opacity:1;transform:none;visibility:visible;transition:opacity .2s,transform .3s cubic-bezier(.2,0,0,1)}
+.tc-x{position:absolute;top:3px;right:3px;width:24px;height:24px;display:grid;place-items:center;padding:0;border:0;border-radius:8px;background:none;color:var(--muted);font-size:18px;line-height:1;cursor:pointer}
 @media (hover:hover){.tc-x:hover{background:color-mix(in srgb,var(--ink) 7%,transparent);color:var(--ink)}}
 @media (pointer:coarse){.tc-x{width:32px;height:32px;top:0;right:0}.tc-bolha{padding-right:34px}}
 
-/* movimento curto: entra de baixo, balança de leve uma vez; na festa dá um pulinho */
-.torcida.on .tc-fig{animation:tc-entra .42s cubic-bezier(.2,0,0,1) both}
-.torcida.on .tc-img{animation:tc-balanca 1.6s ease-in-out .45s 1 both}
-.torcida.on.festa .tc-img{animation:tc-pula .7s cubic-bezier(.2,0,0,1) .4s 2 both}
-.torcida.on .tc-bolha{animation:tc-bolha .3s cubic-bezier(.2,0,0,1) .16s both;transform-origin:100% 100%}
-.torcida.saindo .tc-fig,.torcida.saindo .tc-bolha{animation:tc-sai .22s cubic-bezier(.2,0,0,1) both}
+/* ---------- celular: meia carinha espiando pela beirada direita */
+.torcida.tc-cel{left:auto!important;right:-26px;bottom:auto;top:44vh;width:58px;height:58px;transition:right .35s cubic-bezier(.2,0,0,1),transform .4s cubic-bezier(.2,0,0,1),opacity .3s}
+.torcida.tc-cel .tc-img{transform:rotate(-14deg)}
+.torcida.tc-cel.fala{right:8px}
+.torcida.tc-cel.fala .tc-img{transform:none}
+.torcida.tc-cel.escondido{transform:translateX(120%);opacity:1}
+.torcida.tc-cel .tc-bolha{left:auto;right:calc(100% + 6px);bottom:auto;top:50%;max-width:min(240px,calc(100vw - 90px));border-radius:14px 14px 4px 14px;transform:translate(6px,-50%) scale(.96);transform-origin:100% 50%}
+.torcida.tc-cel.fala .tc-bolha{transform:translateY(-50%)}
 
-@keyframes tc-entra{from{opacity:0;transform:translateY(22px) scale(.92)}}
-@keyframes tc-bolha{from{opacity:0;transform:translateY(6px) scale(.96)}}
-@keyframes tc-sai{to{opacity:0;transform:translateY(10px) scale(.98)}}
-@keyframes tc-balanca{0%,100%{transform:none}30%{transform:rotate(-4deg)}65%{transform:rotate(3deg)}}
-@keyframes tc-pula{0%,100%{transform:none}40%{transform:translateY(-7px)}70%{transform:translateY(0) scale(1.02,.98)}}
+/* ---------- movimento */
+.torcida.chegando .tc-fig{animation:tc-entra .42s cubic-bezier(.2,0,0,1) both}
+.torcida.andando .tc-img{animation:tc-anda .42s ease-in-out infinite}
+.torcida.fala.festa .tc-img{animation:tc-pula .7s cubic-bezier(.2,0,0,1) .1s 2 both}
+@keyframes tc-entra{from{opacity:0;transform:translateY(22px) scale(.9)}}
+@keyframes tc-anda{0%,100%{transform:translateY(0) rotate(calc(var(--lado,1) * 4deg))}50%{transform:translateY(-6px) rotate(calc(var(--lado,1) * -2deg))}}
+@keyframes tc-pula{0%,100%{transform:none}40%{transform:translateY(-8px)}70%{transform:translateY(0) scale(1.03,.97)}}
 
-/* "Reduzir animações" (do site ou do sistema): aparece e some sem movimento */
+/* "Reduzir animações" (do site ou do sistema): fica parado */
+.torcida.quieto,.torcida.quieto *{animation:none!important}
 :root[data-motion="off"] .torcida *{animation:none!important}
-@media (prefers-reduced-motion:reduce){.torcida *{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.torcida *{animation:none!important}.torcida{transition:opacity .2s}}
 @media print{.torcida{display:none!important}}

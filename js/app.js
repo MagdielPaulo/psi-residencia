@@ -81,7 +81,7 @@ const TOPIC_NAMES = {
 const CAUSES = [["conteudo","Não sabia o conteúdo"],["comando","Li errado o comando (INCORRETA/EXCETO)"],["confundi","Confundi conceitos/autores"],["pegadinha","Caí numa pegadinha"],["atencao","Falta de atenção"],["chute","Chutei"]];
 
 /* ------------------------------------------------------------ state + persistence */
-const PREF_DEF = { theme:"auto", read:"inter", ui:"inter", fs:1, lh:"normal", measure:"normal", contrast:false, motion:"auto", zen:false, oneTap:false, mixN:20, name:"", mode:"estudo", cover:true, torcida:true };
+const PREF_DEF = { theme:"auto", read:"inter", ui:"inter", fs:1, lh:"normal", measure:"normal", contrast:false, motion:"auto", zen:false, oneTap:false, mixN:20, name:"", mode:"estudo", cover:true, torcida:"sempre" };
 const blank = () => ({ v:1, upd:0, xp:0, ans:{}, notes:{}, journal:"", days:{}, badges:{}, goal:20, sims:[], lastExam:null, hints:{}, fc:{}, qcards:[], mycards:[], fcdays:{}, prefs:{ ...PREF_DEF } });
 let S = blank();
 function normalize(obj){ const n = Object.assign(blank(), obj || {}); n.prefs = Object.assign({ ...PREF_DEF }, (obj && obj.prefs) || {}); return n; }
@@ -165,6 +165,8 @@ function recordAnswer(q, letter, opts = {}){
 /* ------------------------------------------------------------ torcida do Magdiel (js/torcida.js)
    aparece depois do aviso de XP (que dura ~2,6 s) para não ficar um em cima do outro */
 const TC_VISTO = new Set();
+/* "sempre" | "momentos" | "off" (versões antigas guardavam true/false) */
+function tcModo(){ const v = S.prefs.torcida; return v === false ? "off" : v === true || !v ? "sempre" : v; }
 function torcer(tipo, extra, espera = 0){
   if (!window.Torcida) return;
   const vai = () => { if (RUN && RUN.mode === "simulado") return; Torcida.evento(tipo, extra); };
@@ -303,7 +305,7 @@ function countUp(root){
   });
 }
 function render(){
-  if (RUN && RUN.mode === "simulado" && window.Torcida) Torcida.esconde();   // simulado sem distração
+  if (window.Torcida) Torcida.contexto({ simulado: !!(RUN && RUN.mode === "simulado") });   // simulado sem distração
   if (!DATA) return;
   const snap = snapFlip();
   renderHeader();
@@ -777,7 +779,7 @@ function applyPrefs(){
   if (P.contrast) R.dataset.contrast = "high"; else delete R.dataset.contrast;
   if (P.motion === "off") R.dataset.motion = "off"; else delete R.dataset.motion;
   R.dataset.zen = P.zen ? "1" : "0";
-  if (window.Torcida) Torcida.config({ ativo: P.torcida !== false, foco: !!P.zen, nome: P.name });
+  if (window.Torcida) Torcida.config({ modo: tcModo(), foco: !!P.zen, animar: P.motion !== "off", nome: P.name });
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.content = getComputedStyle(R).getPropertyValue("--paper").trim() || "#f6f5f9";
   const logo = $("#logo"); if (logo) drawBlot(logo, 42);
@@ -851,7 +853,7 @@ function vAjustes(){
       ${setrow("Questões por treino rápido", "", seg("mixN", [[10,"10"],[20,"20"],[30,"30"],[50,"50"]], P.mixN))}
       ${setrow("Responder com um toque", "Tocar na alternativa já confirma, sem o botão Confirmar. Não vale para simulados.", sw("oneTap", P.oneTap, "Responder com um toque"))}
       ${setrow("Imagem da tela inicial", "Mostra a mensagem e o desenho de vocês no topo do Início.", sw("cover", S.prefs.cover !== false, "Mostrar imagem na tela inicial"))}
-      ${setrow("Torcida do Magdiel", "De vez em quando o bonequinho aparece no canto com uma mensagem de apoio e some sozinho. Nunca aparece durante o simulado nem no modo foco.", sw("torcida", P.torcida !== false, "Torcida do Magdiel"))}
+      ${setrow("Torcida do Magdiel", "<b>Sempre por perto</b>: ele fica num cantinho, passeia e de vez em quando some e volta (toque nele pra ele falar). <b>Só nos momentos</b>: aparece só pra comemorar ou apoiar e some. Nunca aparece durante o simulado nem no modo foco.", seg("torcida", [["sempre","Sempre por perto"],["momentos","Só nos momentos"],["off","Desligada"]], tcModo()))}
       ${setrow("Modo foco", "Esconde XP, nível e sequência de dias pra estudar sem distração.", sw("zen", P.zen, "Modo foco"))}
     </div>
 
@@ -886,12 +888,12 @@ function bindAjustes(){
     const k = b.dataset.pref, raw = b.dataset.val;
     S.prefs[k] = (k === "fs" || k === "mixN") ? +raw : raw;
     applyPrefs(); touch(); render(); refocus(`[data-pref="${k}"][data-val="${raw}"]`);
+    if (k === "torcida" && raw !== "off" && window.Torcida) setTimeout(() => Torcida.agora("oi"), 300);
   });
   document.querySelectorAll("[data-toggle]").forEach(b => b.onclick = () => {
     const k = b.dataset.toggle;
     if (k === "motion") S.prefs.motion = S.prefs.motion === "off" ? "auto" : "off"; else S.prefs[k] = !S.prefs[k];
     applyPrefs(); touch(); render(); refocus(`[data-toggle="${k}"]`);
-    if (k === "torcida" && window.Torcida) { if (S.prefs.torcida) setTimeout(() => Torcida.agora("oi"), 250); else Torcida.esconde(); }
   });
   const nm = $("#pname"); let nt = null; nm.oninput = () => { clearTimeout(nt); nt = setTimeout(() => { S.prefs.name = nm.value.trim(); touch(); }, 500); };
   $("#goal").onchange = e => { S.goal = +e.target.value; touch(); renderHeader(); toast("Meta diária: " + S.goal + " questões"); };
